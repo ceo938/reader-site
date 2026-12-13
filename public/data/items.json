@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-13T11:38+09:00",
+"generated": "2026-12-14T01:43+09:00",
 "sources": {
 "community": [
 "뽐뿌",
@@ -41,569 +41,725 @@
 "errors": {
 "에펨코리아": "HTTPError: 430 Client Error: Unknown for url: https://www.fmkorea.com/best",
 "오늘의유머": "HTTPError: 403 Client Error: Forbidden for url: https://www.todayhumor.co.kr/board/list.php",
+"루리웹": "ConnectTimeout: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with",
+"엠엘비파크": "ReadTimeout: HTTPSConnectionPool(host='mlbpark.donga.com', port=443): Read timed out. (read t",
+"82cook": "ConnectTimeout: HTTPSConnectionPool(host='www.82cook.com', port=443): Max retries exceeded with ",
+"한국경제": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/realestate",
 "The Guardian": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
 },
 "items": {
 "community": [
 {
-"source": "뽐뿌",
-"title": "명지대 조희대 탄핵 찬성 시국 성명서.jpg",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222254",
-"id": "5c48388130c7",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "공식 온누리 앱 느려서 직접 만든 전국 20만 가맹점 검색 웹앱 공유합니다 (무료/광고X)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550527",
-"id": "cdf51036722d",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "주식으로 3억2000만원 몽땅 날린 정신과 의사..이 정도 잃었으면 병원 오세요\"",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=467515",
-"id": "da809b475862",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "중국집 3000곳 다닌 남자의 간짜장 꿀팁",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222198",
-"id": "a477714f03bb",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "분노한 김갑수 눈물 흘리는 오윤혜.",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222133",
-"id": "0aba09c3b10a",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "5천원 네고하려다 손해만 본 사람",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222165",
-"id": "a0e121b8e532",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[혜택코드 100개 나눔] Safari 광고 차단 앱 애드프리, PiP 기능 추가",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomapp&no=11488",
-"id": "b678517c69b4",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "대학생들 모으고 있는 국힘",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222047",
-"id": "ff1c839215cf",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "요즘 설쳐대는 2030 실체 ㄷ.jpg",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222155",
-"id": "a32af338e895",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "새마을금고에 4억5천 예금하고 생긴 일",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222146",
-"id": "51bbc6d6004d",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "인스타에 핫한 영업의 신 사장님",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28292",
-"id": "d130d71fd85d",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "산 정상석에 눈칠했다가 비난받은 영상 ㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=climb&no=126035",
-"id": "f229a7e1742c",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "영화 와일드우드 더빙 VIP 시사회 초대 이벤트 12월 16일 마감",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=event2&no=108519",
-"id": "f03441b6a9e7",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "선인장을 불로 지지는 이유",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=streamer&no=7216",
-"id": "7f21104207d2",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "시력 좋은 분은 평생 못 보는 화면입니다 난시 눈으로 본 밤거리 평생권 20개",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomapp&no=11489",
-"id": "d0a55db70d23",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "IQ 153, 멘사 출신 한준호 장관 후보자, 덧셈 뺄셈도?",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28276",
-"id": "3999610eaca4",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "전세계 스마트폰 평균 교체 주기 jpg",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222109",
-"id": "d93bb79ba901",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "연말이면 가끔 생각나는 직원 ㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=798114",
-"id": "e0d0dbf8dce5",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "기독교 집안인 딘딘이 교회 안가는 이유",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10221890",
-"id": "de8ba85079a9",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "김창록 교수 페북",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10221666",
-"id": "6b4497e4481b",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"source": "보배드림",
+"title": "내란견 오열중",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054854",
+"id": "35806ce4eb77",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "도련님이 또 등장하네.",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054735",
-"id": "3d85409b238e",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "털보 불쌍하다고 돈쏘는 병신들",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054850",
+"id": "cf837e2ce86a",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "정청래의 과거 반명짓",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054740",
-"id": "ea2ce4ea78b7",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "한준호가 구라쟁이라는 똥파리 씨발것들아",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054858",
+"id": "45ed8ba2e627",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "유시민이 합당과정에서 10억 떠넘긴거",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054738",
-"id": "ba505ffbf6b7",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "백석동 세차장 이슈에 대한 답변입니다.",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054848",
+"id": "fbc4235cae45",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "털레반 병신들이",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054739",
-"id": "a105153004d9",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "난 윤석열 대통령님이 옳다고 본다",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054847",
+"id": "8097f771a389",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "오래간만에 등장하는 오윤혜",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054736",
-"id": "e50c20cd086b",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "서울 부동산 근황 ㄷㄷㄷ",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054853",
+"id": "fbc028b71c12",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "이 대통령 “모든 불법 부동산 투기 세무조사···이익환수하고..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054741",
-"id": "14d48775a0f2",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "반명은 쓸데없는 존재다",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054851",
+"id": "58fb66cb7650",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "진짜 노통시절 판박이네",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054734",
-"id": "059012750826",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "제대 3개월 미루면 천만원 지급",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054845",
+"id": "c2826d153544",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "인도 간첩, 스파이 드글드글",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054733",
-"id": "88b95f4213ce",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "소개팅 상대가 소꿉친구였다",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054846",
+"id": "545e48ba98b3",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "고속도로사고고속도로에 돌덩이가있네요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054720",
-"id": "85fe4eb26650",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "전두환 추종자 \"홀로가는돌\"",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054855",
+"id": "141f27d5c2f1",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "조희대요시 탄핵소추안 정리해서 카드뉴스만듬",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054729",
-"id": "3996f01d9183",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "꼭 이런 씨발 병신이 진짜 독재자 윤석열 앞에선 무서워서 오..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054840",
+"id": "5e1d4b3a1e0d",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "JTBC 문재인 탈당 보도 댓글 어마어마한데",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054728",
-"id": "7f0d009e1c07",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "근처 나라들 뭔일 있나?",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054857",
+"id": "3dcc0a28c29b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "윤건영 사기꾼이었어?ㅋㅋ",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054723",
-"id": "6618f87c3275",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "씁쓸하다",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054849",
+"id": "f14153b899fc",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "비추 받는 이유와 이해",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054730",
-"id": "f86d2ad638e3",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "구글 직원의 램 가격인상 대처방법",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054839",
+"id": "734dffd22974",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "정민철: 조희대, 이재명 파기환송 전후에도 ’대법관 현금 살..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054725",
-"id": "28c45ba332af",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "미국형님 오늘 너무 피곤해보이시네요",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054836",
+"id": "74c6f9741d34",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "문재앙은 지들끼리 막 해먹은 티가 나는구냐.",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054724",
-"id": "ee1040a08178",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "왜 밀양이랑 신안이랑 비교가 되는지 모르겠습니다.",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054830",
+"id": "7a80cccbba32",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "김종배 시선집중: 구교형취재, 청와대 관계자 반응",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054731",
-"id": "2e3a0b937289",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "[단독] 李정부 ‘해외 원조’ 급제동…1.5조 사업 취소, ..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054825",
+"id": "0e8110ab9405",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "낭만직찍여행자님 도배 적당히 하새요..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054698",
-"id": "3a811eefa18b",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "단독]이재명 정부 ‘해외 원조’ 급제동 ㄷㄷㄷ.news",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054859",
+"id": "4de45e634cc7",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "음주가 확실하네요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054714",
-"id": "8ca87c7e728f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "[속보] 물가상승률 3개월 연속 둔화",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054852",
+"id": "43deb4cd1203",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "현실이 됐군",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054727",
-"id": "f395c94637bb",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "왼똥오밥하러갔나",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054821",
+"id": "582be928fc1b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "2찍들 AI 합성 수준 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054697",
-"id": "b5b2b235cb69",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "마포 남매라는데",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054856",
+"id": "99a1d932800f",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "내가 조국 사면을 끝까지 반대했었던 이유",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054716",
-"id": "4d4356605e7f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "인도 차별하지 말라면서",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054823",
+"id": "e404ecb8e12d",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "ㅈ희대 판결 레전드 모음",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054708",
-"id": "2b3a4e40be83",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "이젠 국가가 적극적으로 나서야 합니다",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054843",
+"id": "fd3d3b644d73",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "[재업] 귀한 영상입니다. 많은 분들이 보도록 퍼뜨려주세요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054711",
-"id": "271af9d5fd94",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "체납왕 TF 특진!",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054817",
+"id": "a6c3255b3d91",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "똥파리들이 또 삭제를 시켰군요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054701",
-"id": "49634b18a46f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "박호드가 안보이네",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054842",
+"id": "182489b2aefe",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "퇴사했다 빚 7억 떠안고 배달하는 KBS 아나운서",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054687",
-"id": "a696c7fd5772",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "이게 정의지 판사들아 좀 봐라",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054829",
+"id": "f303541d1c1d",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "AI 업계에서 속도 조절이 불가능한 이유",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054721",
-"id": "e797d74504a5",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "부인분이 진짜 미인이시더라고요",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054838",
+"id": "5444c8fb6817",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "상대방이 제 과실을 주장했고 제 보험사측에서...",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054713",
-"id": "8b06a1dfb7e9",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "21세기 대한민국에서 이 무슨일이",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054790",
+"id": "c047c2482bd5",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "부산 동래 메가마트 주차장 사건",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054690",
-"id": "48ba9eec7c87",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "오늘의 할일 끝",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054802",
+"id": "6d5af042b278",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "보배드림",
-"title": "살면서 본 제일 충격적인 장면...",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054674",
-"id": "8b6ea139e9cf",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "보배드림",
-"title": "인도여행 안가는 이유",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1054675",
-"id": "7dc1aa5cbe77",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "신천지는나의것 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1054809",
+"id": "0d9720c59dc7",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "통계를 봐도 현재 역대 최악이라는 자영업.jpg",
-"url": "https://theqoo.net/hot/4435352378",
-"id": "20f4b4f959f0",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "현대고 학생회에게 컨택하려다가 인스타에 박제된 애국대학",
+"url": "https://theqoo.net/hot/4435849891",
+"id": "a936f0345ebb",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "사람들이 잘 모르는 유튜버 궤도의 종교.jpg",
-"url": "https://theqoo.net/hot/4435338037",
-"id": "0ca50d9d5c38",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "방탄소년단 월드투어 ARIRANG 일본투어 일정 확정(27년 3월~4월/삿포로돔,국립경기장)",
+"url": "https://theqoo.net/hot/4435829719",
+"id": "3b0aa5148bb1",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "[카톡설정꿀팁] 지금 끌수 있을 때 바로 끄세요! 카톡이 또 언제 바꿀지 모릅니다",
-"url": "https://theqoo.net/hot/4435328543",
-"id": "b8566f4e4011",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "네페 282원",
+"url": "https://theqoo.net/hot/4435827757",
+"id": "dea6c0c29b8b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "크리스마스 테마 배경 화면",
-"url": "https://theqoo.net/hot/4435322893",
-"id": "c2f3490ff2eb",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "싱가폴 정부가 인정한 범죄율 낮은 이유.jpg",
+"url": "https://theqoo.net/hot/4435827429",
+"id": "317d0d29ae7b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "이거 우리집 가난해서 헤어지자는 거 맞지?",
-"url": "https://theqoo.net/hot/4435317481",
-"id": "a63eb13ff844",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "신병 배우&감독과 함께! 블록버스터급 연말 시사회 초대 이벤트",
+"url": "https://theqoo.net/hot/4435826222",
+"id": "53fdd3461b6c",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "이라고 올라온 글",
-"url": "https://theqoo.net/hot/4435283541",
-"id": "73ca4b69c689",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "🩵아이소이X더쿠🩵 오돌토돌 요철에 파데 뜨는 덬들 모여라! 흔적요철 결크림/결미스트 체험단 모집",
+"url": "https://theqoo.net/hot/4435826203",
+"id": "fffb66305438",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "여자들아기죽지마라남자들아비켜라 가 원더우먼이지",
-"url": "https://theqoo.net/hot/4435275280",
-"id": "0e546eec67e2",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "아이유 'stranger' Trailer",
+"url": "https://theqoo.net/hot/4435823372",
+"id": "36565e961466",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "파혼당함.... 재직자 전형으로 대학갔는데 말 안했다고",
-"url": "https://theqoo.net/hot/4435264700",
-"id": "d1e29ce1b719",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "꽤 올랐다는 헤어 커트 비용.jpg",
+"url": "https://theqoo.net/hot/4435820696",
+"id": "92018f8aae7f",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "실시간 빠르게 알고리즘 타고 책 보는 여덬들한테 난리난 영상...jpg",
-"url": "https://theqoo.net/hot/4435257869",
-"id": "ba5e9a6b4352",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "아기원숭이 펀치의 죽음에 대한 충격적인 일본 반응",
+"url": "https://theqoo.net/hot/4435779289",
+"id": "d3c7ba01fd24",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "알티타는 투어스 도훈 연애의 조건",
-"url": "https://theqoo.net/hot/4435249178",
-"id": "aa89f9be30d6",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "일본인이 한국 타코야끼를 칭찬했는데 이게 사실은 돌려까기였다고 함",
+"url": "https://theqoo.net/hot/4435776756",
+"id": "d3fb8e408064",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "논란중인 다비치 원더우먼 개사...",
-"url": "https://theqoo.net/hot/4435233076",
-"id": "b49236008d8f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "하루종일 걱정과 불안, 고민들로 머릿속이 꽉 차인 덬들에게.jpg",
+"url": "https://theqoo.net/hot/4435770558",
+"id": "813fcdc5d983",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "교정 유지기 퐁퐁으로 씻는 사람 없지???",
-"url": "https://theqoo.net/hot/4435231467",
-"id": "c42cd2d206c7",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "조희대 탄핵 '찬성' 성명에 불붙기 시작한 대학가",
+"url": "https://theqoo.net/hot/4435765833",
+"id": "89c345228516",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
-"url": "https://theqoo.net/hot/4435207214",
-"id": "8d45554a1be1",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "48세 남..14세 여야가 사랑이라는 조희대.",
+"url": "https://theqoo.net/hot/4435749540",
+"id": "a9d71e6f0f29",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "네페 9원",
-"url": "https://theqoo.net/hot/4435205227",
-"id": "44d77931d202",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "남자친구랑 싸웠는데 진짜 내 잘못인지 모르겠어",
+"url": "https://theqoo.net/hot/4435743261",
+"id": "35ae315a3707",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "네이버페이12원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고5원받기",
-"url": "https://theqoo.net/hot/4435198049",
-"id": "34c67366dc45",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "보검매직컬에서 사람 차별하는 강아지",
+"url": "https://theqoo.net/hot/4435737564",
+"id": "4ce4b0b2b86b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "한국&일본 한일 합작 드라마가 많아지는 이유.jpg",
-"url": "https://theqoo.net/hot/4435178396",
-"id": "4aa778202a37",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "(충격주의) 인도네시아에서 앵무새 밀수하는 방법...",
+"url": "https://theqoo.net/hot/4435728900",
+"id": "caa94054a7fe",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "콘서트에서 love is blind 무반주로 살짝 불러준 방탄 정국",
-"url": "https://theqoo.net/hot/4435174621",
-"id": "5ed3d0e73756",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "고현정 인스타 업뎃 하정우 결혼식 참석 착장 사진",
+"url": "https://theqoo.net/hot/4435721117",
+"id": "3df3c8179d2c",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "개사 반응 개좋은 투어스 버전 커버.x",
-"url": "https://theqoo.net/hot/4435164545",
-"id": "d9b4cb696f1f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "5년 사귀고 동거했는데 사라졌어",
+"url": "https://theqoo.net/hot/4435720348",
+"id": "b5cb2768b30a",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "진지하게 개싸우고 있는 중인 무신사VS올리브영",
-"url": "https://theqoo.net/hot/4435161004",
-"id": "37a6d7996705",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "SNS에 해명, 사과 글 올린 김수민",
+"url": "https://theqoo.net/hot/4435717957",
+"id": "bffd8400b57b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "더쿠",
-"title": "고려대 총학생회 비대위 성명을 정면 비판하는 고려대생 대자보 등장",
-"url": "https://theqoo.net/hot/4435156674",
-"id": "3b7ae596cc21",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
+"title": "더쿠 음모론 등장",
+"url": "https://theqoo.net/hot/4435690964",
+"id": "2c5ca49a1978",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[미갤] 쿠바 지도자, 트럼프에게 도발",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488053",
+"id": "5b86cb28b62b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[키갤] 전라도 광주 근황......jpg",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488051",
+"id": "f5b2af3eb000",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[로갤] MMORPG 유저 추정치 그래프입니다...jpg",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488049",
+"id": "230f492a4b8a",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 백종원의 떡볶이 솔루션",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488047",
+"id": "d01f8fe476b6",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[삼갤] 김영웅 가을야구에서 친 홈런 순위봐라 ㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488045",
+"id": "837d091961e8",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[보갤] 뽀종 근황",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488043",
+"id": "3d89f8caf2f4",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[A갤] 파세오 생성형 UI 플러그인 만들어봤어",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488042",
+"id": "4b61d0baff46",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 순수체급 좆되는 헤어스타일갤 최신 념글 모음",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488039",
+"id": "8627d9e427f4",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[테갤] 치이카와 우사기 모델3 전차종",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488037",
+"id": "bac834ecb93b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[무갤] 요즘 교회 근황",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488035",
+"id": "66d8eb313ab0",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 속보) 한국인 ufc 챔피언 등장",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488033",
+"id": "302d40f2e383",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[일갤] 일본에선 도래인 역사를 숨기고 싶어하나?",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488031",
+"id": "72d5d67d08ba",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[U갤] 시릴 간하고 페레이라 상성은 이 짤로 설명됨.GIF",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488029",
+"id": "88ae48b8b31e",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[한화] 한화이글스 상 받음 ㅊㅋㅊㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488027",
+"id": "0f71b8fe1c3b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[슬갤] 데이터 얻어서 계산해봄. ai 승률이 90%일 수가 없음",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488025",
+"id": "b8a1dd357ffe",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[부갤] (속보)종부세 낮춘다네",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488023",
+"id": "0b2cad3791ed",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 폴란드한테도 따인 일본",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488021",
+"id": "2bb8208f1510",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[미갤] 공화당이 방금 루이지애나주 하원 결선 투표 두 곳 모두에서 승리",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488019",
+"id": "96de875b5cba",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 이야 구독자 사는거 은근 비싸노",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488017",
+"id": "7461fc908b9c",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[특갤] (속보) 6.3 아스트라 이후 Rust 열풍 멸망",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488015",
+"id": "2fee4ed19c7e",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[모갤] 장문) 중증 철스퍼8거 현직이 갤에다 씨부려본다",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488013",
+"id": "be37ff2bf929",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[중갤] 민주당 지들도 충격먹었다네",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488011",
+"id": "f12bd03cdb2e",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[기갤] 한동훈 지난주 국회 토론회 짤 두고간다 -2",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488010",
+"id": "b1371bfce259",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[중갤] 서울대 로스쿨 정문 앞 근황",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488007",
+"id": "bb36a387a847",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[국갤] 헌재갔다옴.",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488005",
+"id": "7f39890bfe6e",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[블갤] 경기 본 소감 솔직후기",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488003",
+"id": "77a8b97bed16",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[삼갤] 신세계도 불매하는게 맞음",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488001",
+"id": "8cdb1cb840b1",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[테갤] 치이카와 우사기 모델Y 전차종",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487999",
+"id": "299846af3bcc",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[블갤] 꿈꾸던 애니메이터가 되었나요?",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487997",
+"id": "f61cd0e331ae",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[아갤] 조금 다른 막내즈 감사인사",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487995",
+"id": "921b52a839e8",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[중갤] [속보] 카이스트, 시국선언 찬성 득표율 88%",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487993",
+"id": "3355c33c1164",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 올해 2026년 월드투어 수익 TOP 10",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487991",
+"id": "e4e01e2c4e45",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[스갤] 샤오미 좆망, 스마트폰 시장 삼성애플로 재편",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487989",
+"id": "4fda8a24903b",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 기성품은 절대로 안된다고 여러차례 강조하던 대표님",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487987",
+"id": "1cc742ac3558",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[새갤] 속보) 카이스트 시국선언 찬성 88.48%",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487985",
+"id": "81811b169e68",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 피자 소스 바르는거봐라 ㅅㅂ ㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487983",
+"id": "93da1cdb9cb4",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 빽피자는 12000원 할인 쿠폰소진도 못시키네",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487981",
+"id": "b3586d09766f",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[초갤] 뇨 인스타 공유수 5만이고 ㅋㅋㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487979",
+"id": "d33f65ef644d",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[미갤] 구글 \"램 가격이 너무 올랐는데 어쩌지?\"",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487977",
+"id": "a81919963bad",
+"first_seen": "2026-12-14T01:43+09:00",
+"time": "2026-12-14T01:43+09:00"
 },
 {
 "source": "루리웹",
@@ -1102,318 +1258,6 @@
 "time": "2026-12-13T11:38+09:00"
 },
 {
-"source": "디시인사이드",
-"title": "[블갤] 이하라 버섯머리 또 욕처먹음",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487709",
-"id": "8db552b604ee",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[중갤] 서울대학교 시국선언문",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487707",
-"id": "9aeeb92798b4",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[블갤] X에서 일본이 미안해",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487705",
-"id": "d8ceb60b5735",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[특갤] 글씨쓰는 움직임 보고 읽어버리는 아스트라 6.3",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487700",
-"id": "915d28f82f7a",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 기원전 1300년경 만들어진 고대 이집트 조각품",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487698",
-"id": "1b731bee2aac",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[러갤] 겨울왕국 11등! 재미따",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487696",
-"id": "820799f38c43",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[블갤] 52만뷰 나온 드래곤 X",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487694",
-"id": "fd432849fcbe",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[더갤] 한준호 페북",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487692",
-"id": "526227c46cbc",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[콜갤] 보관함 부족할때 해보는 글리치",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487690",
-"id": "974fa0bd7cae",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[바갤] 서울역.명동 광고인증(with 루이♡후이)",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487688",
-"id": "5be63be4736c",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[U갤] 갑자기 sns 반대운동하는 하빕",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487686",
-"id": "ad0ce37ee21f",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[해갤] 맨시티vs첼시 골장면.gif",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487684",
-"id": "ef0f4dae8bea",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[일갤] 이러니까 수하물이 20이 나왔지... 일본쇼핑 짐풀었다",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487682",
-"id": "a787d55d7ee8",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[클갤] 악기는 싸게 사서 비싸게 팔아야지",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487679",
-"id": "70c1de53a521",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[인갤] 슬롯바운드는 그래서 그래픽이 에셋인 거냐 외주인거나 AI인거냐",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487677",
-"id": "83a6a694e670",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[잡갤] 돼지국밥 먹으러 온다고?…대만에 번진 '부산병' 정체",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487675",
-"id": "f5b7f43375f5",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[더갤] '판사동일체가 외치는 독립의 정체..내란 때는 어떠했나'",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487673",
-"id": "e6fdbd6f8607",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[더갤] 나라 진짜 좆될뻔햇노",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487671",
-"id": "f8aae8689045",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[더갤] 하헌기 한준호 지역구 출마하려고 했었네 ㅋㅋㅋㅋㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487667",
-"id": "dda312883188",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[헤갤] 소리 착용감 사이티드까지 모든게 발전했어요!",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487665",
-"id": "b0ea776121de",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[A갤] 6.3 아스트라 불호 의견들...jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487663",
-"id": "6c0ae7b8e49d",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[위갤] 261207 타이베이 까르푸, 261208 타이베이 101 카발란 바 카발란 가격표",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487661",
-"id": "51e2283dc1bb",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 대단대단 일생일대의 순간이 담긴 사진들",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487659",
-"id": "b18f7f3b8455",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[헤갤] [정보📖] 현지에서 나온 수전형 소식",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487657",
-"id": "2bc27c65ecbd",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[F갤] 레드불 컨챔 3위 유지",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487655",
-"id": "1284a65949a5",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[미갤] 나도 자영업자인데 얼마 전에 매장 하나 정리함.",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487653",
-"id": "da431ad9b155",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[잡갤] 일당 17만원 알바.jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487651",
-"id": "90da06a55e51",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 싱글벙글 스웨덴에서 써도 되는 이름과 쓰면 안 되는 이름",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487649",
-"id": "82506b15dc83",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[특갤] 씨발 미친 얀르쿤 골대 옮기기 ON ㄷㄷㄷㄷㄷ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487647",
-"id": "d3c888c410ba",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[바갤] 할아버지 슈바오 끌고가지마.",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487645",
-"id": "8c3d3bc9f89a",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[기갤] 킼부두 말고 아티산도 하자!",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487643",
-"id": "0cc8da38c805",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[미갤] (진지)아무리 봐도 다음주는 폭락장일 것 같은 이유",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487641",
-"id": "f914251b0776",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[더갤] 이번에 한국 여행가서 먹은 거",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487639",
-"id": "1e7a0acfd8b9",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[부갤] 1년 주거비만 4800만…강남 밖도 고가 월세 열풍",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487637",
-"id": "13899c1c983d",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[주갤] 시리아 여자는 세계최고 미녀다",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487635",
-"id": "912623f00ef0",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 머든지 미국식처럼 먹는 트럼프",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487634",
-"id": "88b251b957ec",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[야갤] 오늘자 르세라핌 채원 공항패션.jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487631",
-"id": "47ef792882be",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[야갤] 대학가 잇단 시국선언…진중권 “독재 시절, 민주당과 함께했던 대학생이 칼 들었다”",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487629",
-"id": "53a39b27b1c3",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[백갤] 빽다방 신촌역점 안 신남",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487627",
-"id": "a5decd5b1121",
-"first_seen": "2026-12-13T11:38+09:00",
-"time": "2026-12-13T11:38+09:00"
-},
-{
 "source": "82cook",
 "title": "들기름이 여러병 생겼는데 이걸 우짤까요7?",
 "url": "https://www.82cook.com/entiz/read.php?bn=15&num=4268709",
@@ -1614,6 +1458,14 @@
 "time": "2026-12-13T11:38+09:00"
 },
 {
+"source": "82cook",
+"title": "자유게시판은....",
+"url": "https://www.82cook.com/entiz/read.php?bn=15&num=1156646",
+"id": "85cc4989d5f5",
+"first_seen": "2026-12-12T19:45+09:00",
+"time": "2026-12-12T19:45+09:00"
+},
+{
 "source": "더쿠",
 "title": "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
 "url": "https://theqoo.net/hot/4277558180",
@@ -1647,22 +1499,473 @@
 },
 {
 "source": "디시인사이드",
-"title": "[6569/2]",
+"title": "[6570/2]",
 "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638",
 "id": "4ae046638646",
-"first_seen": "2026-12-12T19:45+09:00",
-"time": "2026-12-12T19:45+09:00"
-},
-{
-"source": "82cook",
-"title": "자유게시판은....",
-"url": "https://www.82cook.com/entiz/read.php?bn=15&num=1156646",
-"id": "85cc4989d5f5",
 "first_seen": "2026-12-12T19:45+09:00",
 "time": "2026-12-12T19:45+09:00"
 }
 ],
 "realestate": [
+{
+"source": "한겨레",
+"title": "수도권-비수도권 순자산 격차 1.74배 ‘최대’…부동산이 갈랐다",
+"url": "https://www.hani.co.kr/arti/economy/economy_general/1291790.html",
+"summary": "",
+"time": "2026-12-14T01:43+09:00",
+"id": "1c6b9b3dedf1",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "한겨레",
+"title": "내년 서울 입주 물량 줄고 이주 수요 몰려…전세시장 ‘불균형’",
+"url": "https://www.hani.co.kr/arti/economy/property/1291773.html",
+"summary": "",
+"time": "2026-12-14T01:43+09:00",
+"id": "4c4340f9522d",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "전세 만기 전 이사하면 남은 보증보험료 챙겨야",
+"url": "https://www.chosun.com/economy/market_trend/2026/12/14/7FQDIHVDWBCBZKT6O7TSTK3EL4/",
+"summary": "",
+"time": "2026-12-14T00:37+09:00",
+"id": "6582d4c8e753",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "준공 후 분양 단지… 내년 2월 입주 예정",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/14/UBSV75GVGVGD3FAK4Q5PXZR23E/",
+"summary": "",
+"time": "2026-12-14T00:36+09:00",
+"id": "2ba694d40011",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "서울 아파트 ‘상승 거래’ 5개월째 줄어",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/14/CUIZFPKSFJA3XBTX57NS5C3GQU/",
+"summary": "",
+"time": "2026-12-14T00:36+09:00",
+"id": "cd17018f40cb",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "서울 20년 이상 보유 주택 매도 ‘역대 최다’",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/14/Q3R27MVBY5EW7MWJJ3YPHZSW6Y/",
+"summary": "서울에서 아파트·빌라 등 집합건물을 20년 넘게 보유하다 판 사람이 올해 11개월 만에 1만3000명을 넘어 역대 최다를 기록했다. 2년 가까이 이어진 집값 상승으로 차익이 커진 데다 보유세 부담이 늘었고, 양도소득세 장기보유특별공제(장특공제)를 거주 기간 중심으로 바꾸는 세법 개정까지 이뤄지면서 ‘현행 제도가 적용될 때 팔자’는 장기 보유자가 늘어난 것으",
+"time": "2026-12-14T00:32+09:00",
+"id": "c32b050e9bb9",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "올해 건설업 폐업 신고 5000건 육박, 20년만에 최다 전망",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135191824/2",
+"summary": "올해 전국 건설업 폐업 신고 건수가 지난해 같은 기간보다 50% 가까이 급증하며 5000건에 육박했다. 고금리와 공사비 상승 등이 맞물리면서 20년 만에 연간 기준 가장 많은 건설사가 폐업할 것으로 전망된다. 13일 국토교통부 건설산업지식정보시스템(KISCON)에 따르면 올해 1월 1일부터 이달 13일까지 전국 건설업 폐업 신고(변경·정정·철회 포함)는 4",
+"time": "2026-12-14T00:30+09:00",
+"id": "1abf16775734",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "“자동차 담보 잡힐테니…” 불황형 대출 작년보다 31% 늘었다",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135191799/2",
+"summary": "경기 오산시에서 2022년 애견 카페를 창업한 김모 씨는 경기 불황에 지난해 2000만 원의 소득을 올리는 데 그쳤다. 사업장 이전을 위해 대출을 알아봤지만 이미 주택담보대출, 신용대출 등을 이용해 심사에서 거절당할 가능성이 높다는 얘기를 들었다. 김 씨는 “대출 한도가 넉넉하면서도 금리가 신용대출보다 상대적으로 낮은 자동차 담보대출로 700만 원을 빌렸다",
+"time": "2026-12-14T00:30+09:00",
+"id": "deb19ff00eb7",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "非강남서도 400만원 넘는 고가 월세 늘어… 1년새 27% 증가",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135191829/2",
+"summary": "서울 월세 가격이 상승하면서 강남권을 제외한 곳에서도 400만 원 이상의 고가 월세가 늘어나고 있다. 전세 매물 부족과 가격 상승에 따라 월세 가격도 동반 상승한 영향으로 보인다. 13일 국토교통부 실거래가 공개시스템에 따르면 올해 들어 이날까지 강남3구(서초구, 강남구, 송파구)와 용산구를 제외한 서울 21개 자치구에서 월세 400만 원 이상 계약은 84",
+"time": "2026-12-14T00:30+09:00",
+"id": "8943f6338788",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "[DBR]50년의 ‘투자 DNA’… 남들 움츠릴 때 판 키웠다",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135185232/2",
+"summary": "지난해 3월, 울산항에서 에쓰오일 온산공장으로 향하는 도로 위에 거대한 원통형 설비가 모습을 드러냈다. 길이 118m, 지름 8.5m, 무게 2370t. 수직으로 세우면 아파트 30층 높이에 이르는 국내 최대 규모의 프로필렌 분리타워였다. 중국에서 바지선에 실려 온 타워가 공장까지 이동해야 할 거리는 직선으로 불과 5km 남짓. 하지만 거대한 설비를 싣고 ",
+"time": "2026-12-14T00:30+09:00",
+"id": "054353a24660",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "뉴시스",
+"title": "양세형, 109억 홍대 건물주 된 비결…월 수익 구조는",
+"url": "https://www.newsis.com/view/NISX20261211_0003905289",
+"summary": "[서울=뉴시스] 김종민 기자 = 개그맨 양세형이 서울 핵심 상권의 100억 원대 건물주라는 사실이 연예계 대표 재테크 사례로 회자되고 있다. 단순한 자산 과시가 아니라, 수년간 다져온 검소한 소비 태도와 안정적인 현금 흐름을 겨냥한 입지 전략이 맞물린 실속형 투자라는 평가다. 14일 부동산 업계에 따르면, 양세형은 지난 2023년 서울 마포구 서교동 홍대입",
+"time": "2026-12-14T00:00+09:00",
+"id": "f810010d9d74",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
+"url": "https://www.khan.co.kr/article/202612132101005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "‘세입통계 2026’ 보고서작년 재산 관련 조세 수입 11.5%…종부세 등 부동산 보유세 12위 국민부담률은 1년 새 0.9%P 올랐지만 여전히 OECD 하위권 유지지난해 한국의 조세수입에서 재산 관련 세금이 차지하는 비중이 경제협력개발기구(OECD) 회원국 중 3년 연속 가장 높은 것으로 나타났다. 거래세와 상속·증여세 비중은 높지만 재산세·종합부동산세 ",
+"time": "2026-12-13T21:01+09:00",
+"id": "26989cf6c60e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "안산 ‘아르뮤제자이’, 1차 계약금 1000만원",
+"url": "https://www.khan.co.kr/article/202612132010025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "GS건설이 경기 안산시 상록구 성포동 옛 홈플러스 안산점 부지에 짓는 ‘아르뮤제자이’가 13일부터 15일까지 아파트 정당계약을 진행한다.아르뮤제자이는 지하 6층~지상 49층, 6개 동에 아파트 984가구와 오피스텔 370실 등 모두 1354가구 규모로 조성된다. 아파트는 전용면적 84·99·104㎡로 구성된다.아파트 계약금은 1차 1000만원 정액제를 적용",
+"time": "2026-12-13T20:10+09:00",
+"id": "03c8a67dea9f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "KTX역 근접 ‘힐스테이트 울산역리버포레’",
+"url": "https://www.khan.co.kr/article/202612132010015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "현대엔지니어링이 이달 울산 울주군 삼남읍 KTX울산역세권 M5블록에 ‘힐스테이트 울산역리버포레’를 분양한다.힐스테이트 울산역리버포레는 지하 3층~지상 40층, 5개 동에 아파트 436가구와 주거형 오피스텔 298실 등 모두 734가구 규모로 조성된다. 아파트는 모두 전용면적 84㎡이고, 오피스텔은 전용 110~119㎡로 구성된다.단지는 KTX울산역과 가깝다",
+"time": "2026-12-13T20:10+09:00",
+"id": "120205df3f6b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "평택 ‘한화포레나 지제역’ 1098가구 선착순",
+"url": "https://www.khan.co.kr/article/202612132010005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "(주)한화 건설 부문이 경기 평택시 세교동 일대에 짓는 ‘한화포레나 지제역’의 잔여 가구를 선착순 분양하고 있다.한화포레나 지제역은 지하 2층~지상 27층에 12개 동, 전용면적 84·116㎡ 1098가구 규모다. 전용 84㎡가 950가구로 전체의 86.5%를 차지한다.선착순 계약은 견본주택에서 진행된다. 입장 순서대로 원하는 동·호수를 지정할 수 있다. ",
+"time": "2026-12-13T20:10+09:00",
+"id": "427b4769033b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "李 “부동산 불법 투기 전수조사…전담기구 설치-투기이익 이상 환수”",
+"url": "https://www.donga.com/news/Politics/article/all/20261213/135191989/1",
+"summary": "이재명 대통령이 13일 “모든 불법적 부동산 투기 행위에 대해서는 세무조사와 징세, 수사와 형사처벌, 전수조사와 고액 과징금 등의 행정벌을 예외 없이 엄격하게 시행할 것”이라며 “전담 기구를 설치하고, 그 이전이라도 전담팀을 구성해 운영할 것”이라고 밝혔다. 부동산감독원 설립을 재차 추진해 부동산 불법행위 대응 컨트롤타워 역할을 맡길 것이란 전망이 나온다.",
+"time": "2026-12-13T19:44+09:00",
+"id": "8013f3296b2a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "뉴시스",
+"title": "\"수출 호조에도 소비·고용은 부진\"…전문가 \"달러 자산 비중 늘려야\"",
+"url": "https://www.newsis.com/view/NISX20261213_0003906790",
+"summary": "[서울=뉴시스]허준희 인턴 기자 = 반도체 중심의 수출 증가가 고용과 내수로 이어지지 않는 구조적 한계 속에서 증시 급등락과 부동산 규제 여파, 통화·수급 변수가 겹치며 한국 경제와 증시의 변동성이 커졌다는 진단이 나왔다. 홍춘욱 프리즘투자자문 대표는 12일 공개된 유튜브 채널 '부티플 - 부의 배수를 높여라' 인터뷰에서 현재 한국 경제의 내수 부진 원인과",
+"time": "2026-12-13T19:29+09:00",
+"id": "4d08bb490b57",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
+"url": "https://www.mk.co.kr/news/economy/12233086",
+"summary": "동일한 치료에 180배 가격차 보험금 노린 병원의 과잉진료 결국 선량한 가입자 부담으로 “비급여 진료 투명성 높여야”# 서울 소재의 A의원은 최근 하지정맥류 환자에게 한 차례 레이..",
+"time": "2026-12-13T18:32+09:00",
+"id": "176fee80cd81",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "저금리에 끌려 車 담보대출 늘어…감가상각으로 빚이 중고차값 넘어설수도",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135191375/1",
+"summary": "경기 오산시에서 2022년 애견 카페를 창업한 김모 씨는 경기 불황에 지난해 2000만 원의 소득을 올리는 데 그쳤다. 사업장 이전을 위해 대출을 알아봤지만 이미 주택담보대출, 신용대출 등을 이용해 심사에서 거절당할 가능성이 높다는 얘기를 들었다. 김 씨는 “대출 한도가 넉넉하면서도 금리가 신용대출보다 상대적으로 낮은 자동차 담보대출로 700만 원을 빌렸다",
+"time": "2026-12-13T18:04+09:00",
+"id": "46281875a811",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
+"url": "https://www.mk.co.kr/news/economy/12233060",
+"summary": "정부가 지난 5월부터 준비해오던 '2045 중장기 국가발전전략'을 다음달 발표한다. '2045 전략'의 핵심 슬로건은 '행복'으로 결정된 것으로 알려졌다. 13일 관가에 따르면 ..",
+"time": "2026-12-13T17:33+09:00",
+"id": "28f3babdf81e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+"url": "https://www.mk.co.kr/news/economy/12233055",
+"summary": "정부가 다음달 발표할 '2045 중장기 국가발전전략'의 핵심은 '국민의 행복'이다. 성장의 과실을 모두에게 나눈다는 단기 목표를 달성하되, 중장기적으로는 국민 삶의 질을 실질적으로..",
+"time": "2026-12-13T17:33+09:00",
+"id": "269fac207e0c",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "한국, 높은 취득·상속세에 재산 세수 비중 OECD 1위",
+"url": "https://www.mk.co.kr/news/economy/12233054",
+"summary": "한국이 경제협력개발기구(OECD) 회원국 가운데 전체 세수에서 재산 관련 세금이 차지하는 비중이 3년 연속 가장 높은 것으로 집계됐다. 취득세·증권거래세 등 거래세와 상속·증여세 ..",
+"time": "2026-12-13T17:33+09:00",
+"id": "208e6f7d4b1a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "정부 \"야간 외환거래 늘리면 인센티브\"",
+"url": "https://www.mk.co.kr/news/economy/12233051",
+"summary": "정부가 야간 외환시장 유동성을 높이기 위해 심야에 외환을 거래하는 금융기관에 인센티브를 주는 방안을 검토한다. 또 해외 투자자들이 국내에 원화 현금계좌를 개설하지 않고도 환전·결제..",
+"time": "2026-12-13T17:33+09:00",
+"id": "0f00751c1ff4",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "갈등 커진 배달앱 수수료 15% 상한제 연내입법 무산",
+"url": "https://www.mk.co.kr/news/economy/12233050",
+"summary": "배달 애플리케이션(앱) 수수료 규제 법안의 연내 입법이 사실상 무산됐다. 법안이 발의된 지 1년이 넘도록 국회 정무위원회 법안심사소위원회 문턱조차 넘지 못한 데다 수수료 규제를 둘..",
+"time": "2026-12-13T17:33+09:00",
+"id": "355da159e7b9",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "[단독] 국세청, 건강검진 지원비 '비과세' 기준 마련 추진",
+"url": "https://www.mk.co.kr/news/economy/12233049",
+"summary": "국세청이 기업이 임직원에게 지원하는 건강검진비와 관련한 비과세 기준을 소득세법 시행령에 명문화하는 방안을 검토 중인 것으로 확인됐다. 앞서 국세청이 삼성그룹 금융 계열사 A법인의 ..",
+"time": "2026-12-13T17:33+09:00",
+"id": "22b50cebb2c4",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "김민석 “당론은 당론” 경고, 파시즘의 어원을 살피게 한다 [논설실 Pick]",
+"url": "https://www.mk.co.kr/news/economy/12232993",
+"summary": "“당론은 당론…비판에도 선이 있다” “각자의 과제보다 공동과제에 집중” 점잖은 입틀막 필요한 사정이 있는 건가김민석 더불어민주당 대표의 말은 슴슴하다. 자극적인 수사를 피한다. 그..",
+"time": "2026-12-13T17:13+09:00",
+"id": "fdb545150f29",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "[표] 외국환율고시표",
+"url": "https://www.mk.co.kr/news/economy/12232992",
+"summary": "",
+"time": "2026-12-13T17:12+09:00",
+"id": "1ebbef85eb0c",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "은행이 조정한 사장님 빚 … 계좌당 평균 1억 넘었다",
+"url": "https://www.mk.co.kr/news/economy/12232990",
+"summary": "5대 은행(신한·KB국민·하나·우리·NH농협은행)이 자체적으로 채무를 조정해준 개인사업자의 계좌당 평균 원금이 1억원을 넘는 것으로 나타났다. 정부의 자영업자 채무 조정 프로그램인..",
+"time": "2026-12-13T17:12+09:00",
+"id": "43e46018363c",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "BNK 자회사 5곳 CEO 내정 … 3개사에 외부 전문가 수혈",
+"url": "https://www.mk.co.kr/news/economy/12232988",
+"summary": "BNK금융지주가 자회사 5곳의 차기 대표 후보를 확정했다. 비은행 계열사 3곳에 외부 전문가를 수혈해 사업 경쟁력을 강화한다는 구상이다. BNK금융은 지난 11일 자회사 최고경영..",
+"time": "2026-12-13T17:12+09:00",
+"id": "570cf27cd8a0",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "하지정맥류 치료 2천만원…줄줄 새는 실손",
+"url": "https://www.mk.co.kr/news/economy/12232989",
+"summary": "#서울 소재의 A의원은 최근 하지정맥류 환자에게 한 차례 레이저 시술비로 2000만원을 청구했다. 지방의 다른 의원에서 50만원에 받을 수 있는 시술에 무려 40배 가격을 매긴 것..",
+"time": "2026-12-13T17:12+09:00",
+"id": "6c2ef7398794",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "농업에 금융리스 바람 … 수확기에 원금 갚는다",
+"url": "https://www.mk.co.kr/news/economy/12232987",
+"summary": "#충남 금산군 제원면에서 인삼을 재배하는 김 모씨(50)는 올해 금융리스를 이용해 트랙터 두 대를 마련했다. 가격이 총 9600만원에 달했지만 계약 당시 초기 납입금은 두 대를 합..",
+"time": "2026-12-13T17:12+09:00",
+"id": "11068373e4f3",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "\"밸류업, 기업의 지속가능한 성장 틀서 봐야\"",
+"url": "https://www.mk.co.kr/news/economy/12232964",
+"summary": "\"밸류업은 주식시장을 부양한다는 단기적 관점을 넘어 우리 기업과 경제의 지속가능한 성장을 유도하고 지원한다는 큰 틀에서 봐야 합니다.\" 김주현 전 금융위원장(68)은 최근 매일경제..",
+"time": "2026-12-13T17:04+09:00",
+"id": "ba9ab34c9979",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "“새 병원갈 때마다 MRI 찍어야 했는데”…24일부터 병원 간 촬영 이력 공유",
+"url": "https://www.mk.co.kr/news/society/12232938",
+"summary": "오는 24일부터 환자가 병원을 옮겨 자기공명영상(MRI) 검사를 받더라도 의료기관이 다른 병원에서 촬영한 이력을 확인할 수 있게 된다. 병원 간 검사 정보를 공유해 불필요한 중복 ..",
+"time": "2026-12-13T16:47+09:00",
+"id": "7b8b5c6f33d5",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "뉴시스",
+"title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
+"url": "https://www.newsis.com/view/NISX20261213_0003906725",
+"summary": "[서울=뉴시스]허준희 인턴 기자 = 서울 아파트값이 95주 만에 하락 전환한 가운데 고금리와 세금 부담, 고령층의 자산 현금화 움직임이 내년 집값 하락을 부추길 수 있다는 전망이 나왔다. 표영호 굿마이크 대표는 지난 11일 유튜브 채널 '표영호 tv / 경제적 자유와 행복을 위하여'에 출연해 \"쉬지 않고 계속 오르기만 하던 서울 아파트값 상승률이 드디어 마",
+"time": "2026-12-13T16:41+09:00",
+"id": "e5598a34c962",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "李 “분당 아파트 근저당권, 투기와 무관... ‘거래 활성화’ 위해 필요”",
+"url": "https://www.chosun.com/economy/economy_general/2026/12/13/GUYDMZTGGMZWCOJYGY3WEZTFMY/",
+"summary": "이재명 대통령이 13일 “대출담보와 잔금담보는 구별해야 한다”며 자신의 분당 아파트 매각 당시 설정한 근저당권 관련 비판에 대해 반박하고 나섰다. 이 대통령은 이날 소셜미디어(SNS) 엑스(X, 옛 트위터)에서 “사금융 근저당도 불법투기에 해당하나요?”라는 댓글을 공유하며 이같이 말했다. 이 대통령은 “정부가 부동산 투기를 막기 위해 금융권이 부동산에 담",
+"time": "2026-12-13T16:37+09:00",
+"id": "5627d38bc9dc",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "재산 관련 세금 비중, 한국 3년째 OECD 1위···세금·사회보험료 부담은 하위권",
+"url": "https://www.khan.co.kr/article/202612131609001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "지난 10일 서울 노원구 아파트의 모습. 연합뉴스한국의 조세수입에서 재산 관련 세금이 차지하는 비중이 경제협력개발기구(OECD) 회원국 중 3년 연속 가장 높은 것으로 나타났다. 거래세와 상속·증여세 비중은 높았지만 재산세·종합부동산세 등 부동산 보유세 비중은 12위에 마물렀다. 특히 한국의 경제 규모 대비 세금·사회보험료 금액이 경제협력개발기구(OECD)",
+"time": "2026-12-13T16:09+09:00",
+"id": "ed995feb54e8",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "동대문·청량리도 월세 400만원…전세 부족에 고가 월세 늘어나",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135190266/1",
+"summary": "서울 월세 가격이 상승하면서 강남권을 제외한 곳에서도 400만 원 이상의 고가 월세가 늘어나고 있다. 전세 매물 부족과 가격 상승에 따라 월세 가격도 동반 상승한 영향으로 보인다.13일 국토교통부 실거래가 공개시스템에 따르면 올해 들어 이날까지 강남3구(서초구, 강남구, 송파구)와 용산구를 제외한 서울 21개 자치구에서 월세 400만 원 이상 계약은 849",
+"time": "2026-12-13T15:53+09:00",
+"id": "06705129133d",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "안암 캠퍼스타운 창업공간 확충… 청년 창업가 임대주택 12가구 공급",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/13/MQZDSYRRMZRWKOJVME3DGZJVGI/",
+"summary": "서울 성북구 안암동 캠퍼스타운에 청년 창업인을 위한 일터가 넓어지고 창업지원주택 12가구가 들어선다. 서울시는 지난 11일 열린 제4차 도시계획위원회 재생분과위원회에서 안암동5가 104-338 일대 ‘안암동 캠퍼스타운 도시재생활성화계획 변경안’을 원안대로 통과시켰다고 13일 밝혔다. 우선 입주 공간을 늘리기 위해 안암어울림센터 3·4층에 창업스튜디오가 마련",
+"time": "2026-12-13T15:37+09:00",
+"id": "0a30b2d96762",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "여의도 삼부아파트, 최고 59층·1735가구로 재건축",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/13/MU2TGMDGGIYTKMTFMVTDEMTGMQ/",
+"summary": "1975년에 지어진 서울 영등포구 여의도 삼부아파트가 최고 59층, 1735가구 규모 한강변 복합단지로 거듭난다. 서울시는 지난 11일 열린 제15차 신속통합기획 수권분과위원회에서 여의도 삼부아파트 재건축 정비계획과 지구단위계획 결정안을 수정 가결했다고 13일 밝혔다. 한강과 금융중심지 사이 여의도에 있는 삼부아파트는 지하철 5호선 여의나루역과 가깝다. 새",
+"time": "2026-12-13T15:26+09:00",
+"id": "0bdb779651f9",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "경향신문",
+"title": "경기도 순자산 84% 오르는 동안 대구 3% ‘찔끔’ 올라",
+"url": "https://www.khan.co.kr/article/202612131455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "지난달 서울 강남권 아파트 모습. 문재원 기자수도권 부동산 가격이 뛰면서 수도권과 비수도권 가구 간 자산 격차가 최근 10년 사이 크게 벌어진 것으로 나타났다. 2017년만해도 비슷했던 경기와 대구 지역의 경우, 올해 경기 지역 순자산이 84% 넘게 증가하는 동안 대구는 3% 늘어나는 데 그쳤다.13일 국가데이터처·한국은행·금융감독원의 ‘2026 가계금융복",
+"time": "2026-12-13T14:55+09:00",
+"id": "8206a334b332",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
+"url": "https://www.mk.co.kr/news/economy/12232858",
+"summary": "한국 장바구니 물가 OECD중 2번째로 낮아 농산물 가격이 떨어지며 소비자 물가 상승폭 제한국제 유가 상승에도 농산물 가격이 하락세를 이어가면서 국내 소비자 물가 상승률이 3개월 ..",
+"time": "2026-12-13T14:41+09:00",
+"id": "eba076974b06",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "20년만의 최악 맞은 건설업…폐업신고 4940건, 작년의 1.5배",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135189965/1",
+"summary": "올해 전국 건설업 폐업 신고 건수가 지난해 같은 기간보다 50% 가까이 급증하며 5000건에 육박했다. 고금리와 공사비 상승, 부동산 경기 침체 등이 맞물리면서 20년 만에 연간 가장 많은 건설사가 폐업할 것으로 전망된다. 13일 국토교통부 건설산업지식정보시스템(KISCON)에 따르면 올해 1월 1일부터 이달 13일까지 전국 건설업 폐업 신고(변경·정정·철",
+"time": "2026-12-13T14:33+09:00",
+"id": "2119e3c00f92",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "서초 롯데캐슬 아트팰리스 등 12월 셋째 주 전국 8곳서 1821가구 청약",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/13/GU3DAYTFHA4TEN3FGAZTEZBVGI/",
+"summary": "12월 셋째 주 전국 8개 단지에서 총 1821가구가 청약 신청을 받는다. 이 중 약 92%가 수도권에 집중됐다. 13일 부동산 시장조사 업체 리얼투데이에 따르면, 전체 접수 물량 1821가구 가운데 91.8%인 1671가구가 서울과 경기 등 수도권에 몰렸다. 오피스텔과 공공지원 민간임대, 공공분양, 지분적립형, 청년안심주택 등이 대상이며, 행복주택은 빠졌",
+"time": "2026-12-13T14:04+09:00",
+"id": "4a6167d4aa3b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "상위 20% 순자산 16억 돌파…전체 순자산의 65.5% 보유",
+"url": "https://www.donga.com/news/Economy/article/all/20261213/135189663/1",
+"summary": "국내 순자산 상위 20% 가구가 평균 16억 원이 넘는 순자산을 보유한 것으로 나타났다. 이들이 가진 부동산 자산이 연평균 6.3% 증가하는 동안 하위 20% 가구는 사실상 제자리걸음을 하면서 상위 20% 가구가 전체 순자산에서 차지하는 비중도 5년 연속 상승해 65%를 넘어섰다. 13일 국가데이터처 가계금융복지조사에 따르면 순자산(자산에서 부채를 뺀 값)",
+"time": "2026-12-13T14:01+09:00",
+"id": "949affe5bd23",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "李 “서울 주요 지역, 내년 종부세 줄어들 것”",
+"url": "https://www.chosun.com/economy/economy_general/2026/12/13/GA2DQYJXMVSWCZJSMFRDKN3GGY/",
+"summary": "이재명 대통령은 13일 “서울 주요 지역의 내년도 종부세는 줄어들 것이며 내후년 종부세는 훨씬 더 줄어들 것으로 예상된다”고 했다. 이 대통령은 이날 소셜미디어(SNS) 엑스(X, 옛 트위터)에 이같이 밝히며 “부동산 관련 세금은 집값을 잡기 위해서가 아니라 다른 세금과 달리 부동산 투기를 위해 왜곡돼 있던 것을 정상화 하는 것”이라고 했다. 그러면서 “",
+"time": "2026-12-13T13:42+09:00",
+"id": "be3ccf737563",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "동아일보",
+"title": "李 “주요지역 종부세 줄어들 것…집값 잡기 아니라 왜곡 정상화”",
+"url": "https://www.donga.com/news/Politics/article/all/20261213/135189855/1",
+"summary": "이재명 대통령이 13일 X(옛 트위터)를 통해 서울의 종합부동산세 부담이 내년부터 줄어들고 내후년에는 더욱 감소할 것으로 전망하면서, 비정상적인 투기 집값의 정상화와 주택 공급 추진 의지를 밝혔다.이 대통령은 이날 X에 종합부동산세 관련 이용자 게시물을 공유한 뒤 “서울 주요 지역의 내년도 종부세는 줄어들 것이며 내후년 종부세는 훨씬 더 줄어들 것으로 예상",
+"time": "2026-12-13T13:38+09:00",
+"id": "2b98ce8136e8",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "우리銀, 취약층 겨울나기 지원…연탄·난방유 등 기부",
+"url": "https://www.mk.co.kr/news/economy/12232832",
+"summary": "우리은행은 지난 11일 서민금융진흥원, 금융감독원 등 11개 금융기관과 함께 에너지 취약계층을 지원하는 사회공헌 캠페인 ‘사랑의 온기나눔’에 참여했다고 밝혔다. 참여기관 임직원들은..",
+"time": "2026-12-13T13:27+09:00",
+"id": "3af26c875f7e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "수확기에 원금 갚는다…농업에도 금융리스 확산",
+"url": "https://www.mk.co.kr/news/economy/12232831",
+"summary": "농협캐피탈 농기계 금융리스 올해 10월까지 305억 취급 전년 동기 대비 135% 증가#. 충남 금산군 제원면에서 인삼을 재배하는 김 모씨(50)는 올해 금융리스를 이용해 트랙터 ..",
+"time": "2026-12-13T13:22+09:00",
+"id": "f7f9a047ce2f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "조선일보",
+"title": "100억까지 치솟았던 노홍철의 22억 압구정 아파트, 지금은 얼마일까",
+"url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/13/GE3WGOBVGBSWEYZXME3GMYTEHE/",
+"summary": "[땅집고] 방송인 노홍철은 과거 시세보다 5000만원을 더 주겠다는 제안에 서울 강남구 압구정 현대아파트를 팔았다가 얼마 안 돼 집값이 12억원이나 오르는 것을 지켜봐야 했다. 그가 2010년 22억원대에 경매로 낙찰받았던 아파트는 올해 동일 면적 기준 90억원대를 찍었다. 다만 최근 강남권 매수세가 위축되면서 호가를 60억원대까지 낮춘 매물도 등장하고 있",
+"time": "2026-12-13T13:00+09:00",
+"id": "6a0e021193aa",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "택배비 4000원 냈더니 270만원 결제됐어요…연말 사기문자 판친다",
+"url": "https://www.mk.co.kr/news/economy/12232795",
+"summary": "금감원, 스미싱 소비자경보 발령 교통범칙금사칭 650만원 결제도 부친 모바일부고문자 흉내내기도 직접결제 인증땐 피해구제 어려워A씨는 최근 택배 배송에 문제가 생겼다는 문자메시지를 ..",
+"time": "2026-12-13T12:01+09:00",
+"id": "dd988c77c78a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "매일경제",
+"title": "美프린스턴 핵융합연구소장 “인공태양 상용화시 원전 강국 韓 유리”",
+"url": "https://www.mk.co.kr/news/economy/12232815",
+"summary": "스티븐 카울리 프린스턴플라즈마연구소장 인터뷰 “태양을 병속에 담았다” 70년 핵융합 연구 주역 “핵융합 상용화 2030년대 중후반 가능”“15년 전 ‘어떻게 병 속에 태양을 가둘 ..",
+"time": "2026-12-13T12:00+09:00",
+"id": "97c304235a3a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
 {
 "source": "조선일보",
 "title": "OECD 회원국 가운데 한국 재산 관련 세수 비중 1위...부동산 보유세는 12위",
@@ -1737,47 +2040,11 @@
 },
 {
 "source": "조선일보",
-"title": "'한국 최고 미인 배우', 일산 땅 뺏기고 압구정현대까지 잃은 이유",
-"url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/13/MVSTAZJTGZRDIMTEME2TAOLEMY/",
-"summary": "[땅집고] 1970~80년대 브라운관을 사로잡았던 미녀 배우 정윤희. 지금으로부터 약 12년 전, 그가 20년 넘게 실거주하던 서울 강남구 압구정동 현대아파트를 경매로 빼앗겼다. 남편이 운영하던 중견 건설기업이 지방에서 아파트를 짓다 자금난에 빠지면서 그 여파가 회장 개인 소유의 주택까지 번졌던 탓이다. ◇중앙건설 회장과 결혼 성공했지만…지방 아파트",
-"time": "2026-12-13T10:12+09:00",
-"id": "9c42c8061514",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "동아일보",
-"title": "“보증금 7000만원 못 받아 지급명령 신청했는데”…2달 허비한 이유[집과법]",
-"url": "https://www.donga.com/news/Society/article/all/20261211/135163775/2",
-"summary": "임대차 계약이 끝났는데도 집주인이 보증금을 돌려주지 않는다면 지급명령이나 보증금 반환소송을 통해 강제집행에 필요한 집행권원을 확보할 수 있다. 지급명령은 소송보다 비용이 적게 들고 절차도 간단하지만, 집주인의 소재가 불분명하거나 다툼이 예상된다면 오히려 시간을 허비할 수 있다.임차인 A 씨는 보증금 7000만 원을 돌려받지 못하자 법원에 지급명령을 신청했다",
-"time": "2026-12-13T10:00+09:00",
-"id": "bae45546bc1e",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "6800가구 공급하는 태릉CC 개발 ‘청신호’… 유네스코, 영향평가 긍정 검토",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/13/GUZGEMZXMM2DCYTGHFSWCZRZGE/",
-"summary": "서울 노원구 태릉골프장(태릉CC) 일대에 6800가구 규모 주택을 짓는 사업과 관련해 조선왕릉 주변에 미칠 영향을 따지는 세계유산영향평가 절차가 올해 안에 마무리될 가능성이 커졌다. 국가유산청은 지난 9월 14일 유네스코에 낸 ‘태릉 공공주택지구 개발사업 세계유산영향평가(HIA) 보고서’에 대해 유네스코 세계유산센터가 지난달 26일 보낸 공식 서한을 받아",
-"time": "2026-12-13T09:56+09:00",
-"id": "674fa78f21a4",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
 "title": "李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치”",
 "url": "https://www.chosun.com/economy/economy_general/2026/12/13/MM2GCOBVHA2TIMZSMVSTGMRUHA/",
 "summary": "이재명 대통령이 13일 불법 부동산 투기 행위에 대응할 상설 전담기구를 설치하고 세무조사와 형사처벌은 물론 투기 이익을 넘어서는 환수 조치를 예외 없이 시행하겠다고 밝혔다. 이 대통령은 이날 소셜미디어(SNS) 엑스(X, 옛 트위터)에 정부의 ‘집값 띄우기’ 전수조사를 다룬 영상을 공유하며 “모든 불법적 부동산 투기행위에 대해서는 세무조사와 징세, 수사와",
 "time": "2026-12-13T09:47+09:00",
 "id": "6f22667ace5a",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "동아일보",
-"title": "李 “불법 부동산 투기 전담기구 설치…투기 이익 이상 환수”",
-"url": "https://www.donga.com/news/Politics/article/all/20261213/135189080/1",
-"summary": "이재명 대통령이 13일 불법 부동산 투기 행위에 대응할 상설 전담기구를 설치하고 세무조사와 형사처벌은 물론 투기 이익을 넘어서는 환수 조치를 예외 없이 시행하겠다고 밝혔다.이 대통령은 이날 X(옛 트위터)에 정부의 ‘집값 띄우기’ 전수조사를 다룬 영상을 공유하며 “모든 불법적 부동산 투기행위에 대해서는 세무조사와 징세, 수사와 형사처벌, 전수조사와 고액과징",
-"time": "2026-12-13T09:33+09:00",
-"id": "dbbd6eb98a97",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -1796,15 +2063,6 @@
 "summary": "60대 여성 1세대 평균 月 17만원 5세대 환승 땐 보험료 88% 절감 3년 간 50% 전환 할인 혜택도 비급여 치료 잦다면 신중할 필요#. 60대 여성 A씨는 1세대 실손의료보..",
 "time": "2026-12-13T09:17+09:00",
 "id": "43b92db7af87",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "동아일보",
-"title": "“재건축 꿀물 빨던 시대 끝났다, 이젠 자기 돈 필요”…전문가가 꼽은 이유 셋",
-"url": "https://www.donga.com/news/Economy/article/all/20261213/135188923/1",
-"summary": "일반분양 수익으로 공사비를 충당하던 재건축 시대가 끝났다는 전문가의 진단이 나왔다. 건설 현장의 노동 생산성 저하와 각종 건축 성능 기준 강화, 금융 비용 상승 등으로 인해 조합원들의 추가분담금 부담은 더욱 커질 것이라는 분석이다.최근 ‘부동산 클래스’를 통해 건설 현장 전문가이자 고려사이버대 건축공학부 최도영 교수가 출연해 재건축 사업의 현실과 노후 아파",
-"time": "2026-12-13T09:00+09:00",
-"id": "39074346a3d2",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -1832,15 +2090,6 @@
 "summary": "상위 20% 순자산 평균 16억원 부동산이 키운 자산 양극화 현상 소득보다 자산 증가율 격차 더 커국내 순자산 상위 20% 가구의 평균 순자산이 9년 새 7억원 가까이 불어나면서 ..",
 "time": "2026-12-13T08:45+09:00",
 "id": "f7b284bb664a",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "동아일보",
-"title": "“내 집 마련해 30년간 살았을 뿐인데…” 재초환 첫 부과에 강남권 긴장",
-"url": "https://www.donga.com/news/Economy/article/all/20261213/135188777/1",
-"summary": "“반포주공1단지에 1988년 내 집 마련을 해 30년 넘게 살면서 자식들도 다 키웠다. 집을 샀다 팔았다 하지 말고 실거주하라는 게 요즘 부동산정책 취지 아닌가. 투기를 한 것도 아닌데 수억 원을 토해내라고 하니 받아들일 수 없다.”12월 8일 서울 서초구 반포동 반포래미안트리니원(옛 반포주공1단지 3주구)에서 만난 이 아파트 소유주 A 씨는 재건축초과이익",
-"time": "2026-12-13T08:01+09:00",
-"id": "5a964be7fd06",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -1934,60 +2183,6 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "조선일보",
-"title": "\"국평 받으려면 11억 내라\" 망원1구역 재개발 분담금 '논란'",
-"url": "https://www.chosun.com/economy/realty/redevelop/2026/12/13/HFSDAZLBGEYDGMJWGU3WINJRG4/",
-"summary": "[땅집고] “이번에 재개발 분담금 받아들고 깜짝 놀랐습니다. 망원1구역엔 작은 빌라 사는 분들이 많은데, 34평 아파트 받으려면 10억원이나 내야 한다니까…” 마포구청이 지난 10월 서울시 신속통합기획 재개발 후보지로 최종 결정된 망원1구역 일대 토지 등 소유자에게 예상 분담금 추산액 자료를 전달했다. 소유자들이 보유한 토지 주택 자산가치에 따라 분담금",
-"time": "2026-12-13T06:00+09:00",
-"id": "efeef23e0646",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "\"2040년까지 인구 2배 늘어날 곳\"…'제2의 동탄' 될 지역은",
-"url": "https://www.chosun.com/economy/realty/2026/12/13/MNRTOOBRG4ZDMM3GGVTDEZDDMY/",
-"summary": "[땅집고] “지금은 투자 시장이 아닙니다. 무주택자가 첫 집을 사거나 1주택자가 갈아탈 수 있는 지역만 오릅니다.” 김학렬 스마트튜브 부동산조사연구소장은 최근 땅집고TV 유튜브 라이브 ‘미리 보는 2027 부동산 골든타임’에 출연해 내년 오를 지역을 고르는 기준을 이렇게 설명했다. 김 소장은 15년 넘게 한국갤럽에서 부동산 시장 리서치를 담당한 경험을",
-"time": "2026-12-13T06:00+09:00",
-"id": "d657852e95f8",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "폐배터리서 리튬 뽑으면 ‘제조업’ 인정한다… 막혔던 기업 투자 풀리나",
-"url": "https://www.chosun.com/economy/industry-company/2026/12/13/MZRDIZJVHFSGEMJXGA3DKZJSME/",
-"summary": "정부가 폐배터리 원료재생업을 기존 폐기물 관련 업종에서 제조업으로 재분류하는 방안을 검토한다. 국내 원료재생 기업은 폐배터리에서 리튬·니켈 등 배터리 원료를 생산하지만, 정작 산업분류상 폐기물 업종에 속해 산업단지 입주나 공장 신·증설 등에 제약을 받아왔다. 유럽연합(EU)이 대(對)중국 폐배터리 원료 수출을 제한하고, 미국도 중국산 배터리 원료·부품 사용",
-"time": "2026-12-13T06:00+09:00",
-"id": "4163b76f6c99",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "\"입주 7년째 땅문서 없어요\" 등기 막힌 1280가구 대단지 기구한 사연",
-"url": "https://www.chosun.com/economy/realty/2026/12/13/MRTGCZDGMI4GMZRUGRRWGZTDME/",
-"summary": "[땅집고] 경기 평택시 동삭동의 대단지 아파트가 입주 7년이 지나도록 토지 등기를 마치지 못한 것으로 나타났다. 건물 소유권은 등기했지만 아파트가 들어선 토지에 대한 권리는 등기하지 못하면서 주택담보대출 등 재산권 행사에 차질이 빚어지고 있다. 아파트 부지를 개발한 도시개발조합과 아파트 사업 주체인 지역주택조합 간의 다툼이 근본 원인이지만 주민들은 평택시가",
-"time": "2026-12-13T06:00+09:00",
-"id": "e6e6c7dec1e1",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "“공제 줄기 전에 팔자”… 서울 20년 넘게 보유한 집 매도 역대 최다",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/13/HEZTOOBZME2DSY3FGYZDOMBZMI/",
-"summary": "서울에서 아파트·빌라 등 집합건물을 20년 넘게 보유하다 판 사람이 올해 11개월 만에 1만3000명을 넘어 역대 최다를 기록했다. 2년 가까이 이어진 집값 상승으로 차익이 커진 데다 보유세 부담이 늘었고, 양도소득세 장기보유특별공제(장특공제)를 거주 기간 중심으로 바꾸는 세법 개정까지 이뤄지면서 ‘현행 제도가 적용될 때 팔자’는 장기 보유자가 늘어난 것으",
-"time": "2026-12-13T06:00+09:00",
-"id": "a63fb3189063",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "현금 부자도 등 돌린 경매… 래미안대치팰리스, 실거래가보다 11억 싸게 낙찰",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/13/G44TEN3EGIZGMZDFHE4GGOJRHA/",
-"summary": "서울 강남권 초고가 아파트가 법원 경매에서 최근 실거래가보다 6억~11억원 낮은 값에 잇따라 낙찰되고 있다. 시가 25억원을 넘는 주택의 주택담보대출 한도가 2억원으로 묶인 데다 기준금리까지 오르면서, 수십억원의 현금이 필요한 고가 아파트 경매에서 입찰 경쟁이 눈에 띄게 약해졌다. 13일 경매정보업체 마이옥션에 따르면 지난 10일 서울중앙지법에서 진행된 강",
-"time": "2026-12-13T06:00+09:00",
-"id": "d9fca34b40e6",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
 "source": "뉴시스",
 "title": "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
 "url": "https://www.newsis.com/view/NISX20261211_0003905272",
@@ -2069,15 +2264,6 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "뉴시스",
-"title": "HUG가 전세보증금 맡아준다…'전월세 안심신탁' 뭐길래[짤막영상]",
-"url": "https://www.newsis.com/view/NISX20261130_0003889445",
-"summary": "[서울=뉴시스] 강세훈 기자, 김명현 인턴기자 = '전월세 안심신탁'은 전세보증금을 주택도시보증공사(HUG)가 보관하고 임대인에게는 매달 수익을 지급하는 제도다. 임대인은 세전 연 4.35%의 약정 수익을 얻고, 임차인은 보증금 반환 위험과 보증료 부담을 덜 수 있는 구조다. 12일 HUG 공식 유튜브 채널에 최근 '전월세 안심신탁 참견구역' 시리즈 첫 편",
-"time": "2026-12-12T22:00+09:00",
-"id": "56cbab58a362",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
 "source": "매일경제",
 "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
 "url": "https://www.mk.co.kr/news/economy/12232713",
@@ -2114,75 +2300,12 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "뉴시스",
-"title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
-"url": "https://www.newsis.com/view/NISX20261212_0003906245",
-"summary": "[서울=뉴시스]전민영 인턴 기자 = 전문가가 2027년 부동산 시장의 핵심 변수로 기준금리를 꼽으며 3.5%를 시장의 임계점으로 제시했다. 박원갑 KB국민은행 부동산수석전문위원은 11일 구독자 53만명을 보유한 유튜브 채널 '경제 읽어주는 남자(김광석TV)'에 출연해 \"2027년에 주택 시장을 본다면 가장 큰 변수가 기준금리라고 보고 있다\"며 \"금리 임계점",
-"time": "2026-12-12T14:01+09:00",
-"id": "56814e63a789",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "동아일보",
-"title": "“5년 버텼는데 더 힘들어진다”…주담대 165조 금리 재산정에 영끌족 비상",
-"url": "https://www.donga.com/news/Economy/article/all/20261212/135188219/1",
-"summary": "올해 4분기 165조원 규모의 주택담보대출 금리가 재산정되면서 저금리 때 빚을 내 집을 산 영끌족의 이자 부담이 커질 수 있다는 경고가 나왔다.지난 11일 구독자 104만명의 유튜브 채널 ‘웅달 책방’에 출연한 박은정 감정평가사는 저금리 시절 대출을 최대한 끌어다 집을 산 사람들의 상환 부담이 커지고 있다고 진단했다.박 감정평가사는 “과거 2~3%대 금리로",
-"time": "2026-12-12T13:51+09:00",
-"id": "a47d6245be15",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "\"5년 버텼는데 더 힘들어진다\"…주담대 165조 금리 재산정에 영끌족 비상",
-"url": "https://www.newsis.com/view/NISX20261212_0003906244",
-"summary": "[서울=뉴시스]장인혜 인턴 기자 = 올해 4분기 165조원 규모의 주택담보대출 금리가 재산정되면서 저금리 때 빚을 내 집을 산 영끌족의 이자 부담이 커질 수 있다는 경고가 나왔다. 지난 11일 구독자 104만명의 유튜브 채널 '웅달 책방'에 출연한 박은정 감정평가사는 저금리 시절 대출을 최대한 끌어다 집을 산 사람들의 상환 부담이 커지고 있다고 진단했다. ",
-"time": "2026-12-12T13:40+09:00",
-"id": "00a0f62cb89a",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "한국 부동산 붕괴 경고 나왔다?…\"영끌족, 5억 빚 어떻게 갚나\"",
-"url": "https://www.newsis.com/view/NISX20261212_0003906243",
-"summary": "[서울=뉴시스]장인혜 인턴 기자 = 한국 부동산 시장의 붕괴 가능성이 거론되면서, 대출을 끼고 집을 산, 이른바 '영끌족'의 빚 상환 부담에 대한 경고가 나왔다. 지난 11일 저서 '복합불황 2027~2030'의 저자인 박홍기 작가는 자신의 유튜브 채널 '박홍기 작가 TV 삶 테크'에서 \"해외에서 한국 부동산 시장이 붕괴한다고 경고하는 연구 보고서들이 올라",
-"time": "2026-12-12T13:21+09:00",
-"id": "b0c02fbdb217",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "95주 만에 꺾인 서울 집값…전문가 \"내년 말까지 강남 불패 없다\"",
-"url": "https://www.newsis.com/view/NISX20261212_0003906260",
-"summary": "[서울=뉴시스]김드보라 인턴 기자 = 서울 아파트값이 95주 만에 하락세로 돌아선 가운데 내년에는 고가 아파트를 중심으로 가격 조정이 이어지면서 '강남 불패'가 일시적으로 흔들릴 것이라는 전문가 분석이 나왔다. 박원갑 KB국민은행 부동산 수석전문위원은 지난 11일 유튜브 채널 '경제 읽어주는 남자(김광석TV)'에 공개된 '95주 만에 꺾인 서울 집값, 20",
-"time": "2026-12-12T11:56+09:00",
-"id": "c1621f63baa2",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "생활비에 빠듯한 살림, 연말정산 공제 빠뜨리지 않으려면 [양극화 가계부③]",
-"url": "https://www.newsis.com/view/NISX20261211_0003905617",
-"summary": "[세종=뉴시스]여동준 기자 = 소득이 적은 가구일수록 식료품과 주거·의료비가 소비에서 차지하는 비중이 컸다. 연말정산을 앞둔 근로자라면 추가 소비로 공제를 늘리기보다 이미 낸 월세와 병원비에서 놓친 공제가 없는지 먼저 확인할 필요가 있다. 올해는 따로 사는 무주택 부부의 월세와 어린 자녀의 예체능 수강료 등 공제 대상도 넓어졌다. 다만 소득이 적어 이미 납",
-"time": "2026-12-12T11:00+09:00",
-"id": "c62557c8c1a2",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "매일경제",
 "title": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
 "url": "https://www.mk.co.kr/news/economy/12232550",
 "summary": "빚투 수요 마통으로 쏠려 고금리에 연체부담 늘기도올해 들어 5대 시중은행(KB국민·신한·하나·우리·NH농협)의 신용대출이 4조7000억원 넘게 불어났다. 5년 만에 가장 큰 증가폭..",
 "time": "2026-12-12T10:56+09:00",
 "id": "6fd8ff823093",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "\"강남은 더 빠질 수도\"…서울 집값 하락에도 중저가는 올랐다",
-"url": "https://www.newsis.com/view/NISX20261212_0003906241",
-"summary": "[서울=뉴시스]장인혜 인턴 기자 = 서울 아파트값이 하락세로 돌아섰지만, 강남권 고가 아파트와 달리 중저가 아파트는 여전히 상승세를 이어가고 있다는 전문가 분석이 나왔다. 지난 11일 구독자 186만명의 유튜브 채널 '부읽남TV_내집마련부터건물주까지'에 출연한 최윤성 RM부동산연구소 대표는 \"통계로 보면 확실히 하락 전환된 게 맞다\"고 말했다. 다만 서울 ",
-"time": "2026-12-12T10:54+09:00",
-"id": "75a6d45b476b",
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
@@ -2195,57 +2318,12 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "뉴시스",
-"title": "\"집을 내놔도 사러 오질 않는다\"…전문가가 짚은 부동산 시장 위기",
-"url": "https://www.newsis.com/view/NISX20261212_0003906242",
-"summary": "[서울=뉴시스]전민영 인턴 기자 = 집값은 올랐지만 생활비가 부족해 어려움을 겪는 이른바 '신종 하우스푸어'가 늘어날 수 있다는 부동산 전문가의 진단이 나왔다. 김학렬 스마트튜브 부동산조사연구소 소장은 10일 구독자 104만명의 유튜브 채널 '웅달 책방'에 출연해 부동산 시장 상황과 대응 전략을 설명했다. 김 소장은 \"자산으로 보면 부자인데 현금으로 보면 ",
-"time": "2026-12-12T10:29+09:00",
-"id": "900c9759944b",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "현금 10억 있어도 15억 집 안 산다?…\"상급지 갈아타기 대안은 '이주비 대출'\"",
-"url": "https://www.newsis.com/view/NISX20261211_0003905933",
-"summary": "[서울=뉴시스]이지영 기자 = 자기자본 10억원을 확보한 주택 수요자들이 15억원대 아파트 매수 대신 재개발 입주권으로 눈을 돌리고 있다는 분석이 나왔다. 고가 주택에 대한 대출 규제로 상급지 이동이 어려워지면서 이주비 대출을 활용한 갈아타기가 대안으로 떠오르고 있다는 진단이다. 강연옥 플팩 대표는 지난 11일 유튜브 채널 '부읽남TV_내집마련부터건물주까지",
-"time": "2026-12-12T10:22+09:00",
-"id": "977a958724b4",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "8호선 남한산성입구역 초역세권…'한신더휴 아르크엘' 가보니[르포]",
-"url": "https://www.newsis.com/view/NISX20261211_0003906044",
-"summary": "[서울=뉴시스] 강세훈 기자, 동희준 인턴기자 = 지하철 8호선 남한산성입구역 2번 출구 앞은 상가와 오가는 주민들로 활기를 띠고 있었다. 대로변에서 골목으로 접어들어 5분도 채 걷지 않자 안전 펜스로 둘러싸인 '남한산성입구역 한신더휴 아르크엘' 사업지가 모습을 드러냈다. 역과의 직선거리는 약 150m의 초역세권 입지다. 한신공영이 시공하는 이 단지는 경기",
-"time": "2026-12-12T10:00+09:00",
-"id": "42222c00866a",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "한국경제",
 "title": "익숙한 곳서 노후를…'에이징 인 플레이스' 시대 집 고치기",
 "url": "https://www.hankyung.com/article/202612101057i",
 "summary": "",
 "time": "2026-12-12T09:00+09:00",
 "id": "722ea83665cf",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "\"인구 0.29% 줄 때 통화량 37% 늘었다\"…서울 집값 쉽게 안 떨어지는 이유",
-"url": "https://www.newsis.com/view/NISX20261211_0003904776",
-"summary": "[서울=뉴시스]장인혜 인턴 기자 = 인구가 줄어도 통화량 증가와 월세 상승이 서울 아파트값을 떠받칠 수 있어 인구 감소만으로 집값 하락을 예상해서는 안 된다는 주장이 나왔다. 지난 10일 유튜브 채널 '경제 읽어주는 남자(김광석TV)'에 출연한 '부의 대격변' 저자 손진석 기자는 \"인구 감소 때문에 앞으로 아파트 투자가 재미없을 거라는 건 굉장히 큰 착각이",
-"time": "2026-12-12T08:30+09:00",
-"id": "26a5772214b4",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "동아일보",
-"title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-"url": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1",
-"summary": "“지금은 대세 하락이라기보다 계절적 요인에 따른 일시 조정으로 봐야 한다. 대세 하락이라면 외곽부터 시작해 전반적으로 다 빠져야 하는데 지금은 핵심 입지부터 빠지고 있다. 금리 탓이라면 대출을 많이 끼고 사는 외곽이 먼저 떨어져야 하지만, 외곽에선 오히려 신고가가 나온다. 통계에도 착시가 있다. 서울 아파트값은 94주 동안 오르다가 이번에 처음 0.01% ",
-"time": "2026-12-12T08:17+09:00",
-"id": "fc4c9c159eb5",
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
@@ -2276,15 +2354,6 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "뉴시스",
-"title": "백화점 못지않은 아파트 크리스마스…4000만원의 불편한 가격표[출동!인턴]",
-"url": "https://www.newsis.com/view/NISX20261211_0003905553",
-"summary": "[서울=뉴시스] 강세훈 기자, 이소현 인턴기자 = 고층 아파트 단지마다 대형 크리스마스트리와 산타클로스, 루돌프 조형물이 들어섰다. 백화점이나 대형 쇼핑몰에서 볼 법한 연말 장식이 아파트 단지의 일상적인 풍경으로 자리 잡고 있다. 일부 단지는 크리스마스 장식 설치에만 4000만원가량을 지출했다. 주민들은 화려한 볼거리를 반기면서도 적지 않은 비용을 두고는 ",
-"time": "2026-12-12T07:00+09:00",
-"id": "fabdda1b22f4",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "매일경제",
 "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
 "url": "https://www.mk.co.kr/news/economy/12232448",
@@ -2303,66 +2372,12 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "뉴시스",
-"title": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①]",
-"url": "https://www.newsis.com/view/NISX20261211_0003905968",
-"summary": "[서울=뉴시스]이종성 기자 = 서울 아파트값이 하락세로 돌아선 가운데 내년 입주물량 감소와 전세난이 집값을 다시 자극할 변수로 꼽힌다. 전문가들은 고가주택을 중심으로 가격 조정이 이어질 것으로 보면서도, 계약갱신 만료와 재건축 이주로 전셋집을 찾는 수요가 늘면 실수요자의 주택 매수도 증가할 수 있다고 전망했다. ◆ 금리·세 부담에 매수 위축…상반기 조정 이",
-"time": "2026-12-12T06:00+09:00",
-"id": "2fd65c829759",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "뉴시스",
-"title": "상대원2구역 5년째 표류…조합원들 속 타는 시공권 분쟁[르포]",
-"url": "https://www.newsis.com/view/NISX20261209_0003902525",
-"summary": "[서울=뉴시스] 강세훈 기자, 동희준 인턴기자 = 지난 9일 경기 성남시 중원구 상대원2구역 재개발 현장. 아파트가 들어설 부지는 높은 가림막에 둘러싸여 있었다. 출입구는 굳게 닫혀 있었고, 가림막 너머로는 컨테이너와 천막 시설만 눈에 띄었다. 이주가 시작된 지 5년에 접어들었지만 정작 아파트 공사는 첫 삽도 뜨지 못한 채 멈춰 서 있었다. 현장 곳곳에는 ",
-"time": "2026-12-12T05:00+09:00",
-"id": "6891af1fc9ba",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "뉴시스",
-"title": "58억 찍었던 '반래퍼' 48억…강남3구 대장 단지들 10억씩 후퇴",
-"url": "https://www.newsis.com/view/NISX20261211_0003905500",
-"summary": "[서울=뉴시스] 강세훈 기자, 권소라 인턴 기자 = 서울 아파트값이 고가 지역부터 하락세를 보이면서 강남3구 주요 단지에서도 최고가 대비 10억원 가량 떨어진 사례가 속출하고 있다. 12일 국토교통부 실거래가 공개시스템에 따르면 서울 서초구 반포동 '아크로리버파크' 전용 84㎡는 지난달 5일 54억2000만원에 거래됐다. 지난 5월 기록한 최고가 63억원보",
-"time": "2026-12-12T04:00+09:00",
-"id": "9e7d3d61973d",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "뉴시스",
-"title": "240억 최고가 매입한 이병헌 옥수동 빌딩, 현재 가치는",
-"url": "https://www.newsis.com/view/NISX20261211_0003905264",
-"summary": "[서울=뉴시스] 김종민 기자 = 배우 이병헌이 서울 성동구 옥수동 최고가 기록을 새로 쓰며 매입했던 빌딩의 현재 가치가 매입 당시 기대치에 미치지 못하고 있다는 분석이 나왔다. 유튜브 채널 '빌딩탭'이 공개한 내용에 따르면, 이병헌은 지난 2022년 서울 성동구 옥수동 소재의 한 빌딩을 239억9000만원에 사들였다'. 당시 3.3㎡(평)당 매매가는 1억8",
-"time": "2026-12-12T00:00+09:00",
-"id": "be3b28aa8894",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "뉴시스",
-"title": "\"강남보다 여기를 보세요\"…전문가가 말한 무주택자 내 집 마련 전략",
-"url": "https://www.newsis.com/view/NISX20261210_0003904030",
-"summary": "[서울=뉴시스]김성은 인턴 기자 = 최근 부동산 시장에서 고가 주택에 집중됐던 수요가 상대적으로 가격이 낮은 주택으로 옮겨갈 수 있다는 분석이 나왔다. 20억~30억원대 고가 주택 시장이 흔들리는 가운데 실수요자가 접근할 수 있는 주택에서도 자산 상승 기회를 찾을 수 있다는 설명이다. 10일 구독자 106만명을 보유한 유튜브 '하와이 대저택' 채널에 출연한",
-"time": "2026-12-12T00:00+09:00",
-"id": "511e4da0814e",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "매일경제",
 "title": "“내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보니",
 "url": "https://www.mk.co.kr/news/economy/12232375",
 "summary": "새해 1월부터 보험료율 9.5%→10%로 인상 직장인 월 15만원 낼 때 자영업자는 30만원 “저소득 지역가입자 절반 지원 확대”새해 1월부터 국민연금 보험료율이 현행 9.5%에서..",
 "time": "2026-12-11T22:33+09:00",
 "id": "f93814488a75",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "동아일보",
-"title": "신생아 특공 당첨자, 자녀 또 낳으면 기회 한번 더 준다",
-"url": "https://www.donga.com/news/Politics/article/all/20261211/135185997/1",
-"summary": "앞으로는 신생아 특별공급 등을 받았더라도 자녀를 더 낳으면 비수도권 비규제지역에서 한번 더 특공을 신청할 기회를 받게 된다. 이번 조치로 최대 4번까지 특공을 통한 주택 마련이 가능해진다. 정부는 11일 정부서울청사에서 한성숙 국무총리 주재로 제4차 청년정책 관계장관회의 겸 제20차 청년정책조정위원회를 열고 결혼 페널티, 청년적금, 학자금 제도 개선방안 등",
-"time": "2026-12-11T19:30+09:00",
-"id": "8ad07ac939ff",
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
@@ -2429,69 +2444,6 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "매일경제",
-"title": "은행 ETF신탁 선취수수료 비중 뚝",
-"url": "https://www.mk.co.kr/news/economy/12232239",
-"summary": "주요 시중은행의 상장지수펀드(ETF) 신탁 신규 계약에서 선취수수료를 적용하는 비중이 급감한 것으로 나타났다. 올해 상반기 80%를 웃돌던 비중이 금융당국의 경고와 현장점검 이후 ..",
-"time": "2026-12-11T17:37+09:00",
-"id": "fb51aa4a92b7",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "[표] 외국환율고시표",
-"url": "https://www.mk.co.kr/news/economy/12232237",
-"summary": "",
-"time": "2026-12-11T17:37+09:00",
-"id": "a0937caee2a6",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "20대 힘든 이유 있었네 … 일자리 가장 많이 줄어",
-"url": "https://www.mk.co.kr/news/economy/12232234",
-"summary": "지난해 국내 일자리가 전년보다 0.9% 늘어 3년 연속 0%대 증가율에 그쳤다. 20대 일자리가 13만개 줄고 건설 경기 악화로 건설업에서 역대 최대폭으로 감소했다. 11일 국가데..",
-"time": "2026-12-11T17:37+09:00",
-"id": "54709ede774c",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "최태원 \"AI시대, 한명이 명함 10장 갖게될것\"",
-"url": "https://www.mk.co.kr/news/economy/12232235",
-"summary": "\"인공지능(AI) 시대엔 한 사람이 각기 다른 회사 명함을 10장 파야 하는 아주 희한한 상황이 발생할 수 있습니다.\" 최태원 대한상공회의소 회장이 11일 한국은행과 대한상의가 공..",
-"time": "2026-12-11T17:37+09:00",
-"id": "65e575700149",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "'수출 8배' 성장신화 30년 … 양극화는 숙제",
-"url": "https://www.mk.co.kr/news/economy/12232233",
-"summary": "한국전쟁 상처가 뚜렷했던 1956년, 1인당 명목 국내총생산(GDP)이 66달러에 불과했던 한국은 40년 만인 1996년 '선진국 클럽'인 경제협력개발기구(OECD)에 가입했다. ..",
-"time": "2026-12-11T17:37+09:00",
-"id": "a781c3844cc3",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "결혼전 소형주택 1채씩 있어도 혼인후 청약땐 '무주택자' 인정",
-"url": "https://www.mk.co.kr/news/economy/12232218",
-"summary": "앞으로 결혼 전 부부가 소형 주택을 각각 1채씩 보유했더라도 혼인신고 이후 청약을 신청할 때 무주택 가구로 인정받는다. 정부는 11일 한성숙 국무총리 주재로 '4차 청년정책 관계장..",
-"time": "2026-12-11T17:34+09:00",
-"id": "047c3fd5e55d",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "K-수출 1조달러 축배에 “우린 4조달러” … 美 관세폭탄에도 힘 내는 中",
-"url": "https://www.mk.co.kr/news/economy/12232192",
-"summary": "新무역질서 속 한국이 나아가야할 길은한국이 사상 처음으로 연간 수출 1조달러를 돌파하며 세계 4대 수출강국 진입을 눈앞에 뒀습니다. 글로벌 인공지능(AI) 투자 열풍에 힘입어 반도..",
-"time": "2026-12-11T17:23+09:00",
-"id": "3a7255d2d6c0",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "한국경제",
 "title": "하안주공 시공사 속속 확정…新 주거벨트로",
 "url": "https://www.hankyung.com/article/2026121149651",
@@ -2546,39 +2498,12 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "매일경제",
-"title": "롯데, 아빠 육아휴직 대상자 90% 사용",
-"url": "https://www.mk.co.kr/news/economy/12232115",
-"summary": "롯데그룹이 남성 육아휴직 의무화 제도를 도입한 지 올해로 10년 차를 맞으면서 그동안 육아휴직을 쓴 남성 임직원이 1만2000명을 넘어섰다. 11일 롯데에 따르면 올해 들어 육아..",
-"time": "2026-12-11T16:38+09:00",
-"id": "6a741f0a4bbb",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
-"url": "https://www.mk.co.kr/news/economy/12232064",
-"summary": "‘석유 없는 지구’ 저자 양수영 전 한국석유공사 대표 인터뷰 下‘석유 없는 지구’의 저자 양수영 전 한국석유공사 대표는 에너지·자원개발 업계에서 30년 넘게 일하며 학문적 전문성과..",
-"time": "2026-12-11T16:01+09:00",
-"id": "5ee218a39af1",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "연합뉴스",
 "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
 "url": "https://www.yna.co.kr/view/AKR20261211129900002",
 "summary": "(서울=연합뉴스) 이도흔 기자 = 우리은행은 오는 17일부터 주택담보대출과 전세자금대출 금리를 인하한다고 11일 밝혔다.",
 "time": "2026-12-11T15:58+09:00",
 "id": "cce4744cd564",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "민주노총 사회적대화 본격 참여... 경사노위 돌아올까",
-"url": "https://www.mk.co.kr/news/economy/12232015",
-"summary": "민주노총 사상 첫 3선 양경수 위원장 ‘사회적 교섭’ 공약해 초광역특구 논의 속도 온라인 대의원대회서 ‘사회적 교섭’ 재표결 “청년 일자리 확대 위해 초과세수 활용해야”전국민주노동..",
-"time": "2026-12-11T15:33+09:00",
-"id": "da836dbe3098",
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
@@ -2618,15 +2543,6 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "매일경제",
-"title": "[단독] 7배 더 뜯어가던 은행 ETF 선취수수료…적용건수 반토막 났다",
-"url": "https://www.mk.co.kr/news/economy/12231890",
-"summary": "금융당국, 판매관행 경고하자 선취형 비중 3개월새 45%P↓ 선취수수료 수입도 크게 줄어주요 시중은행의 상장지수펀드(ETF) 신탁 신규 계약에서 선취수수료를 적용하는 비중이 급감한..",
-"time": "2026-12-11T14:33+09:00",
-"id": "522d78bf28ea",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "한국경제",
 "title": "현대건설, 고덕 신도시서 '힐스테이트 고덕엘리스트' 이달 분양",
 "url": "https://www.hankyung.com/article/2026121144876",
@@ -2654,141 +2570,6 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "매일경제",
-"title": "김정관 산업통상부 장관, ‘2026 한국자원경제학회 에너지대상’ 수상",
-"url": "https://www.mk.co.kr/news/economy/12231848",
-"summary": "한국자원경제학회는 11일 서울 강남구 그랜드인터콘티넨탈호텔에서 ‘2026 한국자원경제학회 학술상 시상식’을 열고 김정관 산업통상부 장관에게 에너지대상을 수여했다. 학회는 김 장관이..",
-"time": "2026-12-11T13:38+09:00",
-"id": "aebc8970b401",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "매일경제",
-"title": "“이러니 서울서울 하지”…가구당 평균자산 9억 치솟은 서울, 이유 보니",
-"url": "https://www.mk.co.kr/news/economy/12231840",
-"summary": "서울 가구 평균자산 8.9억 1위…부동산 73% 서울 빈부 격차 뚜렷…중앙값 3.5억 그쳐서울에 사는 가구의 평균 자산이 9억원에 육박했다. 전국 17개 시·도 가운데 가장 높은 ..",
-"time": "2026-12-11T13:30+09:00",
-"id": "d91db36d3ee0",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "한국경제",
-"title": "재건축·재개발 속도 붙을까…신탁사 발목 잡던 제도 손질",
-"url": "https://www.hankyung.com/article/202612114197i",
-"summary": "",
-"time": "2026-12-11T11:35+09:00",
-"id": "4cb3e196ef27",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "금융상품 불편·AI 행정 아이디어…금융위, 국민 제안 받는다",
-"url": "https://www.mk.co.kr/news/economy/12231807",
-"summary": "정책금융 상품이나 채무조정 제도 등을 이용하며 느낀 개선 사항을 금융당국에 직접 전달할 수 있는 창구가 마련된다. 금융 행정에 인공지능(AI)을 어떻게 도입하면 좋을지에 대한 아이..",
-"time": "2026-12-11T11:32+09:00",
-"id": "c1321f387fa9",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "한국경제",
-"title": "서대문구 연희동에 모아타운 550가구 공급 추진",
-"url": "https://www.hankyung.com/article/202612113898i",
-"summary": "",
-"time": "2026-12-11T11:16+09:00",
-"id": "297c3902bc6a",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "NH농협카드, 해외 결제액 10% 캐시백…최대 5만원",
-"url": "https://www.mk.co.kr/news/economy/12231760",
-"summary": "내년 1월 3일까지 이벤트 진행 해외여행·직구 결제 고객 대상NH농협카드가 연말연시 해외여행과 해외 직접구매(직구) 수요에 맞춰 내년 1월 3일까지 해외 결제액의 10%를 돌려주는..",
-"time": "2026-12-11T10:45+09:00",
-"id": "5b86de208a49",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
-"url": "https://www.mk.co.kr/news/economy/12231702",
-"summary": "반도체 수출이 1년 전보다 244% 가까이 급증하면서 12월 초순 수출액과 무역수지 흑자가 나란히 역대 최대치를 경신했다. 11일 관세청에 따르면 이달 1~10일 수출액(통관 기준..",
-"time": "2026-12-11T09:39+09:00",
-"id": "0fe5b97db418",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "공항 장기주차차량 배터리 방전 걱정마세요…삼성화재, 긴급출동 서비스 확대",
-"url": "https://www.mk.co.kr/news/economy/12231701",
-"summary": "기존 인천·김포공항 이어 올 김해공항·광명역 확대삼성화재가 겨울철 공항과 KTX역에 장기간 주차한 차량의 고장에 신속 대응하기 위해 긴급출동 서비스를 강화한다. 11일 삼성화재는 ..",
-"time": "2026-12-11T09:38+09:00",
-"id": "5b1834ac52b0",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "한국경제",
-"title": "DL이앤씨, 'e편한세상 센텀 리버루체' 주택전시관 개관",
-"url": "https://www.hankyung.com/article/2026121135346",
-"summary": "",
-"time": "2026-12-11T08:54+09:00",
-"id": "a48a10668923",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "한국경제",
-"title": "옷만 파는 곳 아니다…무신사 성수 매장 만든 '20개 업체 협업'",
-"url": "https://www.hankyung.com/article/2026121135076",
-"summary": "",
-"time": "2026-12-11T08:41+09:00",
-"id": "d56bdc85f6cb",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은",
-"url": "https://www.mk.co.kr/news/economy/12231557",
-"summary": "한은, 반도체 기업 분석 설비투자 등 빼고 남은 자금 1년새 8배 늘며 사내유보금↑ 배당성향 높여 내수 촉진해야한국은행이 삼성전자와 SK하이닉스가 올해 벌어들인 순이익 가운데 배..",
-"time": "2026-12-11T05:55+09:00",
-"id": "dae22a8a44d4",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "“31일 오후 4시전 연금 넣으면 수백만원 이득” … 노후준비·절세 ‘한 번에’",
-"url": "https://www.mk.co.kr/news/economy/12231002",
-"summary": "연금 중도해지 땐 세금 부담…“여윳돈으로 납입해야”1년 중 ‘연금’이라는 단어가 유독 자주 들리는 12월이다. 연말 보너스 등 여윳돈을 연금계좌에 넣으면 연말정산 때 최대 148만..",
-"time": "2026-12-11T04:30+09:00",
-"id": "7c404f06c7cd",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "매일경제",
-"title": "돈 주고도 석유 못 사는 날 온다 … 日 40%·韓 10% 이 숫자가 위험한 이유",
-"url": "https://www.mk.co.kr/news/economy/12231327",
-"summary": "‘석유 없는 지구’ 저자 양수영 전 한국석유공사 대표 인터뷰 上“유전에서 석유를 뽑아 올리는 건 지구상에서 가장 위험한 일이다. 우리가 좋아서 하는 게 아니라, 달리 방법이 없어서..",
-"time": "2026-12-11T04:30+09:00",
-"id": "47258f61781e",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "경향신문",
-"title": "‘주담대 4억·25억 집 담보’ 넘으면 내년부터 대출 더 조인다",
-"url": "https://www.khan.co.kr/article/202612102106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"summary": "금융당국, 위험가중치 높여 고가주택·고액 대출 제한 효과 기대DSR 35% 초과 땐 가중치 3배…지방 비규제지는 현행 기준 유지한자리에 모인 F4·국토부 장관 이형일 부총리 겸 재정경제부 장관이 10일 서울 중구 은행회관에서 열린 확대거시경제금융회의에서 참석자들과 대화를 나누고 있다. 왼쪽부터 홍지선 국토교통부 장관, 신현송 한국은행 총재, 이 부총리, 이",
-"time": "2026-12-10T21:06+09:00",
-"id": "11bb358559d9",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "경향신문",
-"title": "92주 만에…분당 아파트도 하락",
-"url": "https://www.khan.co.kr/article/202612102026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"summary": "12월 첫주 서울 낙폭 0.05%로경기 남부 지역은 상승폭 줄어서울 아파트값이 2주 연속 하락한 가운데 경기 분당과 과천도 하락세로 돌아섰다. 서울 강남권에서 시작된 아파트값 하락세가 반도체업계 선호 주거지인 경기 남부로도 이어질지 주목된다.한국부동산원이 10일 발표한 12월 첫째주(지난 7일 기준) 주간 아파트가격 동향에 따르면, 서울 아파트값은 이번주 ",
-"time": "2026-12-10T20:26+09:00",
-"id": "2434c047abaa",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
 "source": "한국경제",
 "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
 "url": "https://www.hankyung.com/article/2026121026061",
@@ -2804,15 +2585,6 @@
 "summary": "",
 "time": "2026-12-10T18:17+09:00",
 "id": "6eec83e0548f",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "경향신문",
-"title": "부산역 승강장 침하 조사위 “승강장·열차 확대 따른 하중 증가가 원인···현재는 안정화 단계”",
-"url": "https://www.khan.co.kr/article/202612101748001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"summary": "부산역 전경. 경향신문 자료사진지난해 초 나타난 부산역 승강장 침하 현상은 연약지반 위 승강장 증·신축 등에 따른 하중 증가 탓으로 조사됐다. 최근 침하 속도가 줄어들며 안정화 단계에 들어섰으나, 정부는 조사 결과를 바탕으로 승강장을 보수하기로 했다.국토교통부는 10일 부산역 승강장 침하에 대한 중앙지하사고조사위원회(사조위) 조사 결과를 발표하면서 “연약지",
-"time": "2026-12-10T17:48+09:00",
-"id": "671a37af75fd",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -2958,26 +2730,161 @@
 "time": "2026-12-10T10:08+09:00",
 "id": "1b89625ef80d",
 "first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "조선일보",
-"title": "\"위례 트램, 다 짓고도 3500억짜리 전시품\" 상가·주민 대립에 최악 결말 치닫나",
-"url": "https://www.chosun.com/economy/realty/2026/12/06/HE3DEOJVG44TAMRVMFRTAYJWGU/",
-"summary": "[땅집고] “(트램에 대해) 기대감이 없어요, 구경만 해요. 아 예쁘구나, 근데 사고 좀 나겠다” (위례신도시 주민 A씨) 사업비 약 3500억원이 투입된 위례선 트램(마천역~복정역·남위례역, 5.4km)이 공정률 97%를 찍고도 올해 12월 개통이 무산됐다. 사실상 공사는 끝나 지난 2월 19일부터 본선 시운전이 시작됐고, 주행 안전성·신호 연동·철",
-"time": "2026-12-06T06:00+09:00",
-"id": "9b6e9f8c43d5",
-"first_seen": "2026-12-13T11:38+09:00"
 }
 ],
 "tech": [
 {
+"source": "The Verge",
+"title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+"url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+"summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which in",
+"time": "2026-12-14T00:34+09:00",
+"id": "afc9bbeb56b5",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "The Verge",
+"title": "My favorite albums of 2026",
+"url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+"summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my ",
+"time": "2026-12-14T00:30+09:00",
+"id": "d2e283d4eb74",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "The Verge",
+"title": "Sega wants players to vote on what franchise to bring back in 2027",
+"url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+"summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote",
+"time": "2026-12-14T00:28+09:00",
+"id": "c1fcc616b306",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "The Verge",
+"title": "Boox’s Picco takes the tiny e-reader crown",
+"url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+"summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s atte",
+"time": "2026-12-14T00:00+09:00",
+"id": "87c00182cc98",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
 "source": "Hacker News",
-"title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-"url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-"summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-fro",
-"time": "2026-12-13T10:05+09:00",
-"id": "f44c2232bc72",
-"first_seen": "2026-12-13T11:38+09:00"
+"title": "First Steps on a New Server",
+"url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+"summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 123 # Comments: 73",
+"time": "2026-12-13T23:28+09:00",
+"id": "c2d1c84be267",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+"url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+"summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 31 # Comments: 7",
+"time": "2026-12-13T23:26+09:00",
+"id": "9b5140f983a4",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+"url": "https://hackios.appaiproxy.com/",
+"summary": "Article URL: https://hackios.appaiproxy.com/ Comments URL: https://news.ycombinator.com/item?id=50876712 Points: 22 # Comments: 6",
+"time": "2026-12-13T23:21+09:00",
+"id": "c5b21e835d50",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+"url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+"summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 92 # Comments: 45",
+"time": "2026-12-13T23:14+09:00",
+"id": "650eeb60f92d",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "The Verge",
+"title": "Why I’m returning the hottest cameras of the year",
+"url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+"summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-",
+"time": "2026-12-13T23:00+09:00",
+"id": "027d9323e266",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "The Verge",
+"title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+"url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+"summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives",
+"time": "2026-12-13T22:00+09:00",
+"id": "a85062ee8b9b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Apple's password reset is offline with error 503",
+"url": "https://iforgot.apple.com/",
+"summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 171 # Comments: 82",
+"time": "2026-12-13T21:37+09:00",
+"id": "9ff235c7f76e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+"url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+"summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 112 # Comment",
+"time": "2026-12-13T20:30+09:00",
+"id": "604068ff8b98",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Disappearing White Christmas",
+"url": "https://www.adriankrebs.ch/blog/white-christmas/",
+"summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 213 # Comments: 111",
+"time": "2026-12-13T19:33+09:00",
+"id": "c52bdd6fb0d1",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+"url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+"summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 47 # Comments: 0",
+"time": "2026-12-13T17:54+09:00",
+"id": "f66f6f934626",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Memory safe C and C++, checked at compile time",
+"url": "https://safe-c-project.github.io/",
+"summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 278 # Comments: 179",
+"time": "2026-12-13T14:21+09:00",
+"id": "b934ff30cfa4",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+"url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+"summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 160 # Comments: 23",
+"time": "2026-12-13T13:34+09:00",
+"id": "291323e13ec4",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Ask HN: What are you optimistic about?",
+"url": "https://news.ycombinator.com/item?id=50872798",
+"summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-opt",
+"time": "2026-12-13T13:16+09:00",
+"id": "d9f55bf9074b",
+"first_seen": "2026-12-14T01:43+09:00"
 },
 {
 "source": "Hacker News",
@@ -2992,79 +2899,43 @@
 "source": "Hacker News",
 "title": "Installing PWA just became way easier",
 "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-"summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 62 # Comment",
+"summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 258 # Commen",
 "time": "2026-12-13T09:21+09:00",
 "id": "40e34f264d16",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
 "source": "Hacker News",
-"title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+"title": "Why JRR Tolkien never goes out of date",
+"url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+"summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date Comments URL: https://news.ycombinator.com/item?id=50870982 Points: 123 # Comments: 259",
+"time": "2026-12-13T08:24+09:00",
+"id": "6a77f46806fe",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Hacker News",
+"title": "The extended Riemann hypothesis",
 "url": "https://math.mit.edu/~drew/erh/",
-"summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 174 # Comments: 100",
+"summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 437 # Comments: 238",
 "time": "2026-12-13T07:48+09:00",
 "id": "05e71a1c0e21",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
 "source": "Hacker News",
-"title": "Algebraic Independence of Odd Zeta Values [pdf]",
-"url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-"summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points:",
-"time": "2026-12-13T07:26+09:00",
-"id": "02c2a0890221",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "BMDS – Bare Metal Do Stuff",
-"url": "https://github.com/jthwho/bmds",
-"summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 45 # Comments: 10",
-"time": "2026-12-13T07:17+09:00",
-"id": "301bc62a4456",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
 "title": "I found re-used images in Alzheimer's papers",
 "url": "https://science.caseyhandmer.com/alzheimers/",
-"summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 328 # Comments: 140",
+"summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 631 # Comments: 283",
 "time": "2026-12-13T06:44+09:00",
 "id": "2ad653dffea3",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
 "source": "Hacker News",
-"title": "Zinc: An OCaml Bytecode CPU on FPGA",
-"url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-"summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 95 # Comments: 5",
-"time": "2026-12-13T06:13+09:00",
-"id": "258eb225db68",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "The Making of a Market Maker (2025)",
-"url": "https://colossus.com/article/thomas-peterffy-market-maker/",
-"summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 28 # Comments: 4",
-"time": "2026-12-13T05:57+09:00",
-"id": "37041a5e40ac",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-"url": "https://github.com/Pauli1Go/a12z-linux",
-"summary": "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 50 # Comments: 2",
-"time": "2026-12-13T05:33+09:00",
-"id": "468cea1b1f56",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
 "title": "Cat Petting Simulator",
 "url": "https://pet-the-cat.pages.dev/",
-"summary": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 129 # Comments: 55",
+"summary": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 409 # Comments: 132",
 "time": "2026-12-13T05:19+09:00",
 "id": "dd8257127485",
 "first_seen": "2026-12-13T11:38+09:00"
@@ -3080,18 +2951,9 @@
 },
 {
 "source": "Hacker News",
-"title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-"url": "https://github.com/tuct/alpstuga-esphome",
-"summary": "Article URL: https://github.com/tuct/alpstuga-esphome Comments URL: https://news.ycombinator.com/item?id=50868134 Points: 71 # Comments: 21",
-"time": "2026-12-13T03:35+09:00",
-"id": "c916c64f99f3",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
 "title": "The abc conjecture [pdf]",
 "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-"summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 492 # Comments: 476",
+"summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 592 # Comments: 557",
 "time": "2026-12-13T03:11+09:00",
 "id": "672f85fba041",
 "first_seen": "2026-12-13T11:38+09:00"
@@ -3107,18 +2969,9 @@
 },
 {
 "source": "Hacker News",
-"title": "QEMU is wasting your time",
-"url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-"summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 145 # Comments: 58",
-"time": "2026-12-13T02:52+09:00",
-"id": "c6debaae69c3",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
 "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
 "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-"summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 282 # Comments: 81",
+"summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 380 # Comments: 115",
 "time": "2026-12-13T02:42+09:00",
 "id": "3b0b58cb76cb",
 "first_seen": "2026-12-13T11:38+09:00"
@@ -3145,81 +2998,9 @@
 "source": "Hacker News",
 "title": "Critical security update in Home Assistant 2026.12.2",
 "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-"summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 175 # Comments: 135",
+"summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 256 # Comments: 168",
 "time": "2026-12-13T02:04+09:00",
 "id": "04d485a3739b",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-"url": "https://github.com/McFredward/TableTop-Beamer",
-"summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 280 # Comments: 58",
-"time": "2026-12-13T02:02+09:00",
-"id": "b802c9540d92",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "The Verge",
-"title": "Boys Noize on his tech obsessions and investing in yourself",
-"url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-"summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio reco",
-"time": "2026-12-13T01:00+09:00",
-"id": "94aa63593550",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Where we live, and where we don't",
-"url": "https://wherewelive.bogachev.fr/",
-"summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 160 # Comments: 63",
-"time": "2026-12-13T00:10+09:00",
-"id": "2eec2fd94974",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-"url": "https://github.com/dadanobel/ptolemy",
-"summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 102 # Comments: 32",
-"time": "2026-12-12T23:46+09:00",
-"id": "d86cc47dac69",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Ask HN: What are your favorite niche books?",
-"url": "https://news.ycombinator.com/item?id=50865757",
-"summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by K",
-"time": "2026-12-12T23:19+09:00",
-"id": "302e6d368ae8",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "The Verge",
-"title": "Teenage Engineering’s KO-Amp is almost a knockout",
-"url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-"summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product ca",
-"time": "2026-12-12T23:00+09:00",
-"id": "b489da9f9aa8",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "The Verge",
-"title": "Time to get back into Fortnite",
-"url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-"summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Instal",
-"time": "2026-12-12T22:00+09:00",
-"id": "4429d9be47df",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "The Verge",
-"title": "AI fan films have none of their low-budget predecessors’ human charm",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-"summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ",
-"time": "2026-12-12T21:00+09:00",
-"id": "c4d283eb6713",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -3241,15 +3022,6 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "The Verge",
-"title": "Google’s SynthID Detector is checking for C2PA metadata now",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-"summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w",
-"time": "2026-12-12T08:13+09:00",
-"id": "1c8aad50fffc",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "BBC",
 "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
 "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
@@ -3266,15 +3038,6 @@
 "time": "2026-12-12T06:21+09:00",
 "id": "df5b8031f3cd",
 "first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "BBC",
-"title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-"url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-"summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-"time": "2026-12-12T05:56+09:00",
-"id": "85cd401033ac",
-"first_seen": "2026-12-11T12:51+09:00"
 },
 {
 "source": "BBC",
@@ -3322,60 +3085,6 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "BBC",
-"title": "Why packaging is becoming collectable",
-"url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-"summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-"time": "2026-12-11T09:02+09:00",
-"id": "0caceb32801e",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "Ars Technica",
-"title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-"url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-"summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-"time": "2026-12-11T06:02+09:00",
-"id": "bd9b3d478c77",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "BBC",
-"title": "AI firms want Australia to change copyright laws - artists are crying foul",
-"url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-"summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-"time": "2026-12-11T04:28+09:00",
-"id": "ba4be09411bc",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "BBC",
-"title": "ChatGPT spots man is having stroke in chat about tech support",
-"url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-"summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-"time": "2026-12-11T01:09+09:00",
-"id": "d9c1c7a41f5f",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "BBC",
-"title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-"url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-"summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-"time": "2026-12-10T22:26+09:00",
-"id": "3c43b305558f",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "BBC",
-"title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-"url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-"summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-"time": "2026-12-10T20:25+09:00",
-"id": "34e6cb2af960",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
 "source": "Ars Technica",
 "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
 "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -3401,15 +3110,6 @@
 "time": "2026-12-09T04:44+09:00",
 "id": "a128a6e40500",
 "first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "BBC",
-"title": "Tech Now",
-"url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-"summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
-"time": "2026-12-05T10:00+09:00",
-"id": "0ba8b1920970",
-"first_seen": "2026-12-11T12:51+09:00"
 },
 {
 "source": "Ars Technica",
@@ -3603,26 +3303,314 @@
 ],
 "world": [
 {
+"source": "BBC",
+"title": "Television actor Lee Majors dies aged 87",
+"url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+"summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+"time": "2026-12-14T01:07+09:00",
+"id": "21e0cb80514b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
 "source": "Al Jazeera",
-"title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-"url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
-"summary": "Attendees demand accountability for Jacky Liang Jiecai's attackers and reforms to better protect immigrant families.",
-"time": "2026-12-13T11:15+09:00",
-"id": "39f2fe30f804",
-"first_seen": "2026-12-13T11:38+09:00"
+"title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+"url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+"summary": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
+"time": "2026-12-14T01:07+09:00",
+"id": "953fae74064e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Six Colombian soldiers killed in attack near Venezuelan border",
+"url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+"summary": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
+"time": "2026-12-14T01:00+09:00",
+"id": "22d37a26528e",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+"url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+"summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+"time": "2026-12-14T00:41+09:00",
+"id": "3b9a13061e9f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+"url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+"summary": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+"time": "2026-12-14T00:35+09:00",
+"id": "d633f9837601",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby",
+"url": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby?traffic_source=rss",
+"summary": "Far-right fans make presence felt at the football derby, which Serie A leaders Lazio won 2-1 to go six points clear.",
+"time": "2026-12-14T00:06+09:00",
+"id": "3367b6f7ddeb",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Man City’s appeal over breaches of financial rules to begin on Monday",
+"url": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
+"summary": "If held under 'standard directions', hearing can last no more than five days with a decision coming within 30 days.",
+"time": "2026-12-14T00:05+09:00",
+"id": "0b72f629c47b",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+"url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+"summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+"time": "2026-12-13T23:13+09:00",
+"id": "4c217374c3e9",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Why Japan’s male-only royal succession rules are sparking protests",
+"url": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+"summary": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+"time": "2026-12-13T23:12+09:00",
+"id": "0add0d5f71d8",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
+"url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
+"summary": "Within hours of Friday's shooting, attacker's video was seen millions of times on Elon Musk's X platform.",
+"time": "2026-12-13T23:10+09:00",
+"id": "4f5ebeee77d7",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+"url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+"summary": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+"time": "2026-12-13T22:54+09:00",
+"id": "600f65b1da64",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "CBC",
+"title": "Judge blocks Trump's Washington golf course renovation until trial can be held",
+"url": "https://www.cbc.ca/news/world/judge-blocks-trump-washington-golf-course-revamp-9.7459629?cmp=rss",
+"summary": "A federal judge on Saturday issued a preliminary injunction blocking President Donald Trump's planned renovation of one of Washington's historic public golf courses, in the latest legal setback for th",
+"time": "2026-12-13T22:40+09:00",
+"id": "8fc21a6e2db8",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "CBC",
+"title": "Serbia increases security at military facilities following deadly blasts as death toll rises to 13",
+"url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608?cmp=rss",
+"summary": "Serbia increased security at military and defence industry facilities following blasts at an explosives factory that killed 13 people and injured more than 1,700, the acting president said Sunday.",
+"time": "2026-12-13T22:16+09:00",
+"id": "5061ee001f3a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+"url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
+"summary": "South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.",
+"time": "2026-12-13T22:10+09:00",
+"id": "9c78cb09d1ef",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+"url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+"summary": "Hezbollah is worried the referral of the case is 'existential', analysts say.",
+"time": "2026-12-13T22:04+09:00",
+"id": "252c2539c30f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "NPR",
+"title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+"url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+"summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+"time": "2026-12-13T21:45+09:00",
+"id": "5aded19a4e6a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "How war is reshaping business, trade and the economy in Sudan",
+"url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+"summary": "Companies in Sudan are struggling to do business in a country divided by war.",
+"time": "2026-12-13T21:37+09:00",
+"id": "091d808fe48a",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Serbia mourns as factory explosions death toll rises to 13",
+"url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+"summary": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
+"time": "2026-12-13T21:25+09:00",
+"id": "5ef52f6c9d65",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+"url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
+"summary": "Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.",
+"time": "2026-12-13T21:25+09:00",
+"id": "5b78657a8cf6",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "NPR",
+"title": "UNRWA's interim chief fights to keep the agency alive",
+"url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+"summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
+"time": "2026-12-13T21:15+09:00",
+"id": "8132f1d6a426",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Nigerian presidential candidate survives assassination attempt, party says",
+"url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+"summary": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
+"time": "2026-12-13T21:12+09:00",
+"id": "ad5be514f40f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "How AI deepfakes are being used against Arab women",
+"url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
+"summary": "Arab women say they have few legal protections when deepfakes are used against them.",
+"time": "2026-12-13T21:04+09:00",
+"id": "4c6b87d8c0dc",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "NPR",
+"title": "Protest against Israel's new government leads to arrests",
+"url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+"summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+"time": "2026-12-13T20:52+09:00",
+"id": "01229a51d170",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "India, Canada announce trade deal: How do they each gain?",
+"url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+"summary": "PMs Narendra Modi and Mark Carney hail 'new momentum' in relationship after finalising the free trade agreement.",
+"time": "2026-12-13T20:34+09:00",
+"id": "bf0e984289c4",
+"first_seen": "2026-12-14T01:43+09:00"
 },
 {
 "source": "BBC",
-"title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-"url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-"summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-"time": "2026-12-13T11:09+09:00",
-"id": "e13ecdf87029",
-"first_seen": "2026-12-13T11:38+09:00"
+"title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+"url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+"summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+"time": "2026-12-13T20:33+09:00",
+"id": "dcb369d10e13",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "NPR",
+"title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+"url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+"summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+"time": "2026-12-13T19:00+09:00",
+"id": "73c0733df2d7",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "NPR",
+"title": "New law bans Japanese princess from becoming empress, prompting protests",
+"url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+"summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+"time": "2026-12-13T18:07+09:00",
+"id": "014e5f9c214f",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "CBC",
+"title": "Her father and brother were killed in Duterte's drug war. She went to the ICC to see him face justice",
+"url": "https://www.cbc.ca/news/world/duterte-drug-war-victim-father-brother-killed-icc-trial-9.7456387?cmp=rss",
+"summary": "Grace Garganta's father and brother were killed in their family home in July 2016, amid the early weeks of former Philippine president Rodrigo Duterte's countrywide war on drugs. Ten years later, she ",
+"time": "2026-12-13T18:00+09:00",
+"id": "8437a5ca0633",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "CBC",
+"title": "Prince Harry and the 'perpetual questions' of how to keep the royals safe",
+"url": "https://www.cbc.ca/news/world/prince-harry-royal-security-year-in-review-christmas-9.7457637?cmp=rss",
+"summary": "A recent U.K. government decision to deny Prince Harry taxpayer-funded security was both a personal loss for the Duke of Sussex and a reflection of the larger challenge that surrounds the longstanding",
+"time": "2026-12-13T18:00+09:00",
+"id": "2980d58c6cef",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "DW",
+"title": "HAYI terror group, active in Europe, believed to be linked to Iran",
+"url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf",
+"summary": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.",
+"time": "2026-12-13T16:24+09:00",
+"id": "a1a34d6637b9",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "DW",
+"title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+"url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
+"summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?",
+"time": "2026-12-13T15:48+09:00",
+"id": "ac4c32a27e44",
+"first_seen": "2026-12-14T01:43+09:00"
 },
 {
 "source": "BBC",
-"title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+"title": "What we know about the deadly Serbia factory blast",
+"url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+"summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+"time": "2026-12-13T15:34+09:00",
+"id": "9d9d5ea27649",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "BBC",
+"title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+"url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+"summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+"time": "2026-12-13T12:36+09:00",
+"id": "0bc138824fdb",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "BBC",
+"title": "Escaped tiger recaptured alive in India after a week on loose",
+"url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+"summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+"time": "2026-12-13T11:25+09:00",
+"id": "c811af188dbc",
+"first_seen": "2026-12-14T01:43+09:00"
+},
+{
+"source": "BBC",
+"title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
 "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
 "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
 "time": "2026-12-13T09:33+09:00",
@@ -3630,13 +3618,13 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "Israelis hold rival rallies for and against Eisenkot’s new government",
-"url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-"summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
-"time": "2026-12-13T09:28+09:00",
-"id": "1e0b39001831",
-"first_seen": "2026-12-13T11:38+09:00"
+"source": "BBC",
+"title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+"url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+"summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+"time": "2026-12-13T09:27+09:00",
+"id": "d09c49a748d8",
+"first_seen": "2026-12-14T01:43+09:00"
 },
 {
 "source": "BBC",
@@ -3645,15 +3633,6 @@
 "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
 "time": "2026-12-13T09:13+09:00",
 "id": "02ecface52ef",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-"url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-"summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
-"time": "2026-12-13T09:00+09:00",
-"id": "7a4418b7fa3e",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -3675,48 +3654,12 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "Tens of thousands rally against far-right AfD across Germany",
-"url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-"summary": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
-"time": "2026-12-13T07:55+09:00",
-"id": "a7afcf8656a0",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
 "source": "NPR",
 "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
 "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
 "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were dama",
 "time": "2026-12-13T07:35+09:00",
 "id": "df804c6694fb",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-"url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
-"summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
-"time": "2026-12-13T06:41+09:00",
-"id": "44db5c41607b",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Italian police fire water cannon as clashes erupt at Rome protest",
-"url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-"summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
-"time": "2026-12-13T05:55+09:00",
-"id": "a8ce0bacc6cb",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
-"url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
-"summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
-"time": "2026-12-13T05:51+09:00",
-"id": "63cd5768ea9a",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -3738,66 +3681,12 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-"url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
-"summary": "Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment.",
-"time": "2026-12-13T05:28+09:00",
-"id": "07cd422edd3e",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
-"url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
-"summary": "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
-"time": "2026-12-13T05:23+09:00",
-"id": "1987414ee0f5",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-"url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
-"summary": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
-"time": "2026-12-13T05:08+09:00",
-"id": "5048aee94f01",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Barcelona beat Malaga 6-0 to move 11 points clear of Real Madrid in La Liga",
-"url": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-"summary": "La Liga leaders Barca put six goals past winless Malaga as Fermin Lopez and Gabriel Jesus both score twice.",
-"time": "2026-12-13T05:07+09:00",
-"id": "510db2d29bc0",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
 "source": "BBC",
 "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
 "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
 "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
 "time": "2026-12-13T04:36+09:00",
 "id": "1fb88cff184e",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Trump signs spending bill, averting last-minute government shutdown",
-"url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-"summary": "The stopgap measure will only extend government funding for three months.",
-"time": "2026-12-13T04:21+09:00",
-"id": "77b748312b4e",
-"first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
-"url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
-"summary": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
-"time": "2026-12-13T04:16+09:00",
-"id": "25d6a677a906",
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
@@ -3817,15 +3706,6 @@
 "time": "2026-12-13T04:03+09:00",
 "id": "bf47108ce01d",
 "first_seen": "2026-12-13T11:38+09:00"
-},
-{
-"source": "BBC",
-"title": "Senate passes funding bill to avert US government shutdown",
-"url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-"summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-"time": "2026-12-13T03:35+09:00",
-"id": "f267dc567549",
-"first_seen": "2026-12-12T19:45+09:00"
 },
 {
 "source": "DW",
@@ -3909,39 +3789,12 @@
 "first_seen": "2026-12-13T11:38+09:00"
 },
 {
-"source": "BBC",
-"title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-"url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-"summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-"time": "2026-12-12T20:14+09:00",
-"id": "e8e0c96d4ee7",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "CBC",
-"title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-"url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-"summary": "A huge blast early Saturday at an explosives factory in Barič, about 29 kilometres from the Serbian capital, Belgrade, caused fatalities, injured hundreds, damaged houses and forced evacuations, offic",
-"time": "2026-12-12T19:30+09:00",
-"id": "603146fd7aa8",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "NPR",
 "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
 "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
 "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, w",
 "time": "2026-12-12T19:00+09:00",
 "id": "910f0e427b32",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "NPR",
-"title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-"url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-"summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
-"time": "2026-12-12T18:18+09:00",
-"id": "3e1f12fe6d9e",
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
@@ -4000,24 +3853,6 @@
 },
 {
 "source": "BBC",
-"title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-"url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-"summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-"time": "2026-12-12T15:02+09:00",
-"id": "e8b5b48c6257",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "BBC",
-"title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-"url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-"summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-"time": "2026-12-12T12:26+09:00",
-"id": "226c2be00d80",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "BBC",
 "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
 "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
 "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
@@ -4032,15 +3867,6 @@
 "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
 "time": "2026-12-12T08:37+09:00",
 "id": "3bfacee2ffb0",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "NPR",
-"title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-"url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-"summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-"time": "2026-12-12T07:05+09:00",
-"id": "2acccaa578da",
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
@@ -4062,57 +3888,12 @@
 "first_seen": "2026-12-12T19:45+09:00"
 },
 {
-"source": "BBC",
-"title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-"url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-"summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-"time": "2026-12-12T04:32+09:00",
-"id": "b19c20074f83",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
-"source": "BBC",
-"title": "Eritreans flee to the mountains as military call-up intensifies",
-"url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-"summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-"time": "2026-12-12T03:56+09:00",
-"id": "3795c7955223",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "NPR",
-"title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-"url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-"summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
-"time": "2026-12-12T03:26+09:00",
-"id": "8400979a9c0f",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "BBC",
-"title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-"url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-"summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-"time": "2026-12-12T02:48+09:00",
-"id": "e37c0436687a",
-"first_seen": "2026-12-12T19:45+09:00"
-},
-{
 "source": "CBC",
 "title": "Women's World Cup 2027: Canada's squad in Group D with Italy, China and Venezuela/South Africa",
 "url": "https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss",
 "summary": "Canada on Friday drew Italy, China and either Venezuela or South Africa as its group stage opponents for the Women's World Cup next summer in Brazil.",
 "time": "2026-12-12T02:40+09:00",
 "id": "98bc8a2e7187",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "BBC",
-"title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-"url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-"summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-"time": "2026-12-12T02:03+09:00",
-"id": "53bcd3a59c94",
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
@@ -4131,15 +3912,6 @@
 "summary": "The second and final term for UN Secretary General Antonio Guterres ends on Dec. 31, and the global body is now heading toward a record 11th vote to try and break the impasse. If a consensus is reache",
 "time": "2026-12-12T01:23+09:00",
 "id": "e58fe8817d69",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "BBC",
-"title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-"url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-"summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-"time": "2026-12-12T00:11+09:00",
-"id": "8605b2483109",
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
@@ -4170,15 +3942,6 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "NPR",
-"title": "Indonesia elects new vice president as authorities probe alleged plot",
-"url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-"summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-"time": "2026-12-11T22:55+09:00",
-"id": "a08c6b365a30",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "DW",
 "title": "Myanmar genocide ruling exposes limits of international law",
 "url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf",
@@ -4197,39 +3960,12 @@
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
-"source": "BBC",
-"title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-"url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-"summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-"time": "2026-12-11T21:32+09:00",
-"id": "23fac0360cc9",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "NPR",
-"title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-"url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-"summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining tim",
-"time": "2026-12-11T21:14+09:00",
-"id": "36e953dfad6b",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
 "source": "CBC",
 "title": "Security flaws exposed passport data of Modi, Macron and other world leaders",
 "url": "https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss",
 "summary": "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Ha",
 "time": "2026-12-11T20:54+09:00",
 "id": "2ff5ebcdb2da",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "DW",
-"title": "What is a US government shutdown?",
-"url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf",
-"summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
-"time": "2026-12-11T19:09+09:00",
-"id": "34316611cad0",
 "first_seen": "2026-12-12T05:36+09:00"
 },
 {
@@ -4240,78 +3976,6 @@
 "time": "2026-12-11T18:00+09:00",
 "id": "d8a52518721f",
 "first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "DW",
-"title": "Ursula von der Leyen rules out third term as EU chief",
-"url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
-"summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
-"time": "2026-12-11T13:01+09:00",
-"id": "8e3f7ba56b1b",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "BBC",
-"title": "India-Bangladesh water treaty set to expire with no deal in sight",
-"url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-"summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-"time": "2026-12-11T09:42+09:00",
-"id": "5326eb9b9be6",
-"first_seen": "2026-12-12T05:36+09:00"
-},
-{
-"source": "CBC",
-"title": "U.S. senators question Pentagon's posture against Canada",
-"url": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss",
-"summary": "The Trump administration's ramped-up rhetoric about Canada's military drew sharp criticism on Thursday from both Republican and Democrat senators.",
-"time": "2026-12-11T07:10+09:00",
-"id": "a5d2200dc1ff",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "CBC",
-"title": "FBI hack compromised personal info of at least 100,000 people: lawmaker",
-"url": "https://www.cbc.ca/news/world/fbi-hack-scope-revealed-9.7456440?cmp=rss",
-"summary": "A hack this fall of the FBI's recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff, and was the r",
-"time": "2026-12-11T06:50+09:00",
-"id": "4bd12c1c5c12",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "CBC",
-"title": "'Our entire country is gone': Palestinian father, 4 children survive building collapse",
-"url": "https://www.cbc.ca/news/world/gaza-building-collapses-kills-three-bad-weather-9.7456330?cmp=rss",
-"summary": "Omar Abu Dalfa was sleeping Thursday when a wall collapsed on him and his family in the middle of the night. While Abu Dalfa and his family escaped, others were not as lucky.",
-"time": "2026-12-11T06:12+09:00",
-"id": "118600c2074c",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "CBC",
-"title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-"url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
-"summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader's grip on",
-"time": "2026-12-11T05:25+09:00",
-"id": "44b431826a63",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "DW",
-"title": "Can India's rare earth industry challenge China's dominance?",
-"url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf",
-"summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
-"time": "2026-12-10T23:10+09:00",
-"id": "42289a4a9fe0",
-"first_seen": "2026-12-11T12:51+09:00"
-},
-{
-"source": "CBC",
-"title": "Canada, India conclude negotiations on deal that will reduce or eliminate tariffs on 95% of trade: Carney",
-"url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282?cmp=rss",
-"summary": "",
-"time": "2025-11-24T01:49+09:00",
-"id": "d2dfa17c1498",
-"first_seen": "2026-12-13T11:38+09:00"
 }
 ]
 }
