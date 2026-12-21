@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T06:24+09:00",
+"generated": "2026-12-21T09:44+09:00",
 "sources": {
 "community": [
 "뽐뿌",
@@ -41,129 +41,534 @@
 "errors": {
 "에펨코리아": "HTTPError: 430 Client Error: Unknown for url: https://www.fmkorea.com/best",
 "오늘의유머": "HTTPError: 403 Client Error: Forbidden for url: https://www.todayhumor.co.kr/board/list.php",
+"루리웹": "ConnectTimeout: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with",
+"엠엘비파크": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+"82cook": "ConnectTimeout: HTTPSConnectionPool(host='www.82cook.com', port=443): Max retries exceeded with ",
+"한국경제": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/realestate",
+"동아일보": "ReadTimeout: HTTPSConnectionPool(host='rss.donga.com', port=443): Read timed out. (read timeo",
 "The Guardian": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
 },
 "items": {
 "community": [
 {
-"source": "뽐뿌",
-"title": "정의로운 청년들이 모른척하는 어떤 대법원장",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231891",
-"id": "f75ed55fad74",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "안원잘부 3번보고 느낀점",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3720",
-"id": "6ca4da6b6a5d",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "오픈AI가 60년 묵은 세계 수학 난제 풀었다고 발표했네요 ㅋㅋ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469446",
-"id": "a66cd70c0175",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[에픽게임즈] Graveyard Keeper (무료/무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757831",
-"id": "6068d0abed74",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "리센느 유튜브 민심 박살났네요 ㄷㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231911",
-"id": "17ce00f34a0c",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "배터리 구독으로 전기차 3천만원대 되면 사실 거예요.",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985420",
-"id": "a0eb457be06e",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "리센느 안원잘부 장기휴방, 하아 복을 걷어차는군요 소속사 바보멍청이들이",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231831",
-"id": "51a545b5aea9",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "일본 걸그룹 오늘 내한 콘서트 사진",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231782",
-"id": "4f509facc558",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[란123] 네이버페이 141원 + 랜덤 포인트 받으세요 (+기타 503원)",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231875",
-"id": "9240ff659722",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[카카오톡 선물하기] 메가커피 23% 메뉴 (다양/ 무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757823",
-"id": "e136c77de29c",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "짜장면 시켰는데 냉면 배달 옴",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231214",
-"id": "e08e52ed04f4",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
+"source": "보배드림",
+"title": "저만 몰랐던 보배드림의 숨겨진 기능을 어제 알았습니다.",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056834",
+"id": "fa1613f68d45",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
 },
 {
 "source": "보배드림",
-"title": "결혼 10년 차, 두 아이 아빠입니다. 전라도 출신이라는 이..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056795",
-"id": "deccf2ef4bbb",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
+"title": "야밤에 도로 선이 안보이네예",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056823",
+"id": "f649a7db76b4",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
 },
 {
 "source": "보배드림",
-"title": "대학내 불법단체 엄단 드가야",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056793",
-"id": "f64da7882115",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
+"title": "대학생들 이재명 파기환송 재판 내용도 잘 모르고 있음",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056835",
+"id": "e8f9503af454",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "시외버스에서 쫒겨난 고3 딸",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056819",
+"id": "74d418df700c",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "27년 달라지는 도로교통법",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056824",
+"id": "7967fc902559",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "장나라 주담대 23년만에 완납한 이유",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056799",
+"id": "2ef478099dd2",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "평택 궁리에서 오성ic 방향 역주행",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056841",
+"id": "5ece215f54c3",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "20년 전 노현정 첫사랑 짝사랑남의 현재 정체",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056798",
+"id": "ac5b0c3ad035",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "한국사 GOAT의 1597년",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056815",
+"id": "dd436f68b414",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "의외로 제정신이 아닌 사람만 하는 말",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056804",
+"id": "cbf307adf121",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "진지하게 세금 2배로 걷어야되는 인간들",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056803",
+"id": "397810911998",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "왜 한국만 다르냐 복장 불량 지적한 태국 스님의 최후",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056800",
+"id": "6676bfe759ff",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "출고 4개월 된 스타리아 EV 녹 발생",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056822",
+"id": "7c3c2b5457cb",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "두 손을 들어 올린 시리아 소녀...",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056801",
+"id": "1059995c8ba1",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "징역 35년 확정",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056802",
+"id": "36436df09970",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "마지막 월급 915달러가 몇 달째 안 들어왔음",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056820",
+"id": "01c3afcc92f9",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "진실을 깨우쳐 버린 일본인",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056796",
+"id": "cd9b51ec8fd4",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "조희대 측 증거로 정청래 매불쇼 발언 채택",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056836",
+"id": "6d4011eea8ef",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "대출받아 아파트 구입한 사람들 죽어나가는군요",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056814",
+"id": "b866ebe8afea",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "추천) 쪽지로 협박 하는 허언증 보배 네임드 실체",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056797",
+"id": "0fe3a4a50c81",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "[펑하셨네] 형님들 이게 진짜 맞냐는 당신",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056839",
+"id": "cc33b58b5199",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "보배드림",
+"title": "[펑하셨네] 경찰관으로부터 오히려 압박과 위협을 받았다는 당..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056837",
+"id": "81a93055873f",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
 },
 {
 "source": "더쿠",
-"title": "조회수 100만 찍은 버스기사 논란.jpg",
-"url": "https://theqoo.net/hot/4440487584",
-"id": "603509f2c25e",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
+"title": "보검 매직컬2 요즘 애들 ㄹㅇ 아파트명 물어본다는거 진짜네",
+"url": "https://theqoo.net/hot/4440538060",
+"id": "2d5b9566dbf1",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
 },
 {
 "source": "더쿠",
-"title": "왜 있는지 모르는 진짜 사악한 암 질환.jpg",
-"url": "https://theqoo.net/hot/4440449088",
-"id": "32080ec4d16a",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
+"title": "대상 후보 4인 임지연,소지섭,김지원,장나라",
+"url": "https://theqoo.net/hot/4440537301",
+"id": "c06a87e92a01",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "더쿠",
+"title": "카페 알바가 의자에 앉아있다고 사장한테 굳이 전화 걸어서 알리는 손님들",
+"url": "https://theqoo.net/hot/4440531218",
+"id": "368bc16f2917",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "더쿠",
+"title": "국회의원 연봉 여야만장일치로 내년에 450만원 오름",
+"url": "https://theqoo.net/hot/4440505687",
+"id": "7770550d90f6",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "더쿠",
+"title": "우리 엄마 반찬가게랑 전집하는데 유재석이",
+"url": "https://theqoo.net/hot/4440318221",
+"id": "1c1a9b45c133",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 원피스 마지막화 4시간전 공개된다는 한 장의 쪽지",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492415",
+"id": "c58b9dd8c593",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 끄덕끄덕 당뇨 환자가 되는 대부분의 루트",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492413",
+"id": "7c725a6863c3",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 자기 뒷담화 하는걸 직접 본 백종원 표정.GIF",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492411",
+"id": "1fd2bdaee0ad",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[대갤] 존나 웃기네, 대만 인지도 수준 ㅋㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492409",
+"id": "c63f8da3d255",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[쿠갤] 님들이 좋아죽는 그림 완성해옴..",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492407",
+"id": "1d9632719270",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[메갤] 히순이의 요리교실 파트2",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492405",
+"id": "4ece81fb3357",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[A갤] 아스트라로 웹툰 만들었다",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492403",
+"id": "6e5fb1dfa205",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[상갤] 로키 드라마 주역으로 새시리즈가 나와 신났던 톰 히들스턴...",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492401",
+"id": "cb698ec6af0d",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[로갤] 12월 20일 점유율 근황.jpg",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492399",
+"id": "a9a488fe599d",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[미갤] 김의겸, 조희대 대법원장 탄핵 은 내란 청산",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492397",
+"id": "e77060a94f23",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[부갤] 집값 파멸적 하락 예고. 15억 -> 7억 된다",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492395",
+"id": "eaf7adec0df3",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[엠갤] 예나코어 인스타그램 - 한눈팔지마 261220",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492393",
+"id": "9d23ebeec21c",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[M갤] 판정 레전드네 이거",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492391",
+"id": "e4c34ff85bd0",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[상갤] 개다주 생각할수록 놀란 좀 좆간지인거 같음",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492389",
+"id": "43430e6e64aa",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[로갤] 로아랑 메이플은 확실히 감성의 결이 다른 게",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492387",
+"id": "3e6870d90da8",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 공무원의 힘을 쓴다면....!",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492385",
+"id": "7db30af3f671",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[한갤] 결혼식 하루 전 날 모바일 청첩장 받은 어느 디씨인 ㅋㅋㅋㅋㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492383",
+"id": "2f87b7f5f21e",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[군갤] 정작 기관포는 이번 미국-이란 전투에서도 사용됨",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492381",
+"id": "20dc0f2b4d9f",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[기갤] 고윤정 얼빡샷 모음",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492379",
+"id": "f93018047bd4",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[삼갤] 생각보다 더 대단했던 S급타자들...txt",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492377",
+"id": "a1b76583bea7",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[건갤] 군지전 마지막 도색작",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492375",
+"id": "4daebc62564f",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[실갤] 탐정 이 미친 새끼",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492373",
+"id": "b724b84b06f9",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[러갤] 제스파라는 회사 마사지건 폭발했다네",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492371",
+"id": "0c86735357ea",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[진갤] 한은 이전 더쿠 여론 ㄷㄷ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492369",
+"id": "28509994358d",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[프갤] 밤건자별 임신 출산 반응❤️",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492367",
+"id": "ff48e5974d07",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[국갤] 개재명 29.3%",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492365",
+"id": "3493dc5eeac8",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[여갤] 원더독스 김연경 감독 등장.",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492363",
+"id": "4c44faa62ac9",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[백갤] 흑백 셰프들의 훈훈한 성탄절 나눔 공개.jpg",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492361",
+"id": "8813c4f0753e",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[주갤] 또 한남일녀 결혼 합류.news",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492359",
+"id": "7abfd59ace50",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[미갤] 태스크포스 열일한다 열일해!!!!!!",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492357",
+"id": "587385d7f0d0",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 옛날식 중국집",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492355",
+"id": "c7769e7c3c27",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[특갤] ai업계에서 틀린 예측들(낙관)-2026 12/20 기준",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492353",
+"id": "38c0eecf27a0",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[이갤] 김민석 “책임은 제가 지고, 내란 청산은 끝까지, 단일대오로\"",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492351",
+"id": "345abc26ab88",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[제갤] GES 2026 GEN vs RRQ 1세트 결과",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492349",
+"id": "83c686797445",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[기갤] 오늘 TV조선 뉴스 7 이정은 검스",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492347",
+"id": "f9b05d55f370",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[K갤] 지금 구단 암흑기의 시작을 보는거 같지않냐",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492345",
+"id": "8fffeb154c9d",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[Z갤] ZFN05 끝난 후 새벽 5시30분까지 파티 한 최두호 x 최승우 x 송진우",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492343",
+"id": "e7a377c5a2d9",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
+},
+{
+"source": "디시인사이드",
+"title": "[중갤] 윤석만 페북) 한동훈의 품격 & 자신을 지지하는 사람이 아닌 자신에게 반대하는 사람을 대하는 태도서 드러난다",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492341",
+"id": "e8a0373408a7",
+"first_seen": "2026-12-21T09:44+09:00",
+"time": "2026-12-21T09:44+09:00"
 },
 {
 "source": "루리웹",
@@ -670,326 +1075,6 @@
 "time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "디시인사이드",
-"title": "개인정보처리방침 개정 안내(개인정보 처리 위탁·국외 이전)",
-"url": "http://gall.dcinside.com/know/448",
-"id": "70017bd39747",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[6579/2]",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638",
-"id": "4ae046638646",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[국갤] 김무성 \"한씨 얘기 한 적 없다\"",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492335",
-"id": "f30debfe0f71",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[리갤] 모레노 근황 ㅋㅋㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492333",
-"id": "b3c05d4ab1f9",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[미갤] 로스차일드 록펠러는 중간 관리자급? 세계의 진짜 배후는 회색 교황 오르시니 가문?",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492331",
-"id": "292ce110404a",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[오갤] 듄3 이거 벌써 움짤로 나왔구나ㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492329",
-"id": "718e67ea22a8",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[로갤] 근데 증오 갖고 접은 게 무슨 벼슬임?",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492327",
-"id": "0eaa1b461806",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[부갤] (속보) 금리에 관하여",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492325",
-"id": "2b14af765505",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[바갤] 슈바옹: 할부지 슈바옹 야외 무서웡",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492323",
-"id": "498e1b05300a",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[상갤] 스압) 2026 다시보는 히어로물 명대사 모음.jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492321",
-"id": "31e6a6b45640",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[제갤] GEN Karon 승리 후 트윗",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492319",
-"id": "fe0c64827899",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[특갤] '앤트로픽만 금지' 라이선스 (MITNC) 확산 근황",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492317",
-"id": "2b92b2c9fd97",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[소갤] 음악회 현장 정보",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492315",
-"id": "e78a1db5330a",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[중갤] 오오 국회 집회 박정훈 아이디어였네",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492313",
-"id": "f39723df6a32",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[기갤] 50대가 그리워하는 90년대 예비군 훈련.gif",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492311",
-"id": "482ff0d103a9",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[시갤] 진짜 수능국어에 대해 동감하는 생각",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492309",
-"id": "587ecb73bf67",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[미갤] 20년 넘게 원격 백도어로 선거 조작 가능 CIA,FBI,NSA도 알고 인증",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492307",
-"id": "10d85cbe384b",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 오들오들 지금 존나 추운 이유",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492305",
-"id": "8681c1a2b295",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 싱글벙글 뚜레쥬르 곰돌이 케이크 후기",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492303",
-"id": "2a02b81eeda1",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[U갤] 맥코리 : \"그 새끼 존나 쎄다\"",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492301",
-"id": "1890b615e018",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[군갤] 이름 웃기거나 특이한 무기와 군사관련기업 -3부-",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492299",
-"id": "6be2ef85b582",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[백갤] 원죄로부터 자유로운 남자",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492297",
-"id": "4665916de1a9",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 싱글벙글 추억 속 인물 회상할 때 적절한 '투명도' 실험한 일본인",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492295",
-"id": "2983a674b93a",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[헤갤] 솔직히 한마디 더 하면 이헤폰들 요새 가격 이해 안감",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492293",
-"id": "ea90ee864311",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[K갤] 홍창기 vs 김호령",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492291",
-"id": "12b239f125b8",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[중갤] 한국갤럽 정당 지지도 중도층 민주당29 국힘24 무당층40",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492289",
-"id": "8e3b11cc5a70",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[진갤] 고려대 결국 고발당했다고해",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492287",
-"id": "d1617ea463cd",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[포갤] 마그마단 vs 아쿠아단 파티 쌍챔피언급 달성",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492285",
-"id": "5b19ecb58d92",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[중갤] 어제자 동훈 vs 동혁 집회",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492283",
-"id": "0fbdb4772be0",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[아갤] 홀란 pk반응",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492281",
-"id": "a110e7999289",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[롯데] 롯데자이언츠 갤러리 선언문",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492279",
-"id": "3b9cb06a76ef",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[미갤] 트럼프 공습 방해한 남부사령관 해임 국방부, 딥스테이트 카르텔 연계 문서 공개",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492277",
-"id": "2322bda989eb",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[새갤] 제대로 판 뒤집은 오세훈 민주당 더 많은데도 '반대 1명'",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492275",
-"id": "a90dd17ad514",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[제갤] GES 2026 GEN vs RRQ 3세트&전체 결과",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492273",
-"id": "27436068cedf",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[L갤] 겆) 너네 덕분에 김호령 살 수 있었다 고맙다",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492271",
-"id": "90c990c354e1",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[실갤] 실팰 전투가 어색한 이유 생각해봤음",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492269",
-"id": "ea4b259d45c4",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[U갤] 언금황 영어 인스타 게시 ㄷㄷ...jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492267",
-"id": "377dbe015664",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[특갤] 엔비디아, 2027년 2월에 GeForce RTX 6090과 GeForce RTX 6080 출시?",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492265",
-"id": "f4c8c9d7d55e",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[블갤] 체크메이트 인스스&영상",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492263",
-"id": "19d01076cf44",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
-"source": "디시인사이드",
-"title": "[문갤] 오늘 연개소문 아들 삼형제 장면이 중요한 복선인 이유",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492261",
-"id": "5a4a7ceb413c",
-"first_seen": "2026-12-21T06:24+09:00",
-"time": "2026-12-21T06:24+09:00"
-},
-{
 "source": "82cook",
 "title": "뷔페 음식먹는 순서",
 "url": "https://www.82cook.com/entiz/read.php?bn=15&num=4271495",
@@ -1046,428 +1131,332 @@
 "time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "뽐뿌",
-"title": "일본 본받으라고 난리난 교도소 근황 ㄷㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799593",
-"id": "a669fedff48c",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "보배드림",
+"title": "결혼 10년 차, 두 아이 아빠입니다. 전라도 출신이라는 이..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056795",
+"id": "deccf2ef4bbb",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "뽐뿌",
-"title": "안원잘부 장기휴방에 대하여",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3709",
-"id": "22d3407d9d93",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "더쿠",
+"title": "조회수 100만 찍은 버스기사 논란.jpg",
+"url": "https://theqoo.net/hot/4440487584",
+"id": "603509f2c25e",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "뽐뿌",
-"title": "[네이버] 데일리원 칼마디 영양제 30정 (3,900원/무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757824",
-"id": "136c98d69ae7",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "더쿠",
+"title": "왜 있는지 모르는 진짜 사악한 암 질환.jpg",
+"url": "https://theqoo.net/hot/4440449088",
+"id": "32080ec4d16a",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "뽐뿌",
-"title": "\"청와대 검증이 '음모론'이요?\"",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231771",
-"id": "4385d1682b3a",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "개인정보처리방침 개정 안내(개인정보 처리 위탁·국외 이전)",
+"url": "http://gall.dcinside.com/know/448",
+"id": "70017bd39747",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00"
 },
 {
-"source": "뽐뿌",
-"title": "불경기에 살아남은 프랜차이즈들",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=social&no=51362",
-"id": "e37c7a9ebfc3",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "연세민주동문회 성명서",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231851",
-"id": "a0fa915a46c4",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[6579/2]",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638",
+"id": "4ae046638646",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00"
 },
 {
 "source": "뽐뿌",
-"title": "영국 여성이 한국 여행와서 느낀점. jpg",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116564",
-"id": "057797528f6e",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"title": "정의로운 청년들이 모른척하는 어떤 대법원장",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231891",
+"id": "f75ed55fad74",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
 "source": "뽐뿌",
-"title": "이번 안원잘부 댓글 민심이 상당히 안좋네요.",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231844",
-"id": "0bce9a14270d",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"title": "안원잘부 3번보고 느낀점",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3720",
+"id": "6ca4da6b6a5d",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "오픈AI가 60년 묵은 세계 수학 난제 풀었다고 발표했네요 ㅋㅋ",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469446",
+"id": "a66cd70c0175",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[에픽게임즈] Graveyard Keeper (무료/무료)",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757831",
+"id": "6068d0abed74",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "리센느 유튜브 민심 박살났네요 ㄷㄷ",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231911",
+"id": "17ce00f34a0c",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "배터리 구독으로 전기차 3천만원대 되면 사실 거예요.",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985420",
+"id": "a0eb457be06e",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "리센느 안원잘부 장기휴방, 하아 복을 걷어차는군요 소속사 바보멍청이들이",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231831",
+"id": "51a545b5aea9",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "일본 걸그룹 오늘 내한 콘서트 사진",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231782",
+"id": "4f509facc558",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[란123] 네이버페이 141원 + 랜덤 포인트 받으세요 (+기타 503원)",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231875",
+"id": "9240ff659722",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[카카오톡 선물하기] 메가커피 23% 메뉴 (다양/ 무료)",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757823",
+"id": "e136c77de29c",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "짜장면 시켰는데 냉면 배달 옴",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231214",
+"id": "e08e52ed04f4",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
 "source": "보배드림",
-"title": "조희대 측 증거로 정청래 매불쇼 발언 채택",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056790",
-"id": "8051391c8e8d",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"title": "대학내 불법단체 엄단 드가야",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056793",
+"id": "f64da7882115",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "이 씨발 새끼가 뭐라는거냐 지금",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056788",
-"id": "8d537b460e4b",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[국갤] 김무성 \"한씨 얘기 한 적 없다\"",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492335",
+"id": "f30debfe0f71",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "삼권분립 외치는 대학생 집회의 실체",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056784",
-"id": "c561ac4efe0a",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[리갤] 모레노 근황 ㅋㅋㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492333",
+"id": "b3c05d4ab1f9",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "운동권586세대를 극혐하는 뉴86세대",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056786",
-"id": "50b70fc23485",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[미갤] 로스차일드 록펠러는 중간 관리자급? 세계의 진짜 배후는 회색 교황 오르시니 가문?",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492331",
+"id": "292ce110404a",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "대학생들이 조희대 대법원장 탄핵소추안도 안 읽어보고",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056785",
-"id": "e2ab92ed16f6",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[오갤] 듄3 이거 벌써 움짤로 나왔구나ㅋㅋ",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492329",
+"id": "718e67ea22a8",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "충격)고대교우회가 본진 같노 ㅋㅋㅋ",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056780",
-"id": "e40e9c2105f4",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[로갤] 근데 증오 갖고 접은 게 무슨 벼슬임?",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492327",
+"id": "0eaa1b461806",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "반명수괴 정청래를 제명하라",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056765",
-"id": "5003fc28021c",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[부갤] (속보) 금리에 관하여",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492325",
+"id": "2b14af765505",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "속보]靑 \"내년 예산안 여야 합의 다행…부수법안도 합의 처리..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056787",
-"id": "774ff706f3c5",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[바갤] 슈바옹: 할부지 슈바옹 야외 무서웡",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492323",
+"id": "498e1b05300a",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "이재명 해외팬계정이 왜생겼겠냐",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056779",
-"id": "71804db90ae9",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[상갤] 스압) 2026 다시보는 히어로물 명대사 모음.jpg",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492321",
+"id": "31e6a6b45640",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "12/3 내란 때 국회로 온 사람은?",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056764",
-"id": "5c59a63eb280",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[제갤] GEN Karon 승리 후 트윗",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492319",
+"id": "fe0c64827899",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "청와대도 세종으로 가는데",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056762",
-"id": "97d8a4870902",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[특갤] '앤트로픽만 금지' 라이선스 (MITNC) 확산 근황",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492317",
+"id": "2b92b2c9fd97",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "치매촉새 씨발새끼야",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056763",
-"id": "b8d4f9b79031",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[소갤] 음악회 현장 정보",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492315",
+"id": "e78a1db5330a",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "2년전에 지방이전 찬성한 한은 이잼정부들어오니 반대",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056766",
-"id": "290ce930cad0",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[중갤] 오오 국회 집회 박정훈 아이디어였네",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492313",
+"id": "f39723df6a32",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "30년 만에 노래방 화면으로 들통난 3대에 걸친 가짜 독립유..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056789",
-"id": "2a2fc2f8decd",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[기갤] 50대가 그리워하는 90년대 예비군 훈련.gif",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492311",
+"id": "482ff0d103a9",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "아직도 이 씹새끼 지지하는 병신들 있지?",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056767",
-"id": "293cc7dfa073",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[시갤] 진짜 수능국어에 대해 동감하는 생각",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492309",
+"id": "587ecb73bf67",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "노무현의 의지",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056768",
-"id": "615ed5af73bc",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[미갤] 20년 넘게 원격 백도어로 선거 조작 가능 CIA,FBI,NSA도 알고 인증",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492307",
+"id": "10d85cbe384b",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "이중주차 개문사고 가해자가 “빨리 달리면 어떡하냐”",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056749",
-"id": "f0564e05bb79",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[싱갤] 오들오들 지금 존나 추운 이유",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492305",
+"id": "8681c1a2b295",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "트리 장식 택시",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056750",
-"id": "6095773d4fcc",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[싱갤] 싱글벙글 뚜레쥬르 곰돌이 케이크 후기",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492303",
+"id": "2a02b81eeda1",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "국립국어원이 없애려고 했던 의외의 단어",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056753",
-"id": "9af8954f27de",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[U갤] 맥코리 : \"그 새끼 존나 쎄다\"",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492301",
+"id": "1890b615e018",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "말이 되는 소리를 해야 할텐데...대학생들 수준이....",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056773",
-"id": "b8244c4c5855",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[군갤] 이름 웃기거나 특이한 무기와 군사관련기업 -3부-",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492299",
+"id": "6be2ef85b582",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
-"source": "보배드림",
-"title": "구급대원에게 협박한 경찰관",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056752",
-"id": "bf0853b8483c",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "삼권분립과 사법부 독립을 주장하면서",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056751",
-"id": "b832f54445c7",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "내란당의 그리스식 민주주의",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056769",
-"id": "6f160a8dfda3",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "철없는 요즘 대학생들",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056775",
-"id": "fbe4a44982f1",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "이대통령, 청와대 국회 세종 이전",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056770",
-"id": "5ea59ecd4158",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "서울대는 총학생회가 아님",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056777",
-"id": "c7f51a4b9720",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "보배드림",
-"title": "이재명 지지율이 낮은 이유",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056771",
-"id": "42a69c76636b",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
-"url": "https://theqoo.net/hot/4277558180",
-"id": "fccdbeb950e9",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "[🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)",
-"url": "https://theqoo.net/hot/3176100535",
-"id": "6597683c1423",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "공지가 길다면 한번씩 눌러서 읽어주시면 됩니다.",
-"url": "https://theqoo.net/hot/2984500576",
-"id": "57b649103c3f",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "◤더쿠 이용 규칙◢ [260812 기사뉴스 저작권법 침해 강력 제재]",
-"url": "https://theqoo.net/hot/1383792790",
-"id": "7ed6508a2903",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "[안원잘부] 리센느 원이와의 대화 (스압)",
-"url": "https://theqoo.net/hot/4440454663",
-"id": "1618d26fd64f",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "방금 올라온 송바오님의 글🧑🏻‍🌾🐼💜🩷",
-"url": "https://theqoo.net/hot/4440451973",
-"id": "db2814dcb16f",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "학생 때 갖고싶었던 삼성 카드폰",
-"url": "https://theqoo.net/hot/4440437260",
-"id": "c59929ff6dd5",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "[💚한율X더쿠💚] 피지 흡착으로 트러블* 고민 종결! 트러블*엔 한율 #쑥떡팩폼 체험단 (100인)",
-"url": "https://theqoo.net/hot/4440432570",
-"id": "8e46fc9a1e7e",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "[🩵라네즈 X 더쿠🩵] 2027년 새해 첫 보습은 크림 스킨! 겨울철 속건조를 꽉 채워주는 #밀크보습토너 체험 이벤트",
-"url": "https://theqoo.net/hot/4440432553",
-"id": "80bcf5007d43",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "네페 85원",
-"url": "https://theqoo.net/hot/4440431881",
-"id": "4ac776bcaaf0",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "네이버페이12원+15원+15원+10원+5원+5원+1원+1원+1원+5원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고16원받기+10원",
-"url": "https://theqoo.net/hot/4440428851",
-"id": "1f4d860c6c9f",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "전곡 작사 아이유 [Unknown Person] Track List",
-"url": "https://theqoo.net/hot/4440428640",
-"id": "faf3e6d790bf",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "대기업 회장들의 취미",
-"url": "https://theqoo.net/hot/4440422704",
-"id": "f0ed465177cf",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "장기휴방 공지에 리센느 안원잘부 채널 댓글 현황",
-"url": "https://theqoo.net/hot/4440408485",
-"id": "d619578193be",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "회의 기록에 박제된 국민연금 운용역 퇴사 이유를 알아보자",
-"url": "https://theqoo.net/hot/4440349737",
-"id": "950b950e8237",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "배우 김혜윤의 인생케미는 누구라고 생각함???.jpgif",
-"url": "https://theqoo.net/hot/4440322804",
-"id": "3634f9d93110",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "심은경 안은진 이상이 셋으로 형사 드라마 만들어주실 분 근데 이제 범인은 다 놓치는(핑계고 시상식)",
-"url": "https://theqoo.net/hot/4440299356",
-"id": "06a263ee9d80",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "더쿠",
-"title": "삼성서울병원에서 공개한 예민함 테스트.JPG",
-"url": "https://theqoo.net/hot/4440230998",
-"id": "96f46bed9dfb",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00"
+"source": "디시인사이드",
+"title": "[백갤] 원죄로부터 자유로운 남자",
+"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492297",
+"id": "4665916de1a9",
+"first_seen": "2026-12-21T06:24+09:00",
+"time": "2026-12-21T06:24+09:00",
+"dropped": true
 },
 {
 "source": "루리웹",
@@ -1620,123 +1609,6 @@
 "id": "8388dfb9c3c9",
 "first_seen": "2026-12-21T02:56+09:00",
 "time": "2026-12-21T02:56+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "고려대 햄버거 집회 근황",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231838",
-"id": "2415bb0f5760",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "[톡딜] 뉴트리원 비비랩 저분자콜라겐 3개월분+포켓젤리5입 (35,900원/무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757809",
-"id": "32c0366daa8d",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "아 미치겟네 요기요 3천원적립 사라�볐六�",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550793",
-"id": "3978bf03838d",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "당분간 굿바이 리센느~!",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3716",
-"id": "2d7ef55c0d59",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "[네이버] 리얼 촉촉 미스터 브라우니 12봉 (9,900원 / 무배)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757798",
-"id": "0327d5c3a35e",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "[속보] 탄핵 강력 반대",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231784",
-"id": "9f5438d40b97",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "스파이더맨 역대 주인공 출연료 비교 ㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92822",
-"id": "204db8cdc016",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "[지마켓] 미홀 ECO 17L 스마트센서 휴지통 / 종량제 호환 (24,280원/무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757765",
-"id": "333799009682",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "삼전 4분기 특별배당 금액",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469444",
-"id": "d79a21bf2412",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "李대통령 \"청와대·국회도 세종 이전…전라도 퍼주기 아냐\"",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_pol_eco&no=492842",
-"id": "3f9da9370c04",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "뽐뿌",
-"title": "[토스] 261220 토스 두근두근 1등 찍기 팀플전(기출)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122152",
-"id": "9d79b19b92be",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "보배드림",
-"title": "고려대는 형사처벌 대상인듯",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056756",
-"id": "6a9f71c8535a",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "보배드림",
-"title": "시국선언이 웃긴 이유 ㅋㅋㅋ",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1056757",
-"id": "b6f5876ecb12",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
 },
 {
 "source": "루리웹",
@@ -2243,186 +2115,6 @@
 "dropped": true
 },
 {
-"source": "디시인사이드",
-"title": "[블갤] 블랙컴뱃X황인수 콜라보",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492253",
-"id": "8246bedc6e57",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[해갤] 실시간 이강인갤 교체 반응 ㅋㅋㅋㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492251",
-"id": "e82ac3f75bc6",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 같은 70년대를 배경으로하는 두 만화차이 .jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492249",
-"id": "beaeb13a4e99",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[자갤] [흉흉] 주행 중에도 배터리가 방전되는 현대기아 차들",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492247",
-"id": "9f7127114cc8",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[롯데] 딸배 1박2일 예고편 ㅋㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492245",
-"id": "2782ab29ee11",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[이갤] 아틀레티코는 이번 시즌 코너킥으로 두 골을 넣음",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492243",
-"id": "de7e1084c0ae",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[승갤] 방금 원신 7.3 다 밀었다",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492241",
-"id": "edacfb733be6",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[첼갤] 실시간) 첼스트 근황.jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492239",
-"id": "815948e3e392",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[명갤] 일본 콜라보피자 사왔다",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492237",
-"id": "7b90864361a9",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[상갤] 지금보니까 로다주 출연료 존나 혜자인데???",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492235",
-"id": "839a18ef36c5",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[한갤] 첫사랑트랩 정실 확정",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492233",
-"id": "7a1106d14311",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 싱글벙글 올해 전세계 대중문화 흥행 순위",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492231",
-"id": "9061cce48653",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[해갤] 홍콩",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492229",
-"id": "21d066827bb5",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[상갤] 아니 데버린에서 데드풀 군단은 뭔데 그럼 ㅅㅂㅋㅋㅋㅋㅋ",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492227",
-"id": "5678e0d3a443",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[걸갤] 완전히 나락 갔다는.. 리센느 상황 ..jpg",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492225",
-"id": "232286b9c6fd",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 오해오해 흑인에 대한 일부 아시안들의 오해",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492223",
-"id": "6eb7f61b617a",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[무갤] uri 애를 왜 도둑취급해!",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492221",
-"id": "9b3a31195edc",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 일본 멸망을 외친 일본인들..JPG",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492219",
-"id": "b0f955e8c1d3",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[싱갤] 싱글벙글 요즘 게임 찍어내는 형님들 근황",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492217",
-"id": "fdfc4792ccc8",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
-"source": "디시인사이드",
-"title": "[백갤] 더본만의 노하우가 없긴 왜 없어 억까들아",
-"url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492215",
-"id": "44361ea5ebea",
-"first_seen": "2026-12-21T02:56+09:00",
-"time": "2026-12-21T02:56+09:00",
-"dropped": true
-},
-{
 "source": "82cook",
 "title": "코로나때 장례식 가지 않았던걸로ᆢ절연?",
 "url": "https://www.82cook.com/entiz/read.php?bn=15&num=4271483",
@@ -2486,12 +2178,188 @@
 "dropped": true
 },
 {
-"source": "뽐뿌",
-"title": "40초 이상 숨 참아야 건강한 폐",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28754",
-"id": "e7d4a5752c7d",
-"first_seen": "2026-12-20T22:33+09:00",
-"time": "2026-12-20T22:33+09:00"
+"source": "보배드림",
+"title": "이 씨발 새끼가 뭐라는거냐 지금",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056788",
+"id": "8d537b460e4b",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "삼권분립 외치는 대학생 집회의 실체",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056784",
+"id": "c561ac4efe0a",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "운동권586세대를 극혐하는 뉴86세대",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056786",
+"id": "50b70fc23485",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "대학생들이 조희대 대법원장 탄핵소추안도 안 읽어보고",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056785",
+"id": "e2ab92ed16f6",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "충격)고대교우회가 본진 같노 ㅋㅋㅋ",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056780",
+"id": "e40e9c2105f4",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "반명수괴 정청래를 제명하라",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056765",
+"id": "5003fc28021c",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "보배드림",
+"title": "속보]靑 \"내년 예산안 여야 합의 다행…부수법안도 합의 처리..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1056787",
+"id": "774ff706f3c5",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
+"url": "https://theqoo.net/hot/4277558180",
+"id": "fccdbeb950e9",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "[🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)",
+"url": "https://theqoo.net/hot/3176100535",
+"id": "6597683c1423",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "공지가 길다면 한번씩 눌러서 읽어주시면 됩니다.",
+"url": "https://theqoo.net/hot/2984500576",
+"id": "57b649103c3f",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "◤더쿠 이용 규칙◢ [260812 기사뉴스 저작권법 침해 강력 제재]",
+"url": "https://theqoo.net/hot/1383792790",
+"id": "7ed6508a2903",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "[안원잘부] 리센느 원이와의 대화 (스압)",
+"url": "https://theqoo.net/hot/4440454663",
+"id": "1618d26fd64f",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "방금 올라온 송바오님의 글🧑🏻‍🌾🐼💜🩷",
+"url": "https://theqoo.net/hot/4440451973",
+"id": "db2814dcb16f",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "학생 때 갖고싶었던 삼성 카드폰",
+"url": "https://theqoo.net/hot/4440437260",
+"id": "c59929ff6dd5",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "[💚한율X더쿠💚] 피지 흡착으로 트러블* 고민 종결! 트러블*엔 한율 #쑥떡팩폼 체험단 (100인)",
+"url": "https://theqoo.net/hot/4440432570",
+"id": "8e46fc9a1e7e",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "[🩵라네즈 X 더쿠🩵] 2027년 새해 첫 보습은 크림 스킨! 겨울철 속건조를 꽉 채워주는 #밀크보습토너 체험 이벤트",
+"url": "https://theqoo.net/hot/4440432553",
+"id": "80bcf5007d43",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "네페 85원",
+"url": "https://theqoo.net/hot/4440431881",
+"id": "4ac776bcaaf0",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "네이버페이12원+15원+15원+10원+5원+5원+1원+1원+1원+5원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고16원받기+10원",
+"url": "https://theqoo.net/hot/4440428851",
+"id": "1f4d860c6c9f",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "전곡 작사 아이유 [Unknown Person] Track List",
+"url": "https://theqoo.net/hot/4440428640",
+"id": "faf3e6d790bf",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "대기업 회장들의 취미",
+"url": "https://theqoo.net/hot/4440422704",
+"id": "f0ed465177cf",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "장기휴방 공지에 리센느 안원잘부 채널 댓글 현황",
+"url": "https://theqoo.net/hot/4440408485",
+"id": "d619578193be",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "회의 기록에 박제된 국민연금 운용역 퇴사 이유를 알아보자",
+"url": "https://theqoo.net/hot/4440349737",
+"id": "950b950e8237",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
+},
+{
+"source": "더쿠",
+"title": "배우 김혜윤의 인생케미는 누구라고 생각함???.jpgif",
+"url": "https://theqoo.net/hot/4440322804",
+"id": "3634f9d93110",
+"first_seen": "2026-12-21T02:56+09:00",
+"time": "2026-12-21T02:56+09:00"
 },
 {
 "source": "더쿠",
@@ -2500,40 +2368,124 @@
 "id": "3a3b815deff4",
 "first_seen": "2026-12-20T22:33+09:00",
 "time": "2026-12-20T22:33+09:00"
-},
-{
-"source": "더쿠",
-"title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
-"url": "https://theqoo.net/hot/4440263898",
-"id": "fa8e5463985c",
-"first_seen": "2026-12-20T22:33+09:00",
-"time": "2026-12-20T22:33+09:00"
-},
-{
-"source": "더쿠",
-"title": "인플루언서 공구&마켓에 대한 근본적인 의문.x",
-"url": "https://theqoo.net/hot/4440255315",
-"id": "4ef57bc27fa8",
-"first_seen": "2026-12-20T22:33+09:00",
-"time": "2026-12-20T22:33+09:00"
-},
-{
-"source": "더쿠",
-"title": "좋은 복지가 많았다가 사라지는 회사",
-"url": "https://theqoo.net/hot/4440246337",
-"id": "ce85a6da3e11",
-"first_seen": "2026-12-20T22:33+09:00",
-"time": "2026-12-20T22:33+09:00"
 }
 ],
 "realestate": [
 {
+"source": "연합뉴스",
+"title": "내년 1월 전국 아파트 입주물량 1만426호…올해 대비 59%↓",
+"url": "https://www.yna.co.kr/view/AKR20261221032100003",
+"summary": "(서울=연합뉴스) 임기창 기자 = 내년 새해 첫달 전국 아파트 입주물량이 1만가구 수준으로 집계됐다.",
+"time": "2026-12-21T09:26+09:00",
+"id": "cf7b7d3d6825",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "연합뉴스",
+"title": "LH, 3기 신도시 조명 설계기준 마련…야간경관 차별화",
+"url": "https://www.yna.co.kr/view/AKR20261221025300003",
+"summary": "(세종=연합뉴스) 오진송 기자 = 한국토지주택공사(LH)는 3기 신도시의 야간 보행 안전성을 높이고 특색 있는 야간경관을 조성하기 위해 도시조명...",
+"time": "2026-12-21T09:12+09:00",
+"id": "30ae2f9c211b",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "매일경제",
+"title": "[속보] 12월 1∼20일 수출 789억달러, 83.5% 증가…일평균 95.4%↑",
+"url": "https://www.mk.co.kr/news/economy/12238953",
+"summary": "이달 들어 수출액이 789억달러(약 105조9942억6000만 원)를 기록하며 역대 최대치를 경신했다. 반도체 수출도 393억 달러로 최대 실적을 경신하면서 전체 수출을 이끌었다...",
+"time": "2026-12-21T09:08+09:00",
+"id": "65ad12d8efe7",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "연합뉴스",
+"title": "군산시, 메이드마켓 입주 창업가 모집…500만원씩 지원'",
+"url": "https://www.yna.co.kr/view/AKR20261221024200055",
+"summary": "(군산=연합뉴스) 김진방 기자 = 전북 군산시는 내년 1월 8일까지 수제창작 분야 청년 창업가를 위한 '군산메이드마켓' 입주 창업가 6개소를 모...",
+"time": "2026-12-21T09:06+09:00",
+"id": "6e5c17ec4e47",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "연합뉴스",
+"title": "코람코, LH와 마포구 상수동 주택개발사업 추진…300억 투자",
+"url": "https://www.yna.co.kr/view/AKR20261221023500008",
+"summary": "(서울=연합뉴스) 김태종 기자 = 코람코자산신탁은 한국토지주택공사(LH)와 함께 추진하는 'PF선진화 마중물 개발앵커리츠'의 첫 투자 대상으로 ...",
+"time": "2026-12-21T08:55+09:00",
+"id": "ac835bc9348a",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
 "source": "조선일보",
-"title": "손예진 건물은 2년 공실,옥주현은 경매 위기…불패 신화 깨진 스타 빌딩",
-"url": "https://www.chosun.com/economy/realty/investment_trends/2026/12/21/GI2DAMRZMJSWCMZYMVSTCNRYMY/",
-"summary": "[땅집고] “원수가 있다면 건물주가 되라고 소개를…” 40억원대 건물을 샀지만 월세로 이자조차 막지 못해 매달 사비를 털고 있는 배우 이해인씨가 유튜브에 나와 한 말이다. 가수 겸 뮤지컬 배우 옥주현씨도 신사동 빌딩 매각 지연 여파로 190억원에 산 한남더힐이 임의경매 위기에 몰렸다. 이처럼 연예인 건물주들이 월세 수입만으로 대출 이자를 감당하지 못",
+"title": "코람코, 개발앵커리츠 첫 대상 선정… 마포 장기전세주택 개발사업에 300억 투자",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/MU4WEOJUGQ3TMMDEHA4GMNBUME/",
+"summary": "코람코자산신탁이 한국토지주택공사(LH)와 함께 추진하는 ‘PF선진화 마중물 개발앵커리츠’의 첫 투자 대상지를 확정했다고 21일 밝혔다. 첫 투자처는 서울 마포구 상수동의 130가구 규모 역세권 장기전세주택 개발사업으로, 총 300억원이 투자됐다. 이번 투자로 개발앵커리츠가 실제 주택개발사업의 자금조달을 지원하는 첫 성과를 거두게 됐다. 개발앵커리츠는 국토교",
+"time": "2026-12-21T08:44+09:00",
+"id": "1811b94b42b5",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "조선일보",
+"title": "새해 첫 달 전국 아파트 1만가구 입주...서울은 465가구 그쳐",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/3F4A5RD37VHJ5A4MPM5RMIHZRY/",
+"summary": "",
+"time": "2026-12-21T08:42+09:00",
+"id": "7e7945be8621",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "조선일보",
+"title": "내년 1월 전국 아파트 1만426가구 입주 예정… 전월比 38.7%↓",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/MU3GKMRTMY2DGNLEG5SDOMTDGU/",
+"summary": "2027년 1월 전국에서 1만여 가구가 입주할 것으로 조사됐다. 이달에 비해 38% 넘게 줄어든 수치다. 21일 부동산 플랫폼 직방에 따르면 1월 전국 아파트 입주 물량은 19개 단지, 1만426가구다. 전월보다 38.7% 줄었고, 전년 동월과 비교하면 절반에 못 미치는 수준이다. 2026년 월평균 입주 물량(1만5269가구)과 비교해서도 적은 물량이다.",
+"time": "2026-12-21T08:27+09:00",
+"id": "b50dd7d7e35a",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "조선일보",
+"title": "의정부역 도보권에 49층 주거복합단지…아이파크 2단지 내년 1월 분양",
+"url": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/21/GFQWGMDEME4WMNRWGY4DSMDBGI/",
+"summary": "[땅집고] 경기 의정부역 인근에 최고 49층 높이의 아이파크 아파트가 들어선다. 앞서 공급된 1단지에 이어 2단지까지 조성되면 약 1000가구 규모의 아이파크 브랜드 타운이 형성될 전망이다. IPARK현대산업개발은 경기 의정부시 의정부동 256-8번지 일원에 들어서는 ‘의정부역 센트럴 아이파크 2단지’를 내년 1월 분양한다고 21일 밝혔다. 단지는",
+"time": "2026-12-21T08:20+09:00",
+"id": "ed1479624ee6",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "경향신문",
+"title": "5대 은행 자영업자 대출 연체액 45% 늘어…부동산업은 두 배로",
+"url": "https://www.khan.co.kr/article/202612210811001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"summary": "서울의 한 상가 공실에 임대문의 포스터가 붙어 있다. 정효진 기자고금리가 길어지고 내수가 부진하면서 5대 은행의 개인사업자 대출 연체액이 올해 들어 45% 가까이 늘어 2조3000억원에 육박했다. 특히 상업용 부동산 경기가 침체하면서 부동산업 연체액이 두 배 넘게 불었다.21일 금융권에 따르면 KB국민·신한·하나·우리·NH농협 등 5대 은행의 지난 11월 ",
+"time": "2026-12-21T08:11+09:00",
+"id": "b8c2031e582b",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "매일경제",
+"title": "매경이 전하는 세상의 지식 (매-세-지, 12월 21일)",
+"url": "https://www.mk.co.kr/news/economy/12238797",
+"summary": "1. 올해 1~11월 전국에서 아파트·빌라 등 집합건물을 5년 초과~6년 이하 보유한 뒤 매각한 사람이 6만7680명으로 지난해 같은 기간보다 27.7% 늘었습니다. 코로나19 사..",
+"time": "2026-12-21T07:00+09:00",
+"id": "6d718766e556",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "매일경제",
+"title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
+"url": "https://www.mk.co.kr/news/economy/12238859",
+"summary": "해외 부동산 사업 무리한 투자 저축銀 5곳 파산 3.6만명 피해 예보, 캄보디아 정부와 협상 2132억원에 자산 매각 성공 회생법원 통해 추가배당 기대예금보험공사가 과거 부산저축은..",
+"time": "2026-12-21T06:33+09:00",
+"id": "be69b2087501",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "조선일보",
+"title": "한 달 안에 이사하면 3000만원… 신길2구역, 늦을수록 500만원씩 깎는다",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/MUZTOMBXHA2TQZLCMM2DAYZTGQ/",
+"summary": "서울 영등포구 신길2구역 재개발 조합이 이주 개시 후 한 달 안에 이사를 마친 조합원에게 이주촉진비 3000만원을 지급하기로 했다. 한 달 늦어질 때마다 500만원씩 깎아 마지막 여섯째 달에는 500만원만 준다. 이주와 철거가 지연되면 금융비용과 공사비가 늘어나는 만큼 목돈을 들여서라도 사업 기간을 단축하겠다는 것이다. 21일 정비업계에 따르면 신길2구역",
 "time": "2026-12-21T06:00+09:00",
-"id": "8b2d83d972aa",
+"id": "883445c1341e",
 "first_seen": "2026-12-21T06:24+09:00"
 },
 {
@@ -2547,11 +2499,11 @@
 },
 {
 "source": "조선일보",
-"title": "한 달 안에 이사하면 3000만원… 신길2구역, 매달 500만원씩 깎는다",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/21/MUZTOMBXHA2TQZLCMM2DAYZTGQ/",
-"summary": "서울 영등포구 신길2구역 재개발 조합이 이주 개시 후 한 달 안에 이사를 마친 조합원에게 이주촉진비 3000만원을 지급하기로 했다. 한 달 늦어질 때마다 500만원씩 깎아 마지막 여섯째 달에는 500만원만 준다. 이주와 철거가 지연되면 금융비용과 공사비가 늘어나는 만큼 목돈을 들여서라도 사업 기간을 단축하겠다는 것이다. 21일 정비업계에 따르면 신길2구역",
+"title": "손예진 건물은 2년 공실,옥주현은 경매 위기…불패 신화 깨진 스타 빌딩",
+"url": "https://www.chosun.com/economy/realty/investment_trends/2026/12/21/GI2DAMRZMJSWCMZYMVSTCNRYMY/",
+"summary": "[땅집고] “원수가 있다면 건물주가 되라고 소개를…” 40억원대 건물을 샀지만 월세로 이자조차 막지 못해 매달 사비를 털고 있는 배우 이해인씨가 유튜브에 나와 한 말이다. 가수 겸 뮤지컬 배우 옥주현씨도 신사동 빌딩 매각 지연 여파로 190억원에 산 한남더힐이 임의경매 위기에 몰렸다. 이처럼 연예인 건물주들이 월세 수입만으로 대출 이자를 감당하지 못",
 "time": "2026-12-21T06:00+09:00",
-"id": "883445c1341e",
+"id": "8b2d83d972aa",
 "first_seen": "2026-12-21T06:24+09:00"
 },
 {
@@ -2646,6 +2598,24 @@
 },
 {
 "source": "조선일보",
+"title": "정부 이어 민간 통계서도 서울 아파트값 내림세 전환",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/NDKIG4NX4JGD3JC54GIQJC4RII/",
+"summary": "",
+"time": "2026-12-21T00:37+09:00",
+"id": "9526a6e605cc",
+"first_seen": "2026-12-21T02:56+09:00"
+},
+{
+"source": "조선일보",
+"title": "집값 하락 경기 외곽까지 대출 묶자 주민들 “실수요자 이동 막아” 반발",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/21/SKN6WACG5BBWDHG2M7RQXGQ32A/",
+"summary": "",
+"time": "2026-12-21T00:37+09:00",
+"id": "54945afb6d3f",
+"first_seen": "2026-12-21T02:56+09:00"
+},
+{
+"source": "조선일보",
 "title": "[부동산 100자 정보] 평내4지구 5000여 가구 업무 협약 외",
 "url": "https://www.chosun.com/economy/real_estate/2026/12/21/77O4EF4EBJETBLW75OXNDUL5FY/",
 "summary": "",
@@ -2664,38 +2634,11 @@
 },
 {
 "source": "조선일보",
-"title": "집값 하락 경기 외곽까지 대출 묶자 주민들 “실수요자 이동 막아” 반발",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/21/SKN6WACG5BBWDHG2M7RQXGQ32A/",
-"summary": "",
-"time": "2026-12-21T00:37+09:00",
-"id": "54945afb6d3f",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "조선일보",
-"title": "정부 이어 민간 통계서도 서울 아파트값 내림세 전환",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/21/NDKIG4NX4JGD3JC54GIQJC4RII/",
-"summary": "",
-"time": "2026-12-21T00:37+09:00",
-"id": "9526a6e605cc",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "조선일보",
 "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
 "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/",
 "summary": "",
 "time": "2026-12-21T00:36+09:00",
 "id": "576dd6748c28",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "조선일보",
-"title": "종부세 개편 땐… 개인 세부담 5년간 5조 이상 늘듯",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/21/QQX2BCOIOVHVLB7BEIIZJQDEUY/",
-"summary": "세제개편 반영 시 개인 주택분 종합부동산세 부담이 5년간 5조원 이상 늘어날 수 있다는 분석이 나왔다. 20일 이종욱 국민의힘 의원이 국회예산정책처로부터 제출받은 종부세 개편 영향 분석 자료에 따르면 종부세 개편을 적용한 향후 5년간(2027∼2031년) 개인 주택분 종부세 세수 효과는 5조1659억원으로 추계됐다. 예산정책처는 1가구 1주택자는 모두 실거",
-"time": "2026-12-21T00:32+09:00",
-"id": "3eb0c58a0b57",
 "first_seen": "2026-12-21T02:56+09:00"
 },
 {
@@ -2747,7 +2690,7 @@
 "source": "경향신문",
 "title": "1차 공공기관 혁신도시 이전 7년…내보낸 수도권이 더 성장했다",
 "url": "https://www.khan.co.kr/article/202612202154005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"summary": "10개 지역 ‘기관 홀로 배치’ 등 영향소수 거점도시 중심 균형발전 필요‘1차 공공기관 지방 이전’이 마무리된 지 7년이 지났지만, 수도권과 비수도권의 경제적 격차는 더 벌어졌다. 반도체 등 고부가가치 산업이 집중된 수도권·충청은 높은 성장세를 보인 반면 전통 제조업에 의존하는 영호남은 성장이 둔화됐다. 국가데이터처의 분기별 실질 지역내총생산(GRDP) 통",
+"summary": "10개 지역 ‘기관 홀로 배치’ 등 영향소수 거점도시 중심 균형발전 필요텅 빈 나주혁신도시 거리의 모습. 경향신문 ‘1차 공공기관 지방 이전’이 마무리된 지 7년이 지났지만, 수도권과 비수도권의 경제적 격차는 더 벌어졌다. 반도체 등 고부가가치 산업이 집중된 수도권·충청은 높은 성장세를 보인 반면 전통 제조업에 의존하는 영호남은 성장이 둔화됐다. 국가데이터",
 "time": "2026-12-20T21:54+09:00",
 "id": "eee32f4ac0bd",
 "first_seen": "2026-12-20T22:33+09:00"
@@ -2952,7 +2895,7 @@
 },
 {
 "source": "매일경제",
-"title": "[단독] “통폐합 협조하면 480만원”…정부, 공공기관 직원에 ‘현금 인센’",
+"title": "[단독] “통폐합하면 480만원”…정부, 공공기관 직원에 ‘현금 인센’",
 "url": "https://www.mk.co.kr/news/economy/12238720",
 "summary": "정부, 월 20만원씩 2년간 지급 총인건비 인상률도 높이기로 일정 당긴 기관엔 최대 2%P정부가 공공기관 통폐합에 속도를 내기 위해 인센티브를 내걸었다. 대상 기관 직원에게 1인당..",
 "time": "2026-12-20T17:29+09:00",
@@ -2966,15 +2909,6 @@
 "summary": "",
 "time": "2026-12-20T17:21+09:00",
 "id": "8a968cfbab04",
-"first_seen": "2026-12-20T22:33+09:00"
-},
-{
-"source": "조선일보",
-"title": "멀쩡한 건물 꼭대기 70㎝ 싹둑 잘라냈던 김포 아파트 근황은",
-"url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/20/HFRDKNBYHE4TQZDFMMYWIYTGGQ/",
-"summary": "[땅집고] 약 3년 전, 입주를 코 앞에 두고 돌연 건물 꼭대기를 잘라내는 황당한 아파트 사연이 알려졌다. 경기 김포시 '고촌역양우내안애'다. 시공사가 김포공항 인근에 적용되는 건축물 고도 제한을 어기면서 입주가 무산됐고, 결국 다 지은 아파트를 뜯어내는 초유의 사태가 벌어졌던 것. ◇70㎝ 더 높게 지었다가…다 지은 아파트 뜯어내 '고촌역양우내안",
-"time": "2026-12-20T16:17+09:00",
-"id": "1a7a86fa87ef",
 "first_seen": "2026-12-20T22:33+09:00"
 },
 {
@@ -2996,15 +2930,6 @@
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
-"source": "조선일보",
-"title": "군포 산본9-2구역, ‘푸르지오 힐스테이트’ 되나…우선협상대상자로 대우건설·현대건설 컨소시엄 선정",
-"url": "https://www.chosun.com/economy/realty/redevelop/2026/12/20/ME4GENDDMYYGIYTCGBSWEZRUGU/",
-"summary": "[땅집고] 1기 신도시 재건축 선도지구인 경기 군포시 산본 9-2구역(백두마을 한양·극동·동성 통합재건축)이 시공 우선협상대상자로 대우건설·현대건설 컨소시엄을 선정했다. 1기 신도시 선도지구 중 최초로 시공사 선정 절차를 밟고 있는 사례라 업계 주목이 쏠린다. 정비업계에 따르면 산본 9-2구역 주민대표회의는 지난 17일 대우건설·현대건설 컨소시엄을 우",
-"time": "2026-12-20T15:52+09:00",
-"id": "848691fc4552",
-"first_seen": "2026-12-20T16:04+09:00"
-},
-{
 "source": "경향신문",
 "title": "1차 공공기관 지방 이전 7년 지났는데도 지역 격차 확대…수도권 GRDP 22% 늘 때 대구경북 3% 성장",
 "url": "https://www.khan.co.kr/article/202612201529001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
@@ -3014,30 +2939,12 @@
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
-"source": "조선일보",
-"title": "HS화성, 안산 장상동 LH 아파트 공사 760억원에 수주",
-"url": "https://www.chosun.com/economy/realty/redevelop/2026/12/20/GEYWMNJVGBRTCNLEGFSDENBVGE/",
-"summary": "[땅집고] HS화성이 한국토지주택공사(LH)가 공급하는 경기 '안산장상 A-12블럭(BL) 아파트 건설공사 1공구' 시공사로 선정됐다. 계약 금액은 760억원이다. 이 단지는 경기 안산시 장상동 일대에 지하 2층~지상 25층, 9개동 479가구 규모로 짓는 아파트다. LH가 발주한 이 아파트 공사 계약금액은 1172억원이다. HS화성은 이 중 지분 6",
-"time": "2026-12-20T15:18+09:00",
-"id": "7329677652a2",
-"first_seen": "2026-12-20T16:04+09:00"
-},
-{
 "source": "매일경제",
 "title": "‘지방에 싼 전기료’...연내 제도도입 사실상 무산",
 "url": "https://www.mk.co.kr/news/economy/12238582",
 "summary": "지역별 전기료 차등화 정책 표류 연 2.8조 할인재원 놓고 한전 등 반발지방에 낮은 전기요금을 매기는 정부의 지역별 전기료 차등화 정책의 연내 도입이 사실상 무산됐다. 전기 도매요..",
 "time": "2026-12-20T15:10+09:00",
 "id": "47d36fb01ce1",
-"first_seen": "2026-12-20T16:04+09:00"
-},
-{
-"source": "조선일보",
-"title": "단국대 최고의 실수…용산 ‘한남더힐’ 땅 팔고 용인으로 떠난 눈물의 사연",
-"url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/20/MZRGCYRYGA3TQOBWHEZWCNJTHA/",
-"summary": "[땅집고] 집 한 채당 가격이 100억원을 훌쩍 넘는 서울 용산구 한남동 ‘한남더힐’. 국내 부동산 시장에서 단연 최고가 주택 단지로 꼽힌다. 그런데 약 20년 전까지만 해도 이 ‘한남더힐’ 부지는 단국대학교 학생들이 강의를 듣고 캠퍼스 생활을 즐기던 곳이었다. 즉 과거 대학교 땅이 현재 국내 최고 부자 아파트로 탈바꿈한 것. 단국대가 한남동에 터를",
-"time": "2026-12-20T15:07+09:00",
-"id": "61aefdf1f6d0",
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
@@ -3095,6 +3002,15 @@
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
+"source": "한국경제",
+"title": "건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
+"url": "https://www.hankyung.com/article/2026121891066",
+"summary": "",
+"time": "2026-12-20T12:00+09:00",
+"id": "067af6b78481",
+"first_seen": "2026-12-20T16:04+09:00"
+},
+{
 "source": "매일경제",
 "title": "기술유출범 ‘대우’ 이 정도였나...수십년 개발한 기술 빼돌려도 집행유예",
 "url": "https://www.mk.co.kr/news/business/12238503",
@@ -3110,15 +3026,6 @@
 "summary": "신용등급별 자금조달 양극화 심화 A등급 이하 회사채 발행액 반토막 은행 대출 쏠림에 설비투자 위축 우려시장금리 상승으로 회사채 시장이 위축되는 가운데 신용등급에 따른 기업들의 자금..",
 "time": "2026-12-20T12:00+09:00",
 "id": "2930e5adc1d5",
-"first_seen": "2026-12-20T16:04+09:00"
-},
-{
-"source": "한국경제",
-"title": "건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
-"url": "https://www.hankyung.com/article/2026121891066",
-"summary": "",
-"time": "2026-12-20T12:00+09:00",
-"id": "067af6b78481",
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
@@ -3519,83 +3426,11 @@
 },
 {
 "source": "매일경제",
-"title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
-"url": "https://www.mk.co.kr/news/economy/12238293",
-"summary": "늘어난 예산 43% AI에 배정 정작 내부 보안 전담은 6명뿐금융회사의 보안 취약점을 찾아내고 사이버 공격을 방어하는 금융보안원이 올해 인공지능(AI) 대응 예산을 전년 대비 25..",
-"time": "2026-12-19T08:28+09:00",
-"id": "33e647c87e74",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "연합뉴스",
-"title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
-"url": "https://www.yna.co.kr/view/AKR20261218123100051",
-"summary": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근 대규모 재개발 구역에서 토양 오염 사례가 이어지고 있다.",
-"time": "2026-12-19T07:44+09:00",
-"id": "f43cb0d5a7f1",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "매일경제",
-"title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
-"url": "https://www.mk.co.kr/news/economy/12238243",
-"summary": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 ..",
-"time": "2026-12-19T06:30+09:00",
-"id": "a4c89b35cc0f",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "연합뉴스",
-"title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
-"url": "https://www.yna.co.kr/view/AKR20261218152500003",
-"summary": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 전국에서 4천가구가량이 공급된다.",
-"time": "2026-12-19T06:01+09:00",
-"id": "baea4dd29572",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "매일경제",
 "title": "“갑자기 통장에 49만원 들어왔어요”…110만가구 받았다는 ‘이 지원금’",
 "url": "https://www.mk.co.kr/news/economy/12238079",
 "summary": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다. 근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다. 근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려..",
 "time": "2026-12-18T19:49+09:00",
 "id": "9a925457442d",
-"first_seen": "2026-12-21T06:24+09:00"
-},
-{
-"source": "매일경제",
-"title": "나랏빚 1년새 156조 급증…부채비율도 53% ‘역대 최고’",
-"url": "https://www.mk.co.kr/news/economy/12238065",
-"summary": "작년 국고채 발행 113조 증가지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응..",
-"time": "2026-12-18T18:32+09:00",
-"id": "2d8f92d2c03a",
-"first_seen": "2026-12-21T06:24+09:00"
-},
-{
-"source": "연합뉴스",
-"title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-"url": "https://www.yna.co.kr/view/AKR20261218152300011",
-"summary": "■ '부동산시장 아직 불안' 판단에 정부는 토허구역 연장 카드",
-"time": "2026-12-18T18:00+09:00",
-"id": "90769a3bf63d",
-"first_seen": "2026-12-21T06:24+09:00"
-},
-{
-"source": "매일경제",
-"title": "나랏빚 156조 급증 … 부채비율 53% '역대 최고'",
-"url": "https://www.mk.co.kr/news/economy/12238051",
-"summary": "지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응해 두 차례 추가경정예산을 편성..",
-"time": "2026-12-18T17:57+09:00",
-"id": "e297a585330e",
-"first_seen": "2026-12-21T06:24+09:00"
-},
-{
-"source": "매일경제",
-"title": "반도체벨트 소비 훈풍 … 서울보다 2배 뛰어",
-"url": "https://www.mk.co.kr/news/economy/12238049",
-"summary": "반도체 호황이 전국 소비지도를 바꾸고 있다. 반도체 생산라인이 들어선 지역의 올 3분기 소비 증가율이 전국 평균은 물론 서울·수도권을 크게 웃돌았다. 수억 원대 성과급을 받게 될 ..",
-"time": "2026-12-18T17:57+09:00",
-"id": "c01f08f9d8a0",
 "first_seen": "2026-12-21T06:24+09:00"
 },
 {
@@ -3791,9 +3626,45 @@
 "tech": [
 {
 "source": "Hacker News",
-"title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+"title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+"url": "https://www.petervijeh.com/projects/hacks-and-outages",
+"summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 46 # Comments: 41",
+"time": "2026-12-21T08:18+09:00",
+"id": "347baf0a7e17",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Mixture-of-Loops Transformer",
+"url": "https://arxiv.org/abs/2611.34923",
+"summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 5 # Comments: 1",
+"time": "2026-12-21T07:37+09:00",
+"id": "0701b6365593",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Hacker News",
+"title": "An Unneccessary Number of Alphas",
+"url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+"summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 17 # Comments: 1",
+"time": "2026-12-21T06:04+09:00",
+"id": "2cb879f013aa",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Iskierka – programming language for synthetic data generation",
+"url": "https://github.com/wojfil/iskierka",
+"summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 45 # Comments: 3",
+"time": "2026-12-21T05:53+09:00",
+"id": "80a7b044b091",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Hacker News",
+"title": "I got a live feed of everyone's Gemini chat titles",
 "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-"summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 65 # Comments: 16",
+"summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 390 # Comments: 120",
 "time": "2026-12-21T04:52+09:00",
 "id": "a0e914825c36",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3802,7 +3673,7 @@
 "source": "Hacker News",
 "title": "3FS: High Performance Distributed Filesystem",
 "url": "https://github.com/deepseek-ai/3fs",
-"summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 176 # Comments: 40",
+"summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 244 # Comments: 51",
 "time": "2026-12-21T03:22+09:00",
 "id": "dc955f0de454",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3811,7 +3682,7 @@
 "source": "Hacker News",
 "title": "A 17 year old macOS bug",
 "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-"summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 87 # Comments: 12",
+"summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 131 # Comments: 18",
 "time": "2026-12-21T03:11+09:00",
 "id": "bc8a75898d9a",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3829,7 +3700,7 @@
 "source": "Hacker News",
 "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
 "url": "https://luxir.org/",
-"summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 60 # Comments: 10",
+"summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 104 # Comments: 17",
 "time": "2026-12-21T02:54+09:00",
 "id": "ee019a4af338",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3838,7 +3709,7 @@
 "source": "Hacker News",
 "title": "Lode Runner 2099 (now with online vs/coop play)",
 "url": "https://loderunner2099.techpique.com",
-"summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 35 # Comments: 11",
+"summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 62 # Comments: 22",
 "time": "2026-12-21T02:41+09:00",
 "id": "476b9539a955",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3847,7 +3718,7 @@
 "source": "Hacker News",
 "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
 "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-"summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 138 # Comments: 54",
+"summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 207 # Comments: 71",
 "time": "2026-12-21T01:57+09:00",
 "id": "02253cbd32fd",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -3856,7 +3727,7 @@
 "source": "Hacker News",
 "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
 "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-"summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 69 # Comments: 30",
+"summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 81 # Comments: 48",
 "time": "2026-12-21T00:23+09:00",
 "id": "cc531210f5bb",
 "first_seen": "2026-12-21T02:56+09:00"
@@ -3868,24 +3739,6 @@
 "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https:",
 "time": "2026-12-21T00:06+09:00",
 "id": "ea9b65c77c6b",
-"first_seen": "2026-12-21T06:24+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-"url": "https://github.com/hitxueliang/cancel-without-pain",
-"summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 119 # Comments: 11",
-"time": "2026-12-20T23:40+09:00",
-"id": "5ddac8598547",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Ask HN: Future of AI?",
-"url": "https://news.ycombinator.com/item?id=50977135",
-"summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag",
-"time": "2026-12-20T23:12+09:00",
-"id": "8bb62a1bcd12",
 "first_seen": "2026-12-21T06:24+09:00"
 },
 {
@@ -3910,7 +3763,7 @@
 "source": "Hacker News",
 "title": "Block Anthropic traffic from your websites",
 "url": "https://github.com/LEXUGE/robotic",
-"summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1278 # Comments: 540",
+"summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1376 # Comments: 592",
 "time": "2026-12-20T21:37+09:00",
 "id": "293a93e68933",
 "first_seen": "2026-12-20T22:33+09:00"
@@ -3928,7 +3781,7 @@
 "source": "Hacker News",
 "title": "Cloudflare blocks users who try to avoid being fingerprinted",
 "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-"summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 565 # Comments: 295",
+"summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 665 # Comments: 332",
 "time": "2026-12-20T20:13+09:00",
 "id": "fb54b814ab50",
 "first_seen": "2026-12-20T22:33+09:00"
@@ -3937,7 +3790,7 @@
 "source": "Hacker News",
 "title": "40C3 – Schedule Calendar",
 "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-"summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 178 # Comments: 29",
+"summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 219 # Comments: 39",
 "time": "2026-12-20T19:20+09:00",
 "id": "4bf78a3d9943",
 "first_seen": "2026-12-20T22:33+09:00"
@@ -3955,19 +3808,10 @@
 "source": "Hacker News",
 "title": "TypeScript's new Content Mapper API is a big deal",
 "url": "https://colinhacks.com/essays/typescript-content-mappers",
-"summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 492 # Comments: 122",
+"summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 540 # Comments: 139",
 "time": "2026-12-20T16:48+09:00",
 "id": "6d89e8592c1d",
 "first_seen": "2026-12-20T22:33+09:00"
-},
-{
-"source": "Hacker News",
-"title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-"url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-"summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 369 # Comments: 274",
-"time": "2026-12-20T09:59+09:00",
-"id": "53b2031ed341",
-"first_seen": "2026-12-20T16:04+09:00"
 },
 {
 "source": "BBC",
@@ -4018,7 +3862,7 @@
 "source": "Hacker News",
 "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
 "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-"summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 105 # Comments: 12",
+"summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 115 # Comments: 15",
 "time": "2026-12-19T23:15+09:00",
 "id": "00e9ccc11127",
 "first_seen": "2026-12-21T02:56+09:00"
@@ -4051,15 +3895,6 @@
 "first_seen": "2026-12-20T00:31+09:00"
 },
 {
-"source": "Hacker News",
-"title": "The next version of Bluetooth will stream video",
-"url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-"summary": "Article URL: https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/ Comments URL: https://news.ycombinator.com/item?id=50960527 Points: 66 # Comments: 48",
-"time": "2026-12-19T11:13+09:00",
-"id": "a44479833abd",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
 "source": "BBC",
 "title": "Tech Now",
 "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
@@ -4069,15 +3904,6 @@
 "first_seen": "2026-12-19T13:38+09:00"
 },
 {
-"source": "Ars Technica",
-"title": "PBS station learned “important lessons” after losing access to 50TB of data",
-"url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-"summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-"time": "2026-12-19T07:55+09:00",
-"id": "c4eafe5620a7",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
 "source": "BBC",
 "title": "007 will return - James Bond game sequel revealed to be in the works",
 "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
@@ -4085,6 +3911,15 @@
 "time": "2026-12-19T03:08+09:00",
 "id": "26a5e940dbef",
 "first_seen": "2026-12-21T06:24+09:00"
+},
+{
+"source": "Ars Technica",
+"title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+"url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+"summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+"time": "2026-12-19T02:23+09:00",
+"id": "e54c613aa544",
+"first_seen": "2026-12-21T09:44+09:00"
 },
 {
 "source": "BBC",
@@ -4108,7 +3943,7 @@
 "source": "Hacker News",
 "title": "Mistral 5 Architecture Notes",
 "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-"summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 221 # Comments: 22",
+"summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 322 # Comments: 43",
 "time": "2026-12-18T23:51+09:00",
 "id": "a219fa2fe888",
 "first_seen": "2026-12-21T06:24+09:00"
@@ -4414,6 +4249,60 @@
 "world": [
 {
 "source": "Al Jazeera",
+"title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+"url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+"summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+"time": "2026-12-21T09:10+09:00",
+"id": "3ebbc269a099",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+"summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+"time": "2026-12-21T09:00+09:00",
+"id": "31721115eaa4",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+"url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+"summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+"time": "2026-12-21T08:31+09:00",
+"id": "4b95d0a00246",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "NPR",
+"title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+"url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+"summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+"time": "2026-12-21T07:28+09:00",
+"id": "132dbe06e456",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+"url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+"summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+"time": "2026-12-21T07:28+09:00",
+"id": "42483f8405e5",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "BBC",
+"title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+"url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+"summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+"time": "2026-12-21T07:19+09:00",
+"id": "daffa6237b6b",
+"first_seen": "2026-12-21T02:56+09:00"
+},
+{
+"source": "Al Jazeera",
 "title": "Local New York governments sue Trump over Lake Ontario name change",
 "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
 "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
@@ -4515,7 +4404,7 @@
 "source": "CBC",
 "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
 "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss",
-"summary": "The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harme",
+"summary": "The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harme",
 "time": "2026-12-21T02:26+09:00",
 "id": "b84483046b33",
 "first_seen": "2026-12-21T02:56+09:00"
@@ -4557,42 +4446,6 @@
 "first_seen": "2026-12-21T02:56+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-"url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-"summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-"time": "2026-12-21T00:55+09:00",
-"id": "f866bbab4f4e",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "BBC",
-"title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-"url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-"summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-"time": "2026-12-21T00:50+09:00",
-"id": "daffa6237b6b",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-"url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-"summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-"time": "2026-12-21T00:40+09:00",
-"id": "7762004fac65",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-"url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-"summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-"time": "2026-12-21T00:38+09:00",
-"id": "75aff228b864",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
 "source": "BBC",
 "title": "Vance calls out hecklers as he's booed at conservative conference",
 "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
@@ -4602,30 +4455,12 @@
 "first_seen": "2026-12-20T16:04+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-"url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-"summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-"time": "2026-12-21T00:29+09:00",
-"id": "7b58fe4596c2",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
 "source": "CBC",
 "title": "U.S. Congress approves sweeping overhaul of college sports",
 "url": "https://www.cbc.ca/sports/congress-approves-protect-college-sports-act-9.7469511?cmp=rss",
 "summary": "The Senate has approved a sweeping overhaul of U.S. college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark",
 "time": "2026-12-21T00:24+09:00",
 "id": "95f25af580db",
-"first_seen": "2026-12-21T02:56+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Explosion near Tehran kills two in suspected assassination",
-"url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-"summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
-"time": "2026-12-20T23:58+09:00",
-"id": "dc943bb425ef",
 "first_seen": "2026-12-21T02:56+09:00"
 },
 {
@@ -4944,40 +4779,22 @@
 "first_seen": "2026-12-19T13:38+09:00"
 },
 {
-"source": "CBC",
-"title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
-"url": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725?cmp=rss",
-"summary": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his fri",
-"time": "2026-12-19T06:40+09:00",
-"id": "6a54101d01fc",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "CBC",
-"title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-"url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
-"summary": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apol",
-"time": "2026-12-19T06:25+09:00",
-"id": "fd2c36311e1b",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
-"source": "CBC",
-"title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
-"url": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss",
-"summary": "A one-month-old baby, Raja Abu Hatab, has died in the Gaza Strip from extreme cold after spending six days in intensive care at the Nasser Medical Complex. Raja is one of at least three children who h",
-"time": "2026-12-19T05:36+09:00",
-"id": "4373806a3959",
-"first_seen": "2026-12-19T08:45+09:00"
-},
-{
 "source": "DW",
-"title": "What will happen to Epstein files after Congress overrides Trump veto?",
-"url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
-"summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-"time": "2026-12-19T04:17+09:00",
-"id": "d18c8edd92f9",
-"first_seen": "2026-12-19T08:45+09:00"
+"title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+"url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+"summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
+"time": "2026-12-19T02:33+09:00",
+"id": "b23484d0e72b",
+"first_seen": "2026-12-21T09:44+09:00"
+},
+{
+"source": "CBC",
+"title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
+"url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+"summary": "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
+"time": "2026-12-19T02:17+09:00",
+"id": "6dd9092aec73",
+"first_seen": "2026-12-21T09:44+09:00"
 },
 {
 "source": "DW",
@@ -5035,12 +4852,12 @@
 },
 {
 "source": "NPR",
-"title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-"url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-"summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-"time": "2026-12-18T18:06+09:00",
-"id": "2b873a4d21cc",
-"first_seen": "2026-12-21T06:24+09:00"
+"title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+"url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+"summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+"time": "2026-12-18T18:11+09:00",
+"id": "4bf5c4b516f2",
+"first_seen": "2026-12-21T09:44+09:00"
 },
 {
 "source": "CBC",
