@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T01:35+09:00",
+"generated": "2026-12-31T07:29+09:00",
 "sources": {
 "community": [
 "뽐뿌",
@@ -42,570 +42,101 @@
 "에펨코리아": "HTTPError: 430 Client Error: Unknown for url: https://www.fmkorea.com/best",
 "오늘의유머": "HTTPError: 403 Client Error: Forbidden for url: https://www.todayhumor.co.kr/board/list.php",
 "루리웹": "ConnectTimeout: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with",
+"엠엘비파크": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
 "디시인사이드": "HTTPError: 403 Client Error: Forbidden for url: https://gall.dcinside.com/board/lists/?id=d",
+"82cook": "ConnectTimeout: HTTPSConnectionPool(host='www.82cook.com', port=443): Max retries exceeded with ",
+"한국경제": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/realestate",
 "The Guardian": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
 },
 "items": {
 "community": [
 {
-"source": "뽐뿌",
-"title": "FSD 진짜 둑 터지듯 급격히 풀리네요",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986284",
-"id": "711e6f5ef839",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "DENOKIN 휴대용 에스프레소 커피 머신($23), 고양이 도넛 숨숨집($7.54), 유아바닥매트($13)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=110332",
-"id": "ad921096987a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[쿠팡] 여성 골지 브이넥 루즈핏 긴팔 니트 1+1 (15,900원/무료)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759756",
-"id": "ffffaa521467",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "2027년은 벌써부터 망했습니다.",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244618",
-"id": "0793e9970dde",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "그랜저 엔진오일 비쌈ㅠㅠ",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986304",
-"id": "7d8fee68c4a7",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "챗지피티 대박 할인 중",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471369",
-"id": "52a00defed18",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "현대차 원가 절감 방법",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986295",
-"id": "c15326b5d3da",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "자영업자인데 피클 진짜 신세계네요",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244159",
-"id": "206dee73b01d",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "여친 바람에 충격 받고 성형에 5000만원쓴 남자",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244609",
-"id": "11a7f24e5c41",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "문재인정부 소득주도성장의 위력",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=soho&no=29420",
-"id": "7644baf3e47b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "현기차가 내년에 힘든가 보네요.",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986249",
-"id": "fbe35b6b4684",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[KB스타뱅킹] 스타퀴즈 12/30일자 정답",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122484",
-"id": "bdeca10981c3",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "전국 남자친구 최악의 사진찍기 대회.jpg",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244676",
-"id": "a661263cb0ae",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[KB Pay] 오늘의 퀴즈 12/30일자 정답 (& 쇼핑라이브 10시 3개, 11시 2개, 12시 1개)",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122503",
-"id": "310621c66081",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[란123] 네이버페이 62원 + 랜덤 포인트 받으세요 (+기타 262원)",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243666",
-"id": "d4088c4d5474",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "올해 부자가 됐네요 근데 더 노력할지 멈출지..",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239826",
-"id": "4e8dc8c3901d",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "[Dole 직영] 파인애플 대과 3개(10,763원) 아보카도 중소과 10개(7,666원) 바나나 3송이 (7,666원)...",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=110272",
-"id": "717f528dc394",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "롯데 몽쉘 논란 ㄷㄷ",
-"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244517",
-"id": "1134c51f4ff2",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "하닉 레버리지로 1억 이상 날린 여경옥 쉐프 근황 ㄷㄷ.jpg",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471356",
-"id": "cbcf01f25319",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "뽐뿌",
-"title": "아이유, KBS 방송 부적격 판정에 \"가사 수정 완료\"",
-"url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440874",
-"id": "bd6d126f69a8",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"source": "보배드림",
+"title": "올해도 얼굴없는 천사",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059378",
+"id": "b17bf6fcc564",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "종교 전도 레전드",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059367",
-"id": "0ee2f48efc6b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "근무중 대낮 술판 대구시 간부 공무원 사업소 책임자 영전…",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059379",
+"id": "d1fff20fe78b",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "민원이 X 같았던 키즈카페의 경고문",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059357",
-"id": "55f60536d3c2",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "모텔에서 숨진 여성... 충격의 홈캠, 844개 영상",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059371",
+"id": "905fe4dd0fe0",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "월급 5192억 더 챙긴 건보공단, 올해 또 올림",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059355",
-"id": "ceb42f0f1abf",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "이슬람한테 일침한 나라 폴란드",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059373",
+"id": "0e60682e0faf",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "이삭토스트 이순채 오늘자 근황",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059369",
-"id": "8eef5b6c75e5",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "YTN 민영화 직권취소,예전 그대로",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059381",
+"id": "276f241802b5",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "할배요 얼굴 들고 다닐 수 있겠어예?",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059353",
-"id": "530b6e5f8a1b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "여자의 장난 하나로 헤어짐",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059372",
+"id": "d1f2499efe57",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "보배드림",
-"title": "한국에 사는 외국녀들의 고민",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059361",
-"id": "543ee8cc1a7b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "이슬람 사원 반대 시위 논리 레전드",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059356",
-"id": "943378832ff5",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "위생이 의심스러운 어떤 병원에간 한 네티즌",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059352",
-"id": "f3802d83a9eb",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "탱크텀블러좋아요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059354",
-"id": "1490dad78b35",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "주담대 변동금리 근황 ㄷㄷㄷ",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059363",
-"id": "02dcbce1c151",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "한국 방위산업청 여혐이라고 까다가 개쳐맞은 폴란드 국방차관",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059348",
-"id": "da357dec6e5a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "대구시, 근무시간 중 대낮 술판 벌인 간부 영전에 '시끌벌적..",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059349",
-"id": "0428f4c393a2",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "쌍용 신형 렉스턴 실물 사진",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059351",
-"id": "a824e9bc820b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "사채 빚 때문에 자살한 아들",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059347",
-"id": "8b06150182cc",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "주차 자리 맡기 신식방법 쇼핑백 놓기",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059342",
-"id": "4abb6e3effbb",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "안성휴게소 가는 길 차량 화재 목격",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059343",
-"id": "ae95f61be264",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "전문직 남성들이 거르는 여자 1순위",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059368",
-"id": "fa97ef0f5f0e",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "YTN 최대주주 유진이엔티 승인취소…방미통위 의결",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059358",
-"id": "76bed1c7a9b5",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "이제야 가는구나",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059341",
-"id": "d5d1139b4540",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "한국은행 직원 삭발식 외국 반응",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059340",
-"id": "79116d33a5d9",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "2026 전 세계 콘서트 매출 TOP 10",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059360",
-"id": "848e01832b4c",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "난리난 항구 낚시 금지법",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059344",
-"id": "0083d989855a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "편의점 알바생이 퇴근 안하는 이유",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059364",
-"id": "ade694d1a135",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "고독사 사망자의 84%가 남성",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059362",
-"id": "9d8900dc4c71",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "국민들 고혈 빨다 딱걸린 건보공단",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059370",
-"id": "202c46fb663d",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "진짜 병원한번 가보세요",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059333",
-"id": "50c07915f39c",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "주님때문에 달라졌다는 김송 신도님!!",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059335",
-"id": "e1fa6eeed748",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "니 이야기냐? 2찍기생충아",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059331",
-"id": "918a0097cff1",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "보배드림",
-"title": "절대 도와주면 안되는 수법",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059366",
-"id": "facf018fb71a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "장진호 전투에서 사상자가 많았던 이유",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059382",
+"id": "8fead726aa62",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "더쿠",
-"title": "서버 보안 작업 공지 12/31(목) 오전 1시 30분 ~ 오전 2시",
-"url": "https://theqoo.net/hot/4447099344",
-"id": "0decd17ee1f6",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "금일 오전 관리자 사태에 대한 입장 공지",
+"url": "https://theqoo.net/hot/4442759473",
+"id": "4e9988ec19ec",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "더쿠",
-"title": "[SBS연예대상] 유재석, 통산 22번째 대상",
-"url": "https://theqoo.net/hot/4447113346",
-"id": "8b0ba723bd84",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "해돋이 보러가는거 빠지겠다고 했다가 싸웠는데 내가 먼저 이렇게 보내는게 맞겠지",
+"url": "https://theqoo.net/hot/4447144173",
+"id": "0e154b3f853e",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "더쿠",
-"title": "[2026 SBS 연예대상🏆] 대상 - 유재석 (w. 수상소감)",
-"url": "https://theqoo.net/hot/4447111004",
-"id": "97ef1103d88a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "격려금 지급 대법원장 관여 문건 입수",
+"url": "https://theqoo.net/hot/4447142755",
+"id": "8dbd5662ac69",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "더쿠",
-"title": "네페 41원",
-"url": "https://theqoo.net/hot/4447090988",
-"id": "6d54b4f3121b",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "중국에서 디디(우버) 불렀는데 똥꾸렁내 나는 택시만 잡혔을때",
-"url": "https://theqoo.net/hot/4447088333",
-"id": "ceb86915775a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "💜🙇‍♀️네이버페이12원+15원+5원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고5원받기😘❣️",
-"url": "https://theqoo.net/hot/4447085922",
-"id": "90abc9ad1919",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "2026 MBC 연기대상 대상",
-"url": "https://theqoo.net/hot/4447081972",
-"id": "4e59976fea4a",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "2026 MBC 연기대상 올해의 드라마상",
-"url": "https://theqoo.net/hot/4447079789",
-"id": "408898054465",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "12월 31일 직장인들 이 세개로 갈림",
-"url": "https://theqoo.net/hot/4447067329",
-"id": "8a0d06d1a092",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "박은빈 X 김재원 첫 티저",
-"url": "https://theqoo.net/hot/4447051265",
-"id": "8ec59c8842ff",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "충격적이라는 조각 케이크 가격.jpg",
-"url": "https://theqoo.net/hot/4447017547",
-"id": "be2c561b2c4e",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "목수 20년 만에 드디어 내 집 인테리어했다.jpg",
-"url": "https://theqoo.net/hot/4447002964",
-"id": "7df16a115da7",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "당황스러운 충남대 학생총회 자유발언........",
-"url": "https://theqoo.net/hot/4446996477",
-"id": "3dfea16e1052",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "여자 욕 엄청 해댔던 사람",
-"url": "https://theqoo.net/hot/4446976586",
-"id": "5403d8ac99df",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
-"url": "https://theqoo.net/hot/4446971274",
-"id": "136f77dcbc0d",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "이삭토스트 이순채 근황",
-"url": "https://theqoo.net/hot/4446960111",
-"id": "8862df80d1d6",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "인천에서 돈 제일 잘 버는 식당 TOP 20",
-"url": "https://theqoo.net/hot/4446949269",
-"id": "d9bd74018e88",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "아이유 'Good girl recipe' 챌린지🥫👎",
-"url": "https://theqoo.net/hot/4446944542",
-"id": "0dfe1b11ffdb",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "압구정 현대아파트 -40프로 이상 폭락.jpg",
-"url": "https://theqoo.net/hot/4446930230",
-"id": "319a3ff703b9",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
-"url": "https://theqoo.net/hot/4446927117",
-"id": "40d1a1adf002",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
-},
-{
-"source": "더쿠",
-"title": "정리를 잘 못 하고 물건이 너무 많은 사람의 방에 반드시 있는 것",
-"url": "https://theqoo.net/hot/4446915649",
-"id": "3633979a2069",
-"first_seen": "2026-12-31T01:35+09:00",
-"time": "2026-12-31T01:35+09:00"
+"title": "나는 유재석 키즈 몇 기인가?",
+"url": "https://theqoo.net/hot/4447138255",
+"id": "f5d10f403ab6",
+"first_seen": "2026-12-31T07:29+09:00",
+"time": "2026-12-31T07:29+09:00"
 },
 {
 "source": "엠엘비파크",
@@ -1057,11 +588,593 @@
 },
 {
 "source": "보배드림",
-"title": "대형SUV 비교시승; 트래버스, 에비에이터, X7",
-"url": "https://www.bobaedream.co.kr/view?code=best&No=1059310",
-"id": "c0c9ef4c7c85",
-"first_seen": "2026-12-30T17:40+09:00",
-"time": "2026-12-30T17:40+09:00"
+"title": "종교 전도 레전드",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059367",
+"id": "0ee2f48efc6b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "민원이 X 같았던 키즈카페의 경고문",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059357",
+"id": "55f60536d3c2",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "월급 5192억 더 챙긴 건보공단, 올해 또 올림",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059355",
+"id": "ceb42f0f1abf",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "이삭토스트 이순채 오늘자 근황",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059369",
+"id": "8eef5b6c75e5",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "할배요 얼굴 들고 다닐 수 있겠어예?",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059353",
+"id": "530b6e5f8a1b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "한국에 사는 외국녀들의 고민",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059361",
+"id": "543ee8cc1a7b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "이슬람 사원 반대 시위 논리 레전드",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059356",
+"id": "943378832ff5",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "위생이 의심스러운 어떤 병원에간 한 네티즌",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059352",
+"id": "f3802d83a9eb",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "탱크텀블러좋아요",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059354",
+"id": "1490dad78b35",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "주담대 변동금리 근황 ㄷㄷㄷ",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059363",
+"id": "02dcbce1c151",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "한국 방위산업청 여혐이라고 까다가 개쳐맞은 폴란드 국방차관",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059348",
+"id": "da357dec6e5a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "대구시, 근무시간 중 대낮 술판 벌인 간부 영전에 '시끌벌적..",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059349",
+"id": "0428f4c393a2",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "쌍용 신형 렉스턴 실물 사진",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059351",
+"id": "a824e9bc820b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "사채 빚 때문에 자살한 아들",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059347",
+"id": "8b06150182cc",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "주차 자리 맡기 신식방법 쇼핑백 놓기",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059342",
+"id": "4abb6e3effbb",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "안성휴게소 가는 길 차량 화재 목격",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059343",
+"id": "ae95f61be264",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "전문직 남성들이 거르는 여자 1순위",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059368",
+"id": "fa97ef0f5f0e",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "YTN 최대주주 유진이엔티 승인취소…방미통위 의결",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059358",
+"id": "76bed1c7a9b5",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "이제야 가는구나",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059341",
+"id": "d5d1139b4540",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "한국은행 직원 삭발식 외국 반응",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059340",
+"id": "79116d33a5d9",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "2026 전 세계 콘서트 매출 TOP 10",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059360",
+"id": "848e01832b4c",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "난리난 항구 낚시 금지법",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059344",
+"id": "0083d989855a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "보배드림",
+"title": "편의점 알바생이 퇴근 안하는 이유",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059364",
+"id": "ade694d1a135",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "[SBS연예대상] 유재석, 통산 22번째 대상",
+"url": "https://theqoo.net/hot/4447113346",
+"id": "8b0ba723bd84",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "[2026 SBS 연예대상🏆] 대상 - 유재석 (w. 수상소감)",
+"url": "https://theqoo.net/hot/4447111004",
+"id": "97ef1103d88a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "네페 41원",
+"url": "https://theqoo.net/hot/4447090988",
+"id": "6d54b4f3121b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "중국에서 디디(우버) 불렀는데 똥꾸렁내 나는 택시만 잡혔을때",
+"url": "https://theqoo.net/hot/4447088333",
+"id": "ceb86915775a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "💜🙇‍♀️네이버페이12원+15원+5원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고5원받기😘❣️",
+"url": "https://theqoo.net/hot/4447085922",
+"id": "90abc9ad1919",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "2026 MBC 연기대상 대상",
+"url": "https://theqoo.net/hot/4447081972",
+"id": "4e59976fea4a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "2026 MBC 연기대상 올해의 드라마상",
+"url": "https://theqoo.net/hot/4447079789",
+"id": "408898054465",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "12월 31일 직장인들 이 세개로 갈림",
+"url": "https://theqoo.net/hot/4447067329",
+"id": "8a0d06d1a092",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "박은빈 X 김재원 첫 티저",
+"url": "https://theqoo.net/hot/4447051265",
+"id": "8ec59c8842ff",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "충격적이라는 조각 케이크 가격.jpg",
+"url": "https://theqoo.net/hot/4447017547",
+"id": "be2c561b2c4e",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "목수 20년 만에 드디어 내 집 인테리어했다.jpg",
+"url": "https://theqoo.net/hot/4447002964",
+"id": "7df16a115da7",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "당황스러운 충남대 학생총회 자유발언........",
+"url": "https://theqoo.net/hot/4446996477",
+"id": "3dfea16e1052",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "여자 욕 엄청 해댔던 사람",
+"url": "https://theqoo.net/hot/4446976586",
+"id": "5403d8ac99df",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
+"url": "https://theqoo.net/hot/4446971274",
+"id": "136f77dcbc0d",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "이삭토스트 이순채 근황",
+"url": "https://theqoo.net/hot/4446960111",
+"id": "8862df80d1d6",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "인천에서 돈 제일 잘 버는 식당 TOP 20",
+"url": "https://theqoo.net/hot/4446949269",
+"id": "d9bd74018e88",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "더쿠",
+"title": "아이유 'Good girl recipe' 챌린지🥫👎",
+"url": "https://theqoo.net/hot/4446944542",
+"id": "0dfe1b11ffdb",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00"
+},
+{
+"source": "뽐뿌",
+"title": "FSD 진짜 둑 터지듯 급격히 풀리네요",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986284",
+"id": "711e6f5ef839",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "DENOKIN 휴대용 에스프레소 커피 머신($23), 고양이 도넛 숨숨집($7.54), 유아바닥매트($13)",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=110332",
+"id": "ad921096987a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[쿠팡] 여성 골지 브이넥 루즈핏 긴팔 니트 1+1 (15,900원/무료)",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759756",
+"id": "ffffaa521467",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "2027년은 벌써부터 망했습니다.",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244618",
+"id": "0793e9970dde",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "그랜저 엔진오일 비쌈ㅠㅠ",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986304",
+"id": "7d8fee68c4a7",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "챗지피티 대박 할인 중",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471369",
+"id": "52a00defed18",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "현대차 원가 절감 방법",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986295",
+"id": "c15326b5d3da",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "자영업자인데 피클 진짜 신세계네요",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244159",
+"id": "206dee73b01d",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "여친 바람에 충격 받고 성형에 5000만원쓴 남자",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244609",
+"id": "11a7f24e5c41",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "문재인정부 소득주도성장의 위력",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=soho&no=29420",
+"id": "7644baf3e47b",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "현기차가 내년에 힘든가 보네요.",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986249",
+"id": "fbe35b6b4684",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[KB스타뱅킹] 스타퀴즈 12/30일자 정답",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122484",
+"id": "bdeca10981c3",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "전국 남자친구 최악의 사진찍기 대회.jpg",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244676",
+"id": "a661263cb0ae",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[KB Pay] 오늘의 퀴즈 12/30일자 정답 (& 쇼핑라이브 10시 3개, 11시 2개, 12시 1개)",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122503",
+"id": "310621c66081",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[란123] 네이버페이 62원 + 랜덤 포인트 받으세요 (+기타 262원)",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243666",
+"id": "d4088c4d5474",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "올해 부자가 됐네요 근데 더 노력할지 멈출지..",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239826",
+"id": "4e8dc8c3901d",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "[Dole 직영] 파인애플 대과 3개(10,763원) 아보카도 중소과 10개(7,666원) 바나나 3송이 (7,666원)...",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=110272",
+"id": "717f528dc394",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "롯데 몽쉘 논란 ㄷㄷ",
+"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10244517",
+"id": "1134c51f4ff2",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "하닉 레버리지로 1억 이상 날린 여경옥 쉐프 근황 ㄷㄷ.jpg",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471356",
+"id": "cbcf01f25319",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "뽐뿌",
+"title": "아이유, KBS 방송 부적격 판정에 \"가사 수정 완료\"",
+"url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440874",
+"id": "bd6d126f69a8",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "고독사 사망자의 84%가 남성",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059362",
+"id": "9d8900dc4c71",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "국민들 고혈 빨다 딱걸린 건보공단",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059370",
+"id": "202c46fb663d",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "진짜 병원한번 가보세요",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059333",
+"id": "50c07915f39c",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "주님때문에 달라졌다는 김송 신도님!!",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059335",
+"id": "e1fa6eeed748",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "니 이야기냐? 2찍기생충아",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059331",
+"id": "918a0097cff1",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "보배드림",
+"title": "절대 도와주면 안되는 수법",
+"url": "https://www.bobaedream.co.kr/view?code=best&No=1059366",
+"id": "facf018fb71a",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "더쿠",
+"title": "서버 보안 작업 공지 12/31(목) 오전 1시 30분 ~ 오전 2시",
+"url": "https://theqoo.net/hot/4447099344",
+"id": "0decd17ee1f6",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "더쿠",
+"title": "압구정 현대아파트 -40프로 이상 폭락.jpg",
+"url": "https://theqoo.net/hot/4446930230",
+"id": "319a3ff703b9",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "더쿠",
+"title": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
+"url": "https://theqoo.net/hot/4446927117",
+"id": "40d1a1adf002",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
+},
+{
+"source": "더쿠",
+"title": "정리를 잘 못 하고 물건이 너무 많은 사람의 방에 반드시 있는 것",
+"url": "https://theqoo.net/hot/4446915649",
+"id": "3633979a2069",
+"first_seen": "2026-12-31T01:35+09:00",
+"time": "2026-12-31T01:35+09:00",
+"dropped": true
 },
 {
 "source": "더쿠",
@@ -1418,22 +1531,220 @@
 ],
 "realestate": [
 {
-"source": "동아일보",
-"title": "공모주 청약하고 묶인 돈도 이자 받는다",
-"url": "https://www.donga.com/news/Economy/article/all/20261230/135293793/2",
-"summary": "내년부터 공모주 청약 과정에서 증권사에 맡겨 두는 청약 증거금에도 이자가 붙는다. 금융투자협회는 이르면 내년 1분기(1∼3월)부터 투자자에게 공모주 청약증거금에 대한 이용료(이자)를 지급한다고 30일 밝혔다. 공모주 청약증거금은 기업공개(IPO)에 따라 모집·매출하는 증권의 매수대금 결제를 담보하기 위해 청약일부터 환불일까지 인출이 제한되는 대기자금이다. ",
-"time": "2026-12-31T00:30+09:00",
-"id": "d9878eadec36",
-"first_seen": "2026-12-31T01:35+09:00"
+"source": "연합뉴스",
+"title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
+"url": "https://www.yna.co.kr/view/AKR20261228024300055",
+"summary": "(정읍=연합뉴스) 김동철 기자 = 이학수 전북 정읍시장은 \"민생경제 회복을 최우선에 두고 민선 8기부터 다져온 성장 기반이 시민 소득과 일자리로...",
+"time": "2026-12-31T07:10+09:00",
+"id": "de3b9b0bb7e2",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "매일경제",
+"title": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘",
+"url": "https://www.mk.co.kr/news/economy/12246608",
+"summary": "11월 산업활동동향 고금리·고물가에 지갑 닫혀 생필품·식재료도 잘 안 팔려 기업들 설비 투자도 감소세반도체 호황에도 지난달 소매판매가 6년4개월 만에 최저 수준으로 떨어졌다. 내구..",
+"time": "2026-12-31T06:08+09:00",
+"id": "97e48c519891",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "11월 주택 인허가 80% 급감… 미분양 76%가 지방에",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/31/MQ4TKZTBMQYWCOBXG4YWEZRWGA/",
+"summary": "지난달 전국 미분양 주택이 6만8901가구로 두 달 연속 증가한 것으로 나타났다. 부산에서만 한 달 새 1700가구 넘게 증가한 영향이 컸다. 앞으로의 주택 공급량을 가늠하는 인허가는 1년 전의 5분의 1 수준으로 줄었다. 31일 국토교통부가 발표한 ‘2026년 11월 주택통계’에 따르면, 11월 말 기준 전국 미분양 주택은 전월(6만7412가구)보다 14",
+"time": "2026-12-31T06:00+09:00",
+"id": "ec15247ecbd7",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "새벽 4시부터 모두의카드 추가 환급… 청소년 환급률 30%로 높인다",
+"url": "https://www.chosun.com/economy/economy_general/2026/12/31/GBTGENJQGJRDSYRYMYYTQZTDGE/",
+"summary": "내년부터 새벽 4시에 대중교통을 이용하는 근로자도 ‘모두의 카드’ 추가 환급 혜택을 받을 수 있게 된다. 만 13~18세 청소년의 환급률도 30%로 높아지고, 지방에서 시외·고속버스를 이용하는 경우에도 교통비를 돌려받을 수 있게 된다. 국토교통부 대도시권광역교통위원회는 대중교통비 부담을 줄이기 위해 2027년부터 모두의 카드 혜택을 확대한다고 31일 밝혔다",
+"time": "2026-12-31T06:00+09:00",
+"id": "99c665d566bb",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "국토부, 개발·보전 적합성 분석하는 토지적성평가 통합시스템 내년부터 운영",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/31/GJSGENRRHA2WMZJWHBTDSMDGG4/",
+"summary": "국토교통부는 전국 지방정부가 토지의 개발·보전 적합성을 분석하고 그 결과를 관리·활용하는 데 사용하는 토지적성평가 표준프로그램을 전면 개선한 통합시스템을 2027년 1월 1일부터 운영한다고 31일 밝혔다. 토지적성평가는 농지·과수원 비율이나 해안 이격거리 같은 자연 여건과 시가지 용지·도로 접근성 등 인공 지표를 함께 따져 보전이 필요한 토지와 개발에 적합",
+"time": "2026-12-31T06:00+09:00",
+"id": "6efdd988849a",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "내년 20개 기관 세종 가는데… 민간 아파트 입주 ‘0가구’",
+"url": "https://www.chosun.com/economy/real_estate/2026/12/31/GI3DSMTCGE3WENTDGEZTCMRUGA/",
+"summary": "내년 중앙행정기관 등 20곳이 세종시로 이전하지만 새로 입주하는 민간 아파트는 한 가구도 없는 것으로 나타났다. 정부가 이주 공무원에게 한시적으로 지원하기로 한 공공임대주택도 절반 가까이는 내년 8월 국제 스포츠 대회가 끝난 뒤에야 입주할 수 있다. 올해 들어 전셋값이 6% 넘게 오른 세종에 신규 임차 수요까지 몰리면서 전월세난이 심해질 수 있다는 우려가",
+"time": "2026-12-31T06:00+09:00",
+"id": "8a3f5376177d",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "\"강남 떨어졌을 때 갈아타자\"…마포 대장 아파트도 호가 2억 '뚝'",
+"url": "https://www.chosun.com/economy/realty/investment_trends/2026/12/31/GZSDGZLFMQ4TCYTDME2WGNLGMM/",
+"summary": "[땅집고] “마포 아파트는 실질적인 보유세 부담은 크지 않지만, 강남 집값이 떨어지는 지금이 처분할 때라고 판단하는 것 같습니다.” 서울 강남권 아파트 가격 급락 여파가 강북으로 확산하며 연쇄적인 하락세가 나타나고 있다. 서울 강북 대표 아파트 중 하나인 마포구 아현동 ‘마포래미안푸르지오(마래푸·3885가구)’에서 2억~2억5000만원씩 호가를 낮춘 매",
+"time": "2026-12-31T06:00+09:00",
+"id": "4c40f0bddd64",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "\"웃돈만 20억\" 노량진4구역 재개발, '1+1 분양' 갈등",
+"url": "https://www.chosun.com/economy/realty/redevelop/2026/12/31/MRRTGNTCMRSDMMTEHE3DCZJXGA/",
+"summary": "[땅집고] 30일 오전, 수도권 지하철 7호선 장승배기역 6번 출구를 나서자 대로변 양쪽으로 2029년 입주 예정인 ‘드파인 아르티아’와 준공 1년차를 맞은 ‘힐스테이트 장승배기역’이 눈에 들어왔다. 이들을 사이에 둔 대로변을 따라 늘어선 작은 점포들을 지나 안쪽으로 5분가량 이동하자 노량진 특유의 오래된 다가구주택과 단독주택이 이어진 노후 주택가가 즐비해",
+"time": "2026-12-31T06:00+09:00",
+"id": "f6a835753f27",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "조선일보",
+"title": "'정부 투자펀드 1호'의 몰락…동부건설 발 뺀 단양 680억 사업, 완전자본잠식 굴욕",
+"url": "https://www.chosun.com/economy/realty/realestate_industry/2026/12/31/GIYTMMDCGRRGEZLDG42DEZBZMU/",
+"summary": "[건설사기상도] 동부건설, 정부 투자펀드 1호 사업 참여했다가 굴욕...680억 관광사업 무산 위기 [땅집고] 동부건설이 포기한 충북 단양역 일대 680억원 규모 관광개발사업이 2년 넘게 표류하고 있다. 한 때 ‘정부 투자펀드 1호’ 사업으로 주목받았지만, 동부건설을 대신해 사업을 맡은 민간 사업자도 부동산 경기 침체로 자금 조달에 어려움을 겪고 있",
+"time": "2026-12-31T06:00+09:00",
+"id": "733c282857a5",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "연합뉴스",
+"title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+"url": "https://www.yna.co.kr/view/AKR20261230154800003",
+"summary": "(세종=연합뉴스) 오진송 기자 = 지난달 서울 임대차 거래 중 월세가 차지하는 비중이 70%를 넘어섰다.",
+"time": "2026-12-31T06:00+09:00",
+"id": "e9164d2644b8",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "1~11월 전국 주택 인허가 20% 줄어…서울은 36% 증가",
+"url": "https://www.newsis.com/view/NISX20261230_0003929924",
+"summary": "[서울=뉴시스]이종성 기자 = 올해 들어 11월까지 전국 주택 인허가 물량이 지난해 같은 기간보다 5만5000호 넘게 줄었다. 경기에서만 2만2000호 이상 줄어 전국 감소분의 40%를 차지했다. 같은 기간 수도권에서는 분양을 제외한 인허가와 착공, 준공 실적이 모두 감소했다. 서울은 인허가와 착공, 분양 물량이 모두 늘었지만 실제 입주 물량과 직결되는 준",
+"time": "2026-12-31T06:00+09:00",
+"id": "cb368ef733f0",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "\"4억 내려도 안 팔려요\"…한강벨트 대장 아파트 매수 실종",
+"url": "https://www.newsis.com/view/NISX20261230_0003929611",
+"summary": "[서울=뉴시스] 박성환 기자 = \"4억~5억원 낮춰 매물로 내놔도 사려는 사람이 없어요.\" 지난 30일 서울 동작구의 대표 단지로 꼽히는 흑석동 '아크로리버하임' 단지 내 공인중개업소 대표는 최근 시장 분위기를 이같이 전했다. 그는 \"집주인들이 가격을 낮춰서라도 팔려고 하지만 매수자들은 좀처럼 움직이지 않는다\"며 \"초급매물조차 거래가 사실상 끊긴 상황\"이라",
+"time": "2026-12-31T06:00+09:00",
+"id": "b09224d1dbc2",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "모두의카드, 새벽 첫차·지방 시외버스까지…교통비 지원 확대",
+"url": "https://www.newsis.com/view/NISX20261230_0003928573",
+"summary": "[서울=뉴시스] 변해정 기자 = 내년부터 새벽 첫차를 타고 출근하는 근로자도 모두의카드로 대중교통비를 추가로 환급받게 된다. 청소년의 교통비 환급률은 기존 20%에서 30%로 높아진다. 내년 7월부터는 지방권 시외·고속버스를 이용하는 국민까지 모두의카드 혜택을 받게 된다. 국토교통부 대도시권광역교통위원회는 31일 이같은 모두의카드 혜택 확대 정책을 안내했다",
+"time": "2026-12-31T06:00+09:00",
+"id": "dd1718c7b11b",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "개발·보전할 땅 더 빨리 가린다…토지적성평가 시스템 개편",
+"url": "https://www.newsis.com/view/NISX20261230_0003930010",
+"summary": "[서울=뉴시스]정유선 기자 = 개발할 땅과 보전할 땅을 가리는 토지적성평가의 분석 시간이 8시간 이상에서 1시간 수준으로 줄어든다. 국토교통부는 토지적성평가 표준프로그램을 전면 개선한 통합시스템을 내년 1월 1일부터 본격 운영한다고 31일 밝혔다. 토지적성평가는 토지의 전·답·과수원 면적 비율, 바닷가와의 거리 등 자연적 특성과 도시용지 비율, 도로와의 거",
+"time": "2026-12-31T06:00+09:00",
+"id": "53e1d233352c",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "\"강남 집값까지 떨어지는데 지금 사야 할까\"…전문가가 제시한 매수 기준",
+"url": "https://www.newsis.com/view/NISX20261230_0003928686",
+"summary": "[서울=뉴시스]이지영 기자 = 강남권을 중심으로 아파트값 하락세가 이어지는 가운데 내 집 마련을 고민하는 무주택자라면 매수 시점보다 가격 경쟁력에 주목해야 한다는 조언이 나왔다. 집값의 바닥을 예측하기보다 기존 시세 대비 충분히 저렴한지를 기준으로 매수 여부를 판단해야 한다는 분석이다. 박원갑 KB국민은행 부동산수석전문위원은 지난 30일 유튜브 채널 '부읽",
+"time": "2026-12-31T06:00+09:00",
+"id": "4e618c8669ef",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "매일경제",
+"title": "“내년은 본격적 증세를 위한 몸풀기일 뿐” … 다주택·고가주택 골든타임 1년 대비책",
+"url": "https://www.mk.co.kr/news/economy/12245975",
+"summary": "2027년 바뀌는 부동산 세금 5가지2027년 부동산 시장은 어떻게 될까? 장기적으로는 수요와 공급에 의해 움직이겠지만 단기적으로는 시장 심리가 매우 중요하다. 그리고 이러한 심..",
+"time": "2026-12-31T05:59+09:00",
+"id": "4021cda31bc1",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "매일경제",
+"title": "“생활비 월 78만원 줄어 좋아했더니” … 자녀 떠난 집 저축액은 32% ‘뚝’",
+"url": "https://www.mk.co.kr/news/economy/12246036",
+"summary": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
+"time": "2026-12-31T05:40+09:00",
+"id": "6daebc06fe3d",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "[오늘의 주요일정]국토교통부(12월31일 목요일)",
+"url": "https://www.newsis.com/view/NISX20261230_0003930197",
+"summary": "[서울=뉴시스] ◇장관 ▲19:00 국무회의(서울) ◇1차관 ▲통상일정 ◇2차관 ▲통상일정 ◇대도시권광역교통위원장 ▲통상일정",
+"time": "2026-12-31T05:30+09:00",
+"id": "ab51c93d88ca",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "뉴시스",
+"title": "\"이 보상으론 만족 못해\"…5년8개월만에 공도복 접은 미아16구역[르포]",
+"url": "https://www.newsis.com/view/NISX20261230_0003930110",
+"summary": "[서울=뉴시스]오영주 기자 = 지난 30일 오후 찾은 서울 강북구 미아16구역. 시장 골목 위 전선에는 '미아사거리, 빛의 거리'라는 문구가 적힌 조명이 매달려 있었다. 골목을 지나 사거리에 들어서자 '송중동 주민센터 인근 도심공공주택복합사업 주민대표회의 구성 승인을 축하드립니다'라는 현수막이 눈에 띄었다. 하지만 현수막에 담긴 기대와 달리 미아16구역의 ",
+"time": "2026-12-31T05:00+09:00",
+"id": "0a991e7ea6ab",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "매일경제",
+"title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
+"url": "https://www.mk.co.kr/news/economy/12245930",
+"summary": "월가 S&P500 목표 7700~9000 전망글로벌 투자은행(IB)들은 다사다난했던 한 해를 마무리하며 2027년에도 미국 증시가 견조한 상승을 보일 것으로 전망했다. “침체 없는..",
+"time": "2026-12-31T04:30+09:00",
+"id": "4f9da1420e76",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "동아일보",
-"title": "내년 ‘든든전세’ 4500채 공급… 고양창릉 지분적립형 주택 분양",
-"url": "https://www.donga.com/news/Economy/article/all/20261230/135293722/2",
-"summary": "정부가 내년에 전세사기 피해 주택을 활용해 시세보다 저렴하게 임대하는 든든전세주택을 4500채 공급한다. 고양창릉에서는 3기 신도시 중 처음으로 입주 때 전체 지분 중 일부만 우선 취득해 부담을 낮춘 지분적립형 주택이 분양한다. 국토교통부와 주택도시보증공사(HUG)는 30일부터 서울 446채 등 수도권과 부산에서 든든전세주택 900채 입주자를 모집한다고 이",
-"time": "2026-12-31T00:30+09:00",
-"id": "f5d0412a5eca",
-"first_seen": "2026-12-31T01:35+09:00"
+"title": "국내 첫 영구임대주택 하계5단지, 49층으로 재건축",
+"url": "https://www.donga.com/news/Society/article/all/20261231/135294198/2",
+"summary": "1989년 국내 최초 영구임대주택으로 조성된 서울 노원구 하계5단지가 최고 49층, 1336채 규모의 공공임대주택 단지로 재탄생한다. 노후 임대주택의 주거환경을 개선하고, 신규 택지 확보가 어려운 서울에서 기존 부지를 활용해 공공주택 공급을 늘리려는 취지다. 노후 공공임대주택 재정비사업이 착공한 것은 전국에서 처음이다. 서울시는 30일 오세훈 서울시장과 우",
+"time": "2026-12-31T04:30+09:00",
+"id": "f14ddea7fca7",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "동아일보",
+"title": "반포현대 재초환 부담금 1인당 2억1850만원",
+"url": "https://www.donga.com/news/Society/article/all/20261230/135294539/2",
+"summary": "서울 서초구 반포현대(현 반포 센트레빌아스테리움) 재건축 조합에 약 175억 원의 재건축초과이익환수제(재초환) 부담금이 통지됐다. 2018년 재초환이 재시행된 이후 서울 강남권에서 부담금이 부과된 첫 사례다. 서초구는 30일 반포현대 재건축 조합에 총 174억8000만 원의 재초환 부담금을 통보했다고 밝혔다. 서초구가 지난달 사전 통지한 179억 원보다는 ",
+"time": "2026-12-31T04:30+09:00",
+"id": "eeae24bec437",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "동아일보",
+"title": "태릉CC에 6800채 주택 공급, 세계유산평가 통과",
+"url": "https://www.donga.com/news/Economy/article/all/20261230/135294581/2",
+"summary": "서울 노원구 태릉골프장(CC)에 6800채 규모 주택을 공급하는 방안이 세계문화유산영향평가를 통과했다. 태릉 경관을 해치지 않도록 최고 층수를 15층으로 제한하는 등 저밀도로 개발한다. 주택 공급을 위한 변수 중 하나가 해소됐지만, 교통 혼잡 등을 이유로 인근 주민들이 반발하고 있어 광역교통 개선 대책이 필요하다는 지적이 나온다. 국토교통부는 30일 정부서",
+"time": "2026-12-31T04:30+09:00",
+"id": "8561a4327d21",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "동아일보",
+"title": "공공기관 12곳 품는 울산… 구-군 유치 경쟁",
+"url": "https://www.donga.com/news/Society/article/all/20261230/135293504/2",
+"summary": "수도권에서 울산으로 이전할 공공기관 12곳을 놓고 울산 구·군 간 유치 경쟁이 벌어지고 있다. 중구는 기존 혁신도시에 기관을 모아 집적 효과를 높이자고 하고, 울주군과 북구는 새로운 성장거점을 조성해 지역 산업과 연계하겠다는 구상이다. ● 혁신도시 집적이냐, 새로운 성장축 조성이냐울주군은 KTX 울산역을 중심으로 한 제2도심 육성 전략과 연계해 공공기관 유",
+"time": "2026-12-31T04:30+09:00",
+"id": "dfa88422845a",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "뉴시스",
@@ -1697,15 +2008,6 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "조선일보",
-"title": "'반포 124' 국평 타입별 청약전략..\"한강뷰는 B, 편의성은 A,C는 10층 이하 대부분\"",
-"url": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/30/GM3WIZTFHA2TOY3DGM4GINRRMI/",
-"summary": "[땅집고] “한강 조망에 특화된 평면이라고 해서 전용 84㎡C를 눈여겨봤는데, 막상 일반분양 물량을 살펴보니 한강이 제대로 보이는 동·호수가 별로 없어 실망했습니다.” 서울 서초구 반포동 ‘디에이치 반포124’ 견본주택을 다녀온 한 청약 대기자가 27일 한 부동산 온라인 커뮤니티에 남긴 후기다. 이 방문객은 견본주택에 설치된 단지 모형과 홈페이지에 공개",
-"time": "2026-12-30T17:32+09:00",
-"id": "5953383652dc",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
 "source": "한국경제",
 "title": "전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집",
 "url": "https://www.hankyung.com/article/202612309963i",
@@ -1823,15 +2125,6 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "동아일보",
-"title": "‘강남권 첫 재초환’ 반포현대 1인당 2억1850만원…총 175억 부과",
-"url": "https://www.donga.com/news/Society/article/all/20261230/135292893/1",
-"summary": "서울 서초구 반포현대(현 반포센트레빌아스테리움)에 총 174억8000만 원의 재건축초과이익환수제(재초환) 부담금이 부과됐다. 2018년 재초환 재시행 이후 강남권에서 부과된 첫 사례다.30일 서초구는 반포현대 재건축 조합에 총 174억8000만 원의 재건축 부담금을 부과했다. 조합원 80명 기준 1인당 평균 2억1850만 원이다. 조합은 지난 20일 산정 ",
-"time": "2026-12-30T17:11+09:00",
-"id": "babbd0d0d9af",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
 "source": "한국경제",
 "title": "'서울 강남권 1호' 반포현대에 재초환 부담금 175억 부과",
 "url": "https://www.hankyung.com/article/202612301709i",
@@ -1848,15 +2141,6 @@
 "time": "2026-12-30T16:58+09:00",
 "id": "ebd6a557ac6e",
 "first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "조선일보",
-"title": "[단독] 인천 검단 6637가구 가현구역, 조합장 교체… 2028년 분양 추진",
-"url": "https://www.chosun.com/economy/real_estate/2026/12/30/GFSDGYZRGFRDGZJQGI4TGNDCMM/",
-"summary": "인천 검단구에 공동주택 6637가구를 조성하는 가현구역 도시개발사업 조합이 1년 넘게 이어진 내부 갈등 끝에 기존 조합장을 해임하고 새 집행부를 선출했다. 새 집행부는 호반건설 등이 참여한 특수목적법인(SPC)과 손잡고 2028년 6월 착공과 분양을 추진할 계획이다. 30일 조선비즈 취재를 종합하면 가현구역 도시개발사업 조합은 이날 임시총회를 열고 기존 임",
-"time": "2026-12-30T16:54+09:00",
-"id": "749bd9c2598e",
-"first_seen": "2026-12-30T17:40+09:00"
 },
 {
 "source": "매일경제",
@@ -1883,15 +2167,6 @@
 "summary": "재초환 시행 이후 강남권 재건축에 첫 부과지난달 13일 서울 서초구 반포센트레빌아스테리움의 모습. 연합뉴스서초구가 재건축초과이익환수제(재초환) 부담금 부과 시한인 30일 반포현대(현 반포 센트레빌 아스테리움) 재건축조합에 약 174억 8000만원의 부담금을 부과했다. 강남권 재건축 단지에 부담금이 실제로 부과된 것은 2006년 제도 도입 이후 처음이다.반포",
 "time": "2026-12-30T16:45+09:00",
 "id": "6d9311cf0597",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "동아일보",
-"title": "태릉CC 6800채 공급, 세계유산영향평가 통과…교통난 등 주민 반발은 숙제",
-"url": "https://www.donga.com/news/Economy/article/all/20261230/135292079/1",
-"summary": "서울 노원구 태릉골프장(CC)에 6800채 규모 주택을 공급하는 방안이 세계문화유산영향평가를 통과했다. 태릉 경관을 해치지 않도록 최고 층수를 15층으로 제한하는 등 저밀도로 개발한다. 주택 공급을 위한 변수 중 하나가 해소됐지만, 교통혼잡 등을 이유로 인근 주민들이 반발하고 있어 광역교통개선대책이 필요하다는 지적이 나온다.국토교통부는 30일 정부서울청사에",
-"time": "2026-12-30T16:40+09:00",
-"id": "4cffca134fb2",
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
@@ -1922,15 +2197,6 @@
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
-"source": "조선일보",
-"title": "\"걸리면 끝장\" 반포124, '부정청약 전수조사' 이례적 경고",
-"url": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/30/MMZTMYJSGMZTGZRZMQYWGMDGGQ/",
-"summary": "[땅집고] 서울 서초구 반포동 최대어인 ‘디에이치 반포124’(반포주공1단지 1·2·4주구 재건축)가 청약 접수를 코앞에 두고 이례적으로 공식 홈페이지에 ‘부정청약 전수조사 대상 단지’ 경고 안내문을 띄웠다. 과다한 시세차익을 노린 편법 청약과 대출 규제를 피하려는 우회 대출 시도까지 맞물리면서 당국과 업계의 경계감이 커진 영향으로 풀이된다. 30일",
-"time": "2026-12-30T16:15+09:00",
-"id": "2620af6ed244",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
 "source": "경향신문",
 "title": "‘세계유산 옆’ 태릉CC 15층 이하 아파트로 6800가구 공급···올해 착공, 목표치의 82%",
 "url": "https://www.khan.co.kr/article/202612301612001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
@@ -1955,15 +2221,6 @@
 "summary": "[서울=뉴시스]정유선 기자 = 한국토지주택공사(LH)가 고양창릉지구에서 3기 신도시 최초로 지분적립형 분양주택을 공급한다. LH는 고양창릉 S-2블록 1057가구에 대한 입주자 모집공고를 실시한다고 30일 밝혔다. 공급물량은 일반 공공분양 773가구, 지분적립형 284가구다. 고양창릉지구에서 사전청약을 하지 않은 첫 단지로 전량 신규 청약자에게 공급된다. ",
 "time": "2026-12-30T16:00+09:00",
 "id": "2728f5c0d504",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "조선일보",
-"title": "LG엔솔 인근 귀한 신축이라던 ‘에르노클래식 청주’, 특별공급 경쟁률 0.1대 1 참패",
-"url": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/30/GYYDMNBWGZQTSYRZGUYDGM3CHA/",
-"summary": "[땅집고] 충북 청주시 오창읍 일대에 들어서는 최고 49층 높이 신축 아파트 ‘에르노클래식 청주’가 특별공급을 진행한 결과 경쟁률 0.1대 1로 대거 미달됐다. 분양가가 시세 대비 1억원 이상 비싼 데다, 아파트 1~5층에 외부인용 공용주차장을 250대 설치하는 바람에 수요자 선택을 받지 못한 것으로 풀이된다. ☞관련 기사: 소음·진동·악취 3종 세트",
-"time": "2026-12-30T15:57+09:00",
-"id": "52072a5b2cea",
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
@@ -2228,15 +2485,6 @@
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
-"source": "연합뉴스",
-"title": "강원 특화 공공임대주택 4곳 418호 선정…국비 435억원 확보",
-"url": "https://www.yna.co.kr/view/AKR20261230088600062",
-"summary": "(춘천=연합뉴스) 이재현 기자 = 강원특별자치도가 지역별 주거 수요를 반영한 맞춤형 공공임대주택 공급을 확대한다.",
-"time": "2026-12-30T12:00+09:00",
-"id": "daa6a220ef95",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
 "source": "뉴시스",
 "title": "중견주택업계 내년 1월 1216가구 분양…전년比 13%↓",
 "url": "https://www.newsis.com/view/NISX20261230_0003929054",
@@ -2309,48 +2557,12 @@
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
-"source": "뉴시스",
-"title": "수도권 비규제지역 악성 미분양 아파트도 사들여 공공임대로",
-"url": "https://www.newsis.com/view/NISX20261230_0003928703",
-"summary": "[서울=뉴시스] 변해정 기자 = 정부가 수도권 비규제지역 악성 미분양 아파트를 사들여 공적임대주택으로 공급한다. 시세보다 저렴한 임대료로 10년 이상 거주할 수 있는 공공지원 민간임대주택의 신규 사업지 확보를 위해 오는 31일부터 3000호 규모의 민간제안 공모도 실시한다. 국토교통부는 30일 오전 정부서울청사에서 열린 '제6차 주택공급 정례브리핑'에서 이",
-"time": "2026-12-30T11:30+09:00",
-"id": "0fdd2dde9569",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "뉴시스",
-"title": "내년 든든전세주택 4500호 푼다…입주자 모집 앞당겨 공급시차 해소",
-"url": "https://www.newsis.com/view/NISX20261230_0003929051",
-"summary": "[서울=뉴시스] 변해정 기자 = 정부가 내년 든든전세주택 4500호를 공급한다. 올해 물량보다 25% 늘어난 규모다. 국토교통부는 30일 오전 정부서울청사에서 열린 '제6차 주택공급 정례브리핑'에서 이같은 내용의 '임대주택 공급 확대 방안'을 발표했다. 든든전세주택은 주택도시보증공사(HUG)가 전세보증금을 대신 갚아준 주택을 직접 매입해 무주택 세대에게 주",
-"time": "2026-12-30T11:30+09:00",
-"id": "467b9d7a464b",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "뉴시스",
-"title": "서울 강서 옛 청사에 청년주택 450가구…전국 특화주택 3307가구 선정",
-"url": "https://www.newsis.com/view/NISX20261230_0003928880",
-"summary": "[서울=뉴시스]이종성 기자 = 서울 강서구의 옛 구청 별관과 구의회, 보건소 부지에 청년특화주택 450가구가 들어선다. 경기 남양주 왕숙과 양정에는 신혼부부와 자녀를 양육하는 가구를 위한 양육특화주택 1577가구가 공급된다. 국토교통부는 올해 하반기 특화주택 공모사업을 통해 전국 18개 사업, 총 3307가구를 선정했다고 30일 밝혔다. 특화주택은 청년과 ",
-"time": "2026-12-30T11:30+09:00",
-"id": "0b0b113669a8",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
 "source": "매일경제",
 "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
 "url": "https://www.mk.co.kr/news/economy/12245880",
 "summary": "중소기업에는 우대금리 제공 5극3특 특별자금도 신규출시한국산업은행이 반도체, 피지컬AI, AI데이터센터를 집중 육성하는 ‘3대 메가프로젝트’에 대한 특별 자금을 4조원 규모로 신규..",
 "time": "2026-12-30T11:14+09:00",
 "id": "d56498868e07",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "뉴시스",
-"title": "국토장관 \"용적률 혜택 받고 '외부인 출입금지' 상식에 안 맞아\"",
-"url": "https://www.newsis.com/view/NISX20261230_0003929141",
-"summary": "[서울=뉴시스]이종성 기자 = 홍지선 국토교통부 장관이 공공보행통로를 개방하는 조건으로 용적률 혜택을 받고도 입주 후 외부인의 통행을 막는 아파트 단지를 비판하며 이행강제금 부과 등 제재 강화를 추진하겠다고 밝혔다. 홍 장관은 30일 자신의 엑스(X·옛 트위터)를 통해 \"누구나 다니라고 만든 길에 차단기를 놓고 '외부인 출입금지' 팻말을 세운 아파트들이 있",
-"time": "2026-12-30T11:14+09:00",
-"id": "d1ad03d5fdc8",
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
@@ -2369,24 +2581,6 @@
 "summary": "",
 "time": "2026-12-30T11:08+09:00",
 "id": "362fbb87ebfc",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "뉴시스",
-"title": "AI 부정행위 여파에 건축사 시험 개편안 재검토…내년 입법 추진",
-"url": "https://www.newsis.com/view/NISX20261230_0003928807",
-"summary": "[서울=뉴시스]이종성 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 발생함에 따라 오는 2032년 시행을 목표로 추진 중인 건축사 자격시험 개편안을 보완하기로 했다. 자격시험 응시를 위한 최소 실무수련 일수를 기존 465일에서 420일로 줄이고 수련 실적은 3개월마다 신고하도록 했다. 국토교통부는 이같은 실무수련 제도 개선 내용을 담은",
-"time": "2026-12-30T11:00+09:00",
-"id": "a54eb2409af8",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "뉴시스",
-"title": "내년 건설공사 표준시장단가 3.19% 오른다",
-"url": "https://www.newsis.com/view/NISX20261229_0003928359",
-"summary": "[서울=뉴시스] 변해정 기자 = 내년 건설공사 단가가 올해 대비 평균 3.19% 오를 전망이다. 국토교통부는 내년 1월1일부터 적용되는 건설공사 표준품셈과 표준시장단가를 오는 31일 공고한다고 30일 밝혔다. 두 기준은 '국가계약법'에 따른 건설공사의 예정가격을 산정할 때 활용되는 직접 공사비 자료다. 건설안전 확보와 적정 공사비 산정을 위해 이 기준에 건",
-"time": "2026-12-30T11:00+09:00",
-"id": "83703bccfef7",
 "first_seen": "2026-12-30T17:40+09:00"
 },
 {
@@ -2498,15 +2692,6 @@
 "first_seen": "2026-12-30T10:25+09:00"
 },
 {
-"source": "경향신문",
-"title": "“스트레스 때문에”···먹이로 유인해 비둘기 날개·꽁지깃 자른 60대 송치",
-"url": "https://www.khan.co.kr/article/202612292134001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"summary": "경찰 마크먹이로 유인한 뒤 가위로 비둘기 날개와 꽁지깃을 자른 60대가 경찰에 붙잡혔다.대전 대덕경찰서는 동물보호법 위반 혐의로 60대 A씨를 불구속 송치했다고 29일 밝혔다.A씨는 최근 대전의 한 아파트 단지에서 먹이로 유인해 비둘기 3마리의 날개와 꽁지깃을 잘라 날지 못하게 한 혐의를 받고 있다.A씨는 경찰 조사에서 “스트레스 때문에 그랬다”고 진술한 ",
-"time": "2026-12-29T21:34+09:00",
-"id": "5201001bd2e1",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
 "source": "한겨레",
 "title": "6개월 더 묶인 서울·경기 ‘토허구역’…내년 하반기엔 풀릴까",
 "url": "https://www.hani.co.kr/arti/economy/property/1294249.html",
@@ -2531,42 +2716,6 @@
 "summary": "앞으로 같은 브랜드 프랜차이즈 가맹점주들이 5명만 모여도 점주단체를 만들어 본사와 식자재 납품단가나 판촉비 분담 비율 등 거래 조건을 놓고 협의할 수 있게 된다. 본사는 정당한 이..",
 "time": "2026-12-29T19:41+09:00",
 "id": "1498d1ab050a",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "매일경제",
-"title": "해외법인 ‘징검다리’로 세금 피했나…한국오라클 1조원 조세소송",
-"url": "https://www.mk.co.kr/news/economy/12245384",
-"summary": "글로벌 기업 조세회피 대응 세미나 “법원, 중간 법인만 보고 판단” 지적 “거래 전 과정 살펴 소득 귀속 따져야”다국적기업의 조세회피 여부를 판단할 때 중간 법인뿐 아니라 거래 구..",
-"time": "2026-12-29T19:07+09:00",
-"id": "1a17428680e0",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "매일경제",
-"title": "스텔스 증세 막는다더니 ‘찔끔 감세’...연봉 5천만원, 연 19만원 절세",
-"url": "https://www.mk.co.kr/news/economy/12245380",
-"summary": "정부 ‘월급방위대’ 첫 감세안 2년마다 물가반영해 과표 조정 18년간 경제규모 2배 커졌는데 8800만원 초과 과표엔 손 못대정부가 소득세 과세표준 하위 구간을 상향 조정해 전체 ..",
-"time": "2026-12-29T18:32+09:00",
-"id": "4f1b62755312",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "매일경제",
-"title": "[단독] 집은 있는데 생활비가 없는 황혼...카드 돌려막다가 수천만원 ‘빚더미’",
-"url": "https://www.mk.co.kr/news/economy/12245364",
-"summary": "65세 이상 소득 30% 오를 때 매달 갚는 빚은 54% 치솟아 상환부담에 살림살이 더 빠듯 고금리 신용대출까지 손뻗어 연체액 쌓여 끝내 파산하기도월평균 소득이 197만원인 70대..",
-"time": "2026-12-29T17:53+09:00",
-"id": "ab6acbc723f8",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "매일경제",
-"title": "경제허리 휘청 … 중산층 소득 비중 8년래 최저",
-"url": "https://www.mk.co.kr/news/economy/12245357",
-"summary": "한국 경제의 허리를 지탱하는 중산층의 경제력이 약화하며 전체 소득에서 중산층 비중이 8년 만에 가장 낮은 수준으로 떨어진 것으로 나타났다. 반면 소득 상위 20% 비중은 13년 만..",
-"time": "2026-12-29T17:44+09:00",
-"id": "f1171919ccec",
 "first_seen": "2026-12-29T21:11+09:00"
 },
 {
@@ -2717,12 +2866,165 @@
 "tech": [
 {
 "source": "Hacker News",
-"title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-"url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-"summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 9 #",
-"time": "2026-12-31T00:42+09:00",
-"id": "fad0c81ee410",
-"first_seen": "2026-12-31T01:35+09:00"
+"title": "Cryptography's Main-Character-Syndrome Problem",
+"url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+"summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 20 # Comments: 0",
+"time": "2026-12-31T06:55+09:00",
+"id": "7cf1e042a0e8",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Grace: a systems language that proves its own code",
+"url": "https://grace.egoist.dev/",
+"summary": "Article URL: https://grace.egoist.dev/ Comments URL: https://news.ycombinator.com/item?id=51124433 Points: 10 # Comments: 6",
+"time": "2026-12-31T06:11+09:00",
+"id": "d7c7486b8e84",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "RSS is the best social media network/platform/protocol, here's why",
+"url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+"summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 201 # Comments: 71",
+"time": "2026-12-31T05:12+09:00",
+"id": "0b0c51291f08",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Terminal Graphics Kit",
+"url": "https://www.tgk.dev/",
+"summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 43 # Comments: 20",
+"time": "2026-12-31T04:51+09:00",
+"id": "c141d6cfdb6e",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+"url": "https://massr.net/maths/two-synthetic-rh/",
+"summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 58 # Comments: 35",
+"time": "2026-12-31T04:38+09:00",
+"id": "7579feb52268",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Past Imperfect: The art of telling the full story",
+"url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+"summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 22 # Comments: 5",
+"time": "2026-12-31T04:22+09:00",
+"id": "a2c79f09049c",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+"url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+"summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 40 # Comments: 14",
+"time": "2026-12-31T04:16+09:00",
+"id": "9845a7a80348",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "My Dinner with Rasputin (1924)",
+"url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+"summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 40 # Comments: 10",
+"time": "2026-12-31T04:16+09:00",
+"id": "f3d75005970b",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Ask HN: Which Linux distros are your favs?",
+"url": "https://news.ycombinator.com/item?id=51122670",
+"summary": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinato",
+"time": "2026-12-31T04:03+09:00",
+"id": "e1754d2ca619",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "The Verge",
+"title": "Trump signs ban on prediction market gambling involving war and death",
+"url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+"summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets ",
+"time": "2026-12-31T03:25+09:00",
+"id": "bc25b8d46514",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "SpaceX used Anthropic AI to train Grok",
+"url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+"summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/it",
+"time": "2026-12-31T03:09+09:00",
+"id": "e8489d1ec8db",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+"url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+"summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+"time": "2026-12-31T03:02+09:00",
+"id": "6ab29b8ffef4",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+"url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+"summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 239 # Comments: 184",
+"time": "2026-12-31T02:52+09:00",
+"id": "0c281c74326e",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Withings' reverses banning GrapheneOS after pressure",
+"url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+"summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 183 # Comments: 52",
+"time": "2026-12-31T02:30+09:00",
+"id": "ac0cc42c3238",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Down the USB-C rabbit hole",
+"url": "https://chuck.is/usb-c/",
+"summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 248 # Comments: 151",
+"time": "2026-12-31T02:21+09:00",
+"id": "fbb3bad57950",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Ladybird is now available for Windows",
+"url": "https://ladybird.org/posts/windows-alpha/",
+"summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 753 # Comments: 369",
+"time": "2026-12-31T01:50+09:00",
+"id": "b0b7249c7416",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "How LLMs work, an intuitive and visual guide",
+"url": "https://www.jonathanlhuang.com/llms/",
+"summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 552 # Comments: 112",
+"time": "2026-12-31T01:38+09:00",
+"id": "067a916093b3",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Hacker News",
+"title": "Shrooms.md – recreational drugs for your agent",
+"url": "https://github.com/xraymemory/shrooms.md",
+"summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 304 # Comments: 105",
+"time": "2026-12-31T01:34+09:00",
+"id": "6396aec831b3",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "BBC",
@@ -2743,15 +3045,6 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "Hacker News",
-"title": "Who Gets the Moon's Radio Spectrum?",
-"url": "https://spectrum.ieee.org/moon-radio-spectrum",
-"summary": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 12 # Comments: 0",
-"time": "2026-12-31T00:06+09:00",
-"id": "22d883547dd5",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
 "source": "The Verge",
 "title": "Google’s Gemini AI code breach is being investigated by the FBI",
 "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -2764,7 +3057,7 @@
 "source": "Hacker News",
 "title": "Debunking the cats vs. snakes response time myth",
 "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-"summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 38 # Comments: 26",
+"summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 88 # Comments: 70",
 "time": "2026-12-30T23:28+09:00",
 "id": "db2451eab8d4",
 "first_seen": "2026-12-31T01:35+09:00"
@@ -2773,7 +3066,7 @@
 "source": "Hacker News",
 "title": "'I'd like to speak to a human.' In California, that will soon be a right",
 "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-"summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 61 # Comments: 39",
+"summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 469 # Comments: 250",
 "time": "2026-12-30T23:15+09:00",
 "id": "99a49bbf7b20",
 "first_seen": "2026-12-31T01:35+09:00"
@@ -2791,7 +3084,7 @@
 "source": "Hacker News",
 "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
 "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-"summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 70 # Com",
+"summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 162 # Co",
 "time": "2026-12-30T22:37+09:00",
 "id": "cb2b84efff2d",
 "first_seen": "2026-12-31T01:35+09:00"
@@ -2834,48 +3127,12 @@
 },
 {
 "source": "Hacker News",
-"title": "Show HN: Websites that closed for the holidays for security reasons",
+"title": "A list of websites that are closed for the holidays",
 "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-"summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 238 # Comments: 146",
+"summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 353 # Comments: 211",
 "time": "2026-12-30T19:37+09:00",
 "id": "783824bab575",
 "first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Hacker News",
-"title": "A fast, formally verified, and trustworthy Wasm compiler",
-"url": "https://arxiv.org/abs/2612.42643",
-"summary": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 151 # Comments: 51",
-"time": "2026-12-30T16:55+09:00",
-"id": "7d4fd3519742",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Beating Neural Nets with Code",
-"url": "https://trinkle23897.github.io/beating-neural-nets/",
-"summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 226 # Comments: 83",
-"time": "2026-12-30T15:35+09:00",
-"id": "4b5e18e36cc9",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-"url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-"summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1039 # Comments: 458",
-"time": "2026-12-30T13:39+09:00",
-"id": "5d15ba3af120",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Happy 17th Birthday to Krebsonsecurity.com",
-"url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-"summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 350 # Comments: 31",
-"time": "2026-12-30T08:33+09:00",
-"id": "46ddb5d571c3",
-"first_seen": "2026-12-30T10:25+09:00"
 },
 {
 "source": "The Verge",
@@ -2896,24 +3153,6 @@
 "first_seen": "2026-12-30T10:25+09:00"
 },
 {
-"source": "Hacker News",
-"title": "String operations are evil",
-"url": "https://boppreh.com/strings",
-"summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 238 # Comments: 119",
-"time": "2026-12-30T06:29+09:00",
-"id": "5f3bfd0ce70c",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Ask HN: Best short but information dense books?",
-"url": "https://news.ycombinator.com/item?id=51109767",
-"summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 page",
-"time": "2026-12-30T05:50+09:00",
-"id": "81e160dd4034",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
 "source": "BBC",
 "title": "Tech Life",
 "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
@@ -2921,60 +3160,6 @@
 "time": "2026-12-30T05:30+09:00",
 "id": "df35be5a595e",
 "first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-"url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 271 # Comments: 50",
-"time": "2026-12-30T05:17+09:00",
-"id": "e14ef341ecf1",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "A 26-year-old glibc bug that gives you root without a password",
-"url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-"summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1303 # Comments: 581",
-"time": "2026-12-30T05:01+09:00",
-"id": "8aff43deddca",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "We have forgotten that privacy is a means, not a goal [video]",
-"url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-"summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 254 # Comments: 162",
-"time": "2026-12-30T04:14+09:00",
-"id": "398585670b88",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-"url": "https://pentester.ca/blog/troomi",
-"summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 270 # Comments: 92",
-"time": "2026-12-30T04:11+09:00",
-"id": "bf0067a8e875",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-"url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-"summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 375 # Comments: 60",
-"time": "2026-12-30T02:06+09:00",
-"id": "afa079acf892",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Europe's Electricity, Live",
-"url": "https://380kv.eu/",
-"summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 845 # Comments: 393",
-"time": "2026-12-30T01:56+09:00",
-"id": "9d770bc14e48",
-"first_seen": "2026-12-30T05:11+09:00"
 },
 {
 "source": "The Verge",
@@ -2986,33 +3171,6 @@
 "first_seen": "2026-12-30T05:11+09:00"
 },
 {
-"source": "The Verge",
-"title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-"url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-"summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced",
-"time": "2026-12-30T01:04+09:00",
-"id": "9b6ce95c127b",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "Hacker News",
-"title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-"url": "https://github.com/simeronAI/marlin",
-"summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 573 # Comments: 145",
-"time": "2026-12-30T00:45+09:00",
-"id": "ba1488b8e819",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "Hacker News",
-"title": "The next wave of software innovation will come from removing layers",
-"url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-"summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 371 # Comments: 2",
-"time": "2026-12-30T00:33+09:00",
-"id": "cacf6fd1e1cf",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
 "source": "BBC",
 "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
 "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
@@ -3022,13 +3180,13 @@
 "first_seen": "2026-12-29T12:48+09:00"
 },
 {
-"source": "Ars Technica",
-"title": "2026 was the year that AI changed security forever",
-"url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-"summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-"time": "2026-12-28T22:00+09:00",
-"id": "535832d7115b",
-"first_seen": "2026-12-29T06:10+09:00"
+"source": "BBC",
+"title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+"url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+"summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+"time": "2026-12-28T12:37+09:00",
+"id": "176ea3f75694",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "BBC",
@@ -3038,15 +3196,6 @@
 "time": "2026-12-28T09:20+09:00",
 "id": "f8f1d025ebc6",
 "first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "BBC",
-"title": "German voice actors who fear being dubbed out of existence by AI",
-"url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-"summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-"time": "2026-12-26T09:15+09:00",
-"id": "6541381428d1",
-"first_seen": "2026-12-29T06:10+09:00"
 },
 {
 "source": "BBC",
@@ -3077,6 +3226,24 @@
 },
 {
 "source": "BBC",
+"title": "Anthropic's internal AI agents could cheat safety controls, report says",
+"url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+"summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+"time": "2026-12-23T21:36+09:00",
+"id": "a2d0dad5990f",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Why new US chip controls will be all but impossible to enforce",
+"url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+"summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+"time": "2026-12-23T18:57+09:00",
+"id": "e0358021e04d",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
 "title": "Why TV prices are beating inflation",
 "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
 "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
@@ -3086,12 +3253,12 @@
 },
 {
 "source": "BBC",
-"title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-"url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-"summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-"time": "2026-12-23T02:21+09:00",
-"id": "2f1676b53bdd",
-"first_seen": "2026-12-30T05:11+09:00"
+"title": "Tech Life",
+"url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+"summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+"time": "2026-12-23T07:30+09:00",
+"id": "5bffd42d01b4",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "BBC",
@@ -3104,12 +3271,12 @@
 },
 {
 "source": "Ars Technica",
-"title": "PBS station learned “important lessons” after losing access to 50TB of data",
-"url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-"summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-"time": "2026-12-19T07:55+09:00",
-"id": "c4eafe5620a7",
-"first_seen": "2026-12-29T06:10+09:00"
+"title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+"url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+"summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+"time": "2026-12-19T02:23+09:00",
+"id": "e54c613aa544",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "BBC",
@@ -3312,6 +3479,249 @@
 ],
 "world": [
 {
+"source": "NPR",
+"title": "How people in Cuba are thinking and talking about the U.S. after this week's strikes",
+"url": "https://www.npr.org/2026/12/30/nx-s1-6095414/how-people-in-cuba-are-thinking-and-talking-about-the-u-s-after-this-weeks-strikes",
+"summary": "Daniel Montero, a journalist from Cuba with independent media outlet Belly of the Beast, shares what Cubans on the island are experiencing and thinking in the wake of this week's U.S. airstrikes.",
+"time": "2026-12-31T07:26+09:00",
+"id": "05f06e07a5e7",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "CBC",
+"title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+"url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss",
+"summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on H",
+"time": "2026-12-31T06:30+09:00",
+"id": "312f23a89bbc",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "CBC",
+"title": "Massive winter storm brings flood, blizzard conditions to California",
+"url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
+"summary": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, pow",
+"time": "2026-12-31T06:22+09:00",
+"id": "e7f622d53f01",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+"url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+"summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+"time": "2026-12-31T06:03+09:00",
+"id": "201de138a446",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+"url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+"summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+"time": "2026-12-31T06:02+09:00",
+"id": "d65aaba50897",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+"url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+"summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+"time": "2026-12-31T05:55+09:00",
+"id": "213457b2a5c3",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+"url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+"summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+"time": "2026-12-31T05:41+09:00",
+"id": "0a6749b8cfa5",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+"url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+"summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+"time": "2026-12-31T05:40+09:00",
+"id": "482d4e76cea9",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Greece to enforce social media ban for under-15s from January 1",
+"url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+"summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+"time": "2026-12-31T05:35+09:00",
+"id": "87d9c6503ffd",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "New Ukraine peace talks possible in January, Kremlin says",
+"url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+"summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+"time": "2026-12-31T05:26+09:00",
+"id": "c6bcadcfaaa7",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "CBC",
+"title": "Philomena Lee, Irish mother who inspired Oscar-nominated film, has died at 93",
+"url": "https://www.cbc.ca/news/world/philomena-lee-dead-9.7477398?cmp=rss",
+"summary": "Philomena Lee, an Irish mother whose search for the son she was forced to give up for adoption became the inspiration for an Oscar-nominated film, has died. She was 93. Lee died Tuesday at her home in",
+"time": "2026-12-31T05:02+09:00",
+"id": "283149907ba7",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "CBC",
+"title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+"url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss",
+"summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question",
+"time": "2026-12-31T05:00+09:00",
+"id": "8356f8972ed6",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "In Lebanon’s capital, one crisis bleeds into the next",
+"url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+"summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+"time": "2026-12-31T04:59+09:00",
+"id": "1adfc26dff09",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "CBC",
+"title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+"url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
+"summary": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled",
+"time": "2026-12-31T04:35+09:00",
+"id": "021773281aaa",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+"url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+"summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+"time": "2026-12-31T04:21+09:00",
+"id": "2c5cebd3bc5e",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+"url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+"summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+"time": "2026-12-31T04:17+09:00",
+"id": "4ef7716b79f4",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+"url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+"summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+"time": "2026-12-31T04:08+09:00",
+"id": "cb3ce78af33b",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+"url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+"summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+"time": "2026-12-31T03:56+09:00",
+"id": "2a4f21228957",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+"url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+"summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+"time": "2026-12-31T03:49+09:00",
+"id": "fc088c593613",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "California reels from another winter storm as New Year's parade faces uncertainty",
+"url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+"summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+"time": "2026-12-31T03:09+09:00",
+"id": "64abe42cc1cb",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+"url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+"summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+"time": "2026-12-31T03:02+09:00",
+"id": "6ab29b8ffef4",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
+"title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+"url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+"summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+"time": "2026-12-31T02:50+09:00",
+"id": "e26d74fc19aa",
+"first_seen": "2026-12-30T10:25+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+"url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+"summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+"time": "2026-12-31T02:42+09:00",
+"id": "42ab27308bef",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "NPR",
+"title": "Greetings from Iraq's central marshes, where water is returning after drought",
+"url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+"summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+"time": "2026-12-31T02:31+09:00",
+"id": "2d415d5c40a6",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Aston Villa vs Liverpool LIVE: Premier League",
+"url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+"summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+"time": "2026-12-31T02:15+09:00",
+"id": "5170d6606da2",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+"url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+"summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+"time": "2026-12-31T01:57+09:00",
+"id": "beb192c27760",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "Al Jazeera",
+"title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+"url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+"summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+"time": "2026-12-31T01:51+09:00",
+"id": "a94b4c9b6b62",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
 "source": "BBC",
 "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
 "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -3321,13 +3731,13 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "BBC",
-"title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-"url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-"summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-"time": "2026-12-31T01:25+09:00",
-"id": "afc08a7ef38f",
-"first_seen": "2026-12-31T01:35+09:00"
+"source": "Al Jazeera",
+"title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+"url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+"summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+"time": "2026-12-31T01:23+09:00",
+"id": "75e9d3f3fd33",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "BBC",
@@ -3385,12 +3795,12 @@
 },
 {
 "source": "DW",
-"title": "Can AI replace India's traditional astrologers?",
-"url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-world-4025-rdf",
+"title": "India's astrologers losing customers to AI apps",
+"url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
 "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
 "time": "2026-12-31T00:14+09:00",
-"id": "67f0bd6a82e1",
-"first_seen": "2026-12-31T01:35+09:00"
+"id": "f4458a1561d4",
+"first_seen": "2026-12-31T07:29+09:00"
 },
 {
 "source": "Al Jazeera",
@@ -3399,33 +3809,6 @@
 "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
 "time": "2026-12-31T00:08+09:00",
 "id": "3b925770f935",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-"url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-"summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-"time": "2026-12-30T23:26+09:00",
-"id": "badec3de3b52",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Which countries support US aggression towards Cuba, and why?",
-"url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-"summary": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
-"time": "2026-12-30T23:02+09:00",
-"id": "55698d87fd2a",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-"url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-"summary": "Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.",
-"time": "2026-12-30T22:59+09:00",
-"id": "82c6786ba338",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3438,48 +3821,12 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-"url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-"summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
-"time": "2026-12-30T22:51+09:00",
-"id": "529084b7202d",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
 "source": "DW",
 "title": "African states condemn US strikes on Cuba",
 "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
 "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to sha",
 "time": "2026-12-30T22:29+09:00",
 "id": "1ac9d1eef79a",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-"url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-"summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-"time": "2026-12-30T22:10+09:00",
-"id": "6221eface517",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "BBC",
-"title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-"url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-"summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-"time": "2026-12-30T22:03+09:00",
-"id": "e26d74fc19aa",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-"url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-"summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-"time": "2026-12-30T21:53+09:00",
-"id": "fd86ad8301a2",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3501,30 +3848,12 @@
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
-"source": "Al Jazeera",
-"title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-"url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-"summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-"time": "2026-12-30T21:49+09:00",
-"id": "ce9200d939d6",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
 "source": "NPR",
 "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
 "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
 "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
 "time": "2026-12-30T21:46+09:00",
 "id": "d85ea1cce0c1",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-"url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-"summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
-"time": "2026-12-30T21:23+09:00",
-"id": "441433473416",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3547,29 +3876,11 @@
 },
 {
 "source": "BBC",
-"title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-"url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-"summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-"time": "2026-12-30T21:01+09:00",
-"id": "4bd7ddb8203d",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "BBC",
 "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
 "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
 "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
 "time": "2026-12-30T20:56+09:00",
 "id": "97525aedf290",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-"url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-"summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
-"time": "2026-12-30T20:51+09:00",
-"id": "3ca2d481a695",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3583,20 +3894,20 @@
 },
 {
 "source": "BBC",
+"title": "What reasons are US leaders giving for Cuba strikes?",
+"url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+"summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+"time": "2026-12-30T20:43+09:00",
+"id": "4a29f4e016f5",
+"first_seen": "2026-12-31T07:29+09:00"
+},
+{
+"source": "BBC",
 "title": "Resident investigated after eight killed in German building collapse",
 "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
 "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
 "time": "2026-12-30T20:30+09:00",
 "id": "d269b609a337",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-"url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-"summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-"time": "2026-12-30T20:28+09:00",
-"id": "2c9df32c03f1",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3615,24 +3926,6 @@
 "summary": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sid",
 "time": "2026-12-30T20:10+09:00",
 "id": "1860b89f713e",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-"url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-"summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
-"time": "2026-12-30T19:53+09:00",
-"id": "3acdb7c42d72",
-"first_seen": "2026-12-31T01:35+09:00"
-},
-{
-"source": "Al Jazeera",
-"title": "Why Iran has warned South Korea over naval operations near Hormuz",
-"url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-"summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-"time": "2026-12-30T19:49+09:00",
-"id": "9a8a373edb20",
 "first_seen": "2026-12-31T01:35+09:00"
 },
 {
@@ -3709,15 +4002,6 @@
 },
 {
 "source": "BBC",
-"title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-"url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-"summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-"time": "2026-12-30T14:02+09:00",
-"id": "a74536bf7255",
-"first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "BBC",
 "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
 "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
 "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
@@ -3733,15 +4017,6 @@
 "time": "2026-12-30T11:12+09:00",
 "id": "5d48c9de2b80",
 "first_seen": "2026-12-30T17:40+09:00"
-},
-{
-"source": "BBC",
-"title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-"url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-"summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-"time": "2026-12-30T11:07+09:00",
-"id": "7d0ec30e46aa",
-"first_seen": "2026-12-30T05:11+09:00"
 },
 {
 "source": "BBC",
@@ -3789,15 +4064,6 @@
 "first_seen": "2026-12-30T10:25+09:00"
 },
 {
-"source": "BBC",
-"title": "Cubans tell of anxiety and fears over what could follow US strikes",
-"url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-"summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-"time": "2026-12-30T06:34+09:00",
-"id": "457cd696cbf7",
-"first_seen": "2026-12-30T10:25+09:00"
-},
-{
 "source": "DW",
 "title": "By attacking Cuba, what is Trump trying to achieve?",
 "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
@@ -3819,7 +4085,7 @@
 "source": "DW",
 "title": "After sweeping victories, Serbia's Student List must now get to work",
 "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf",
-"summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.",
+"summary": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.",
 "time": "2026-12-30T05:04+09:00",
 "id": "b7974cfedb8d",
 "first_seen": "2026-12-30T10:25+09:00"
@@ -3849,15 +4115,6 @@
 "summary": "Actors from the hit TV show The Wire were posing for a photo shoot when the police were called on them — and the incident has Julito McCullum speaking up about negative perceptions about Black men.",
 "time": "2026-12-30T03:10+09:00",
 "id": "5e9f4b181886",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "NPR",
-"title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-"url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-"summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-"time": "2026-12-30T02:36+09:00",
-"id": "ac12e2d2e4e5",
 "first_seen": "2026-12-30T05:11+09:00"
 },
 {
@@ -3924,15 +4181,6 @@
 "first_seen": "2026-12-30T05:11+09:00"
 },
 {
-"source": "BBC",
-"title": "One dead and five injured after California Sikh temple shooting",
-"url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-"summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-"time": "2026-12-29T23:27+09:00",
-"id": "c72e6f27d754",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
 "source": "CBC",
 "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
 "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
@@ -3948,15 +4196,6 @@
 "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
 "time": "2026-12-29T22:34+09:00",
 "id": "756cde0521af",
-"first_seen": "2026-12-30T05:11+09:00"
-},
-{
-"source": "NPR",
-"title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-"url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-"summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-"time": "2026-12-29T21:28+09:00",
-"id": "c0192e2f04c9",
 "first_seen": "2026-12-30T05:11+09:00"
 },
 {
@@ -3976,69 +4215,6 @@
 "time": "2026-12-29T20:51+09:00",
 "id": "9fcac5566acb",
 "first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "BBC",
-"title": "Pope welcomes Chow Chow puppy Max to Vatican",
-"url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-"summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-"time": "2026-12-29T20:19+09:00",
-"id": "bcbb1d68a02b",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "CBC",
-"title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
-"url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
-"summary": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge U.S. President Donald Tru",
-"time": "2026-12-29T18:35+09:00",
-"id": "185b291c241a",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "CBC",
-"title": "Protesters hit streets around the world after U.S. strikes on Cuba",
-"url": "https://www.cbc.ca/player/play/9.7476113?cmp=rss",
-"summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, oppos",
-"time": "2026-12-29T11:16+09:00",
-"id": "98d18832474c",
-"first_seen": "2026-12-29T12:48+09:00"
-},
-{
-"source": "BBC",
-"title": "Democrats push war powers measure after Trump's strikes on Cuba",
-"url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-"summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-"time": "2026-12-29T10:41+09:00",
-"id": "c4793b052bb9",
-"first_seen": "2026-12-29T21:11+09:00"
-},
-{
-"source": "CBC",
-"title": "Fact check: Old video does not show U.S. strikes on Cuba",
-"url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss",
-"summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed i",
-"time": "2026-12-29T05:53+09:00",
-"id": "51b515f70d6e",
-"first_seen": "2026-12-29T06:10+09:00"
-},
-{
-"source": "CBC",
-"title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-"url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
-"summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-"time": "2026-12-29T04:13+09:00",
-"id": "6871370ff8d6",
-"first_seen": "2026-12-29T06:10+09:00"
-},
-{
-"source": "CBC",
-"title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-"url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss",
-"summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against t",
-"time": "2026-12-28T03:29+09:00",
-"id": "be14b38b096c",
-"first_seen": "2026-12-30T17:40+09:00"
 }
 ]
 }
